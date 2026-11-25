@@ -2,103 +2,18 @@ package service
 
 import (
 	"gorm.io/gorm"
-
-	"go-admin/app/wiki/models"
 )
 
-// seedContent 幂等注入英语知识体系。种子只补充不存在的分类/条目，
-// 不覆盖管理员在后台编辑过的正文，因此已有数据库也能逐步升级。
+// seedContent 幂等补齐九章知识目录(见 content_catalog.go 的 catalogNodes)。
+// 只补缺、不重建、不挪动:不覆盖管理员在后台编辑过的分类和正文,也不复活已删除的分类。
+// 内容主库是仓库自带的 go-admin-db.db;这里的正文主要是空库兜底样例。
 func seedContent(db *gorm.DB) error {
 	return db.Transaction(func(tx *gorm.DB) error {
-		mk := func(parent int, name, code, icon string, sort int) (int, error) {
-			var existing models.WikiCategory
-			if err := tx.Where("code = ?", code).First(&existing).Error; err == nil {
-				return existing.Id, nil
-			} else if err != gorm.ErrRecordNotFound {
-				return 0, err
-			}
-			c := models.WikiCategory{ParentId: parent, Name: name, Code: code, Icon: icon, Sort: sort}
-			err := tx.Create(&c).Error
-			return c.Id, err
-		}
-		putEntry := func(category int, title, summary, md string, min, max, sort int) error {
-			var existing models.WikiEntry
-			err := tx.Where("category_id = ? AND title = ?", category, title).First(&existing).Error
-			if err == nil {
-				return nil
-			}
-			if err != gorm.ErrRecordNotFound {
-				return err
-			}
-			return tx.Create(&models.WikiEntry{
-				CategoryId: category, Title: title, Summary: summary, ContentMd: md,
-				CefrMin: min, CefrMax: max, Status: "published", Sort: sort,
-			}).Error
-		}
-
-		// 一级:英语时态 / 英语从句 / 英语音标 / 词汇;各时态是时态下的二级分类
-		tense, err := mk(0, "英语时态", "tense", "icon-clock-circle", 1)
-		if err != nil {
-			return err
-		}
-		if err := putEntry(tense, "英语时态总览", "时态 = 时间 × 状态,一张图看懂 16 种时态", tenseIntroMd, 1, 7, 0); err != nil {
-			return err
-		}
-		if _, err = mk(0, "英语从句", "clause", "icon-branch", 2); err != nil {
-			return err
-		}
-		sentenceElements, err := mk(0, "句子成分", "sentence-elements", "", 3)
-		if err != nil {
-			return err
-		}
-		patterns, err := mk(0, "五种基本句型", "basic-sentence-patterns", "", 4)
-		if err != nil {
-			return err
-		}
-		nouns, err := mk(0, "名词、冠词、介词", "noun-article-preposition", "", 5)
-		if err != nil {
-			return err
-		}
-		phonetics, err := mk(0, "英语音标", "phonetics", "icon-sound", 6)
-		if err != nil {
-			return err
-		}
-		vocabulary, err := mk(0, "词汇", "vocabulary", "icon-bookmark", 7)
-		if err != nil {
-			return err
-		}
-
-		// 空库也要有一条完整的学习主线：先认识声音和词，再搭句子，最后进入语法。
-		rootEntries := []struct {
-			category           int
-			title, summary, md string
-			min, max           int
-		}{
-			{sentenceElements, "句子成分：谁在做什么？", "找到句子的积木：主语、谓语、宾语、表语和修饰语。", sentenceElementsMd, 1, 4},
-			{patterns, "五种基本句型：句子骨架", "用五个骨架读懂和造出大多数基础英语句子。", basicPatternsMd, 1, 4},
-			{nouns, "名词、冠词、介词：给事物贴标签", "从 a/an/the 到 in/on/at，掌握最常用的小词。", nounArticlePrepMd, 1, 4},
-			{phonetics, "英语音标：让耳朵先找到方向", "认识元音、辅音和重音，用声音帮助记单词。", phoneticsMd, 1, 3},
-			{vocabulary, "词汇学习地图：从会认到会用", "按主题、词块和间隔复习积累能真正开口的词汇。", vocabularyMd, 1, 7},
-		}
-		for i, e := range rootEntries {
-			if err := putEntry(e.category, e.title, e.summary, e.md, e.min, e.max, i); err != nil {
-				return err
-			}
-		}
-
-		for i, e := range tenseEntries {
-			cat, err := mk(tense, e.catName, e.catCode, "", i+1)
-			if err != nil {
-				return err
-			}
-			if err := putEntry(cat, e.title, e.summary, e.md, e.min, e.max, i+1); err != nil {
-				return err
-			}
-		}
-		return ensureContentCatalog(tx)
+		return ensureContentCatalog(tx, catalogNodes())
 	})
 }
 
+// entrySeed 时态叶子分类的默认正文(catalogNodes 通过 tenseEntry 按 catCode 取用)
 type entrySeed struct {
 	catName  string // 二级分类名(菜单里显示)
 	catCode  string // 二级分类编码
@@ -529,7 +444,7 @@ var phoneticsMd = `
 | 对比 | 例子 | 小提醒 |
 |---|---|---|
 | /iː/ vs /ɪ/ | sheep / ship | 长短音都要听清 |
-| /æ/ vs /e/ | cat / ket | 嘴巴张开的程度不同 |
+| /æ/ vs /e/ | bad / bed | 嘴巴张开的程度不同 |
 | /θ/ vs /s/ | think / sink | /θ/ 舌尖轻触上下齿 |
 
 每天挑 3 个词：听一次、跟读三次、放进自己的句子一次。声音和意义一起记，最不容易忘。

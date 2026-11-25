@@ -6,256 +6,290 @@ import (
 	"go-admin/app/wiki/models"
 )
 
-// content_catalog.go 是百科的“课程目录”。它把英语拆成可学习、可检索的模块，
-// 每个模块至少有一篇总览/方法条目。正文保持 Markdown，后续可以继续在后台细化。
+// content_catalog.go 是百科"课程目录"的启动种子。目录结构与内容主库
+// (server/go-admin-db.db,经管理后台维护)的九章菜单保持一致:
+//
+//	预备篇 · 语音入门 / 第一章 · 词类 / 第二章 · 句子成分 / 第三章 · 五大基本句型 /
+//	第四章 · 句子种类 / 第五章 · 动词时态 / 第六章 · 非谓语动词 / 第七章 · 从句 / 附录 · 词汇积累
+//
+// 种子规则:只补缺、不重建、不挪动。
+//  1. 分类按 code 判断是否存在,**包括已软删除的**。已存在就原样保留:不改名、不改父级、不改排序;
+//     管理员删掉的分类不会被种子复活,它下面的种子子分类也一并跳过。
+//  2. 节点上的默认条目只在该分类一篇条目都没有(含已软删除的)时才补。阅读页"分类直挂恰好
+//     1 篇 → 单篇模式",所以不会往已有正文的分类里再塞一篇、把单篇页变成卡片列表。
+//  3. 节点按"父在前、子在后"排列;父分类不存在时整枝跳过。
+//
+// 因此空库启动得到的是完整九章骨架 + 兜底样例正文;已有内容的库只会补上下面标了
+// 「补充」的少数叶子分类/空分类正文。不适合放进九章的正文见文末 unplacedCatalog。
 
-type categorySeed struct {
-	parent, name, code, icon string
-	sort                     int
-}
-
+// catalogEntry 一篇默认条目(Markdown 正文)
 type catalogEntry struct {
-	category, title, summary, md string
-	min, max, sort               int
+	title, summary, md string
+	min, max           int // CEFR rank 区间:1=Pre-A1 … 7=C2
 }
 
-var categorySeeds = []categorySeed{
-	{"", "英语全景", "english-system", "icon-apps", -1},
-	{"", "英语入门", "foundations", "icon-home", 0},
-	{"", "词类", "parts-of-speech", "", 8},
-	{"", "动词系统", "verb-system", "", 9},
-	{"", "语态与非谓语", "voice-nonfinite", "", 10},
-	{"", "语法专题", "grammar-topics", "", 11},
-	{"", "功能英语", "functional-english", "", 12},
-	{"", "英语听力", "listening", "", 13},
-	{"", "英语口语", "speaking", "", 14},
-	{"", "英语阅读", "reading", "", 15},
-	{"", "英语写作", "writing", "", 16},
-	{"", "学习方法", "learning-path", "", 17},
-	{"", "考试与能力路径", "exam-roadmap", "", 18},
-	{"tense", "一般过去时", "tense-simple-past", "", 1}, // 已存在时不会重复创建
-	{"tense", "将来进行时", "tense-future-continuous", "", 9},
-	{"tense", "过去将来时", "tense-past-future", "", 10},
-	{"tense", "过去将来进行时", "tense-past-future-continuous", "", 11},
-	{"tense", "过去将来完成时", "tense-past-future-perfect", "", 12},
-	{"tense", "过去将来完成进行时", "tense-past-future-perfect-continuous", "", 13},
-	{"tense", "现在完成进行时", "tense-present-perfect-continuous", "", 14},
-	{"tense", "过去完成进行时", "tense-past-perfect-continuous", "", 15},
-	{"tense", "将来完成进行时", "tense-future-perfect-continuous", "", 16},
-	{"clause", "名词性从句", "clause-noun", "", 1},
-	{"clause", "定语从句", "clause-relative", "", 2},
-	{"clause", "状语从句", "clause-adverbial", "", 3},
-	{"sentence-elements", "句子成分进阶", "sentence-elements-advanced", "", 1},
-	{"foundations", "字母、拼读与课堂英语", "foundation-start", "", 1},
-	{"foundations", "第一批高频词", "foundation-high-frequency-words", "", 2},
-	{"phonetics", "元音：嘴巴的形状", "phonetics-vowels", "", 1},
-	{"phonetics", "辅音：气流和摩擦", "phonetics-consonants", "", 2},
-	{"phonetics", "重音、节奏与连读", "phonetics-stress-rhythm", "", 3},
-	{"vocabulary", "主题词汇：从身边开始", "vocabulary-themes", "", 1},
-	{"vocabulary", "构词法：词根、前缀与后缀", "vocabulary-word-formation", "", 2},
-	{"vocabulary", "词块、搭配与短语动词", "vocabulary-collocations", "", 3},
-	{"parts-of-speech", "名词", "parts-noun", "", 1},
-	{"parts-of-speech", "代词", "parts-pronoun-determiner", "", 2},
-	{"parts-of-speech", "动词", "verb-system", "", 3},
-	{"verb-system", "实义动词", "verb-action", "", 1},
-	{"verb-system", "系动词", "verb-linking", "", 2},
-	{"verb-system", "助动词", "verbs-forms-auxiliaries", "", 3},
-	{"verb-system", "情态动词", "verbs-modals", "", 4},
-	{"verb-system", "短语动词", "verb-phrasal", "", 5},
-	{"parts-of-speech", "形容词", "parts-adjective-adverb", "", 4},
-	{"parts-of-speech", "副词", "parts-adverb", "", 5},
-	{"parts-of-speech", "介词", "parts-function-words", "", 6},
-	{"parts-of-speech", "连词", "parts-conjunction", "", 7},
-	{"parts-of-speech", "限定词", "parts-determiner", "", 8},
-	{"parts-of-speech", "数词", "parts-numeral", "", 9},
-	{"parts-of-speech", "感叹词", "parts-interjection", "", 10},
-	{"voice-nonfinite", "被动语态", "voice-passive", "", 1},
-	{"voice-nonfinite", "不定式", "nonfinite-infinitive", "", 2},
-	{"voice-nonfinite", "动名词与分词", "nonfinite-gerund-participle", "", 3},
-	{"grammar-topics", "疑问句与否定句", "grammar-questions-negation", "", 1},
-	{"grammar-topics", "比较级与最高级", "grammar-comparison", "", 2},
-	{"grammar-topics", "条件句", "grammar-conditionals", "", 3},
-	{"grammar-topics", "虚拟语气", "grammar-subjunctive", "", 4},
-	{"grammar-topics", "直接引语与间接引语", "grammar-reported-speech", "", 5},
-	{"grammar-topics", "倒装、强调与省略", "grammar-inversion-emphasis", "", 6},
-	{"grammar-topics", "标点与大小写", "grammar-punctuation", "", 7},
-	{"functional-english", "问候、介绍与礼貌", "function-greetings", "", 1},
-	{"functional-english", "请求、建议与邀请", "function-requests", "", 2},
-	{"functional-english", "表达观点、同意与不同意", "function-opinions", "", 3},
-	{"listening", "听力入门：先抓大意", "listening-foundation", "", 1},
-	{"listening", "听力进阶：预测、定位和复盘", "listening-strategies", "", 2},
-	{"speaking", "发音、跟读与流利度", "speaking-fluency", "", 1},
-	{"speaking", "日常对话与交际策略", "speaking-conversation", "", 2},
-	{"reading", "阅读入门：从词到段落", "reading-foundation", "", 1},
-	{"reading", "阅读进阶：结构、推断与批判性阅读", "reading-strategies", "", 2},
-	{"writing", "句子、段落与连接", "writing-foundation", "", 1},
-	{"writing", "说明文、议论文与正式写作", "writing-academic", "", 2},
-	{"learning-path", "如何制定英语学习计划", "learning-plan", "", 1},
-	{"learning-path", "间隔复习、输入与输出", "learning-method", "", 2},
-	{"exam-roadmap", "考试与 CEFR 路线图", "exam-cefr-roadmap", "", 1},
+// catalogNode 目录树上的一个分类节点;entry 为该分类的默认正文(可空)
+type catalogNode struct {
+	parent, code, name, icon string
+	sort                     int
+	entry                    *catalogEntry
 }
 
-var catalogEntries = []catalogEntry{
-	{"english-system", "英语知识全景图：从声音到表达", "一张地图看懂英语的六个层次、四项技能和不同阶段的学习重点。", englishSystemMd, 1, 7, 0},
-	{"foundations", "英语入门总览：先会用，再学规则", "从声音、词、短句和日常场景建立第一座英语小屋。", foundationsMd, 1, 2, 0},
-	{"foundation-start", "字母、拼读与课堂英语", "认识字母名、字母音和最常用的课堂指令。", foundationStartMd, 1, 2, 1},
-	{"foundation-high-frequency-words", "第一批高频词：I、you、be 和 have", "用最常见的小词组成自己的第一批句子。", foundationWordsMd, 1, 2, 2},
-	{"tense-future-continuous", "将来进行时 (Future Continuous)", "表示将来某一时刻正在进行的动作。", tenseFutureContinuousMd, 5, 6, 9},
-	{"tense-past-future", "过去将来时 (Future in the Past)", "从过去的视角描述将来：would do。", tensePastFutureMd, 5, 6, 10},
-	{"tense-past-future-continuous", "过去将来进行时", "表示从过去看将来某时正在进行。", tensePastFutureContinuousMd, 6, 7, 11},
-	{"tense-past-future-perfect", "过去将来完成时", "表示从过去看将来某时已经完成。", tensePastFuturePerfectMd, 6, 7, 12},
-	{"tense-past-future-perfect-continuous", "过去将来完成进行时", "表示从过去看将来某时已持续一段时间。", tensePastFuturePerfectContinuousMd, 7, 7, 13},
-	{"tense-present-perfect-continuous", "现在完成进行时", "have/has been doing：动作从过去持续到现在。", tensePresentPerfectContinuousMd, 5, 6, 14},
-	{"tense-past-perfect-continuous", "过去完成进行时", "had been doing：过去某时之前一直在做。", tensePastPerfectContinuousMd, 6, 7, 15},
-	{"tense-future-perfect-continuous", "将来完成进行时", "到未来某时将已经持续一段时间。", tenseFuturePerfectContinuousMd, 6, 7, 16},
-	{"clause-noun", "名词性从句：把一句话当成名词", "that、whether、what、who 引导的主语、宾语和表语从句。", nounClauseMd, 4, 7, 1},
-	{"clause-relative", "定语从句：给名词加说明", "who、which、that 和 whose 把两个信息接成一句话。", relativeClauseMd, 4, 6, 2},
-	{"clause-adverbial", "状语从句：时间、原因、条件和让步", "because、when、if、although 等连接逻辑关系。", adverbialClauseMd, 3, 7, 3},
-	{"sentence-elements", "主语：句子是谁或什么", "找到动作的发出者、状态的承受者，以及 it、there 等形式主语。", sentenceSubjectMd, 1, 4, 1},
-	{"sentence-elements", "谓语：句子的发动机", "用实义动词、助动词和系动词说清楚发生了什么。", sentencePredicateMd, 1, 4, 2},
-	{"sentence-elements", "宾语：动作指向谁或什么", "识别直接宾语、间接宾语，以及代词和从句作宾语。", sentenceObjectMd, 1, 4, 3},
-	{"sentence-elements", "表语：说明主语是什么或怎么样", "掌握系动词后面的名词、形容词和其他表语结构。", sentenceComplementMd, 1, 4, 4},
-	{"sentence-elements", "定语：给名词加说明", "用形容词、介词短语和定语从句描述人或事物。", sentenceAttributeMd, 2, 5, 5},
-	{"sentence-elements", "状语：补充时间、地点和方式", "说明动作何时、何地、如何发生，以及原因、条件和目的。", sentenceAdverbialMd, 1, 5, 6},
-	{"sentence-elements", "补语：把意思补完整", "理解宾语补足语和主语补足语，区分补语与普通状语。", sentenceObjectComplementMd, 3, 6, 7},
-	{"sentence-elements-advanced", "长句拆解：主干、修饰和逻辑", "面对长难句先找谓语和主干，再处理插入与从句。", sentenceAdvancedMd, 4, 7, 1},
-	{"phonetics-vowels", "元音：嘴巴的形状", "用口型、舌位和长短音区分容易混淆的元音。", vowelsMd, 1, 4, 1},
-	{"phonetics-consonants", "辅音：气流和摩擦", "掌握清浊音、摩擦音和汉语里不常见的声音。", consonantsMd, 1, 4, 2},
-	{"phonetics-stress-rhythm", "重音、节奏与连读", "英语不是每个词都同样重，节奏会帮助你听懂和说得自然。", stressRhythmMd, 2, 5, 3},
-	{"vocabulary-themes", "主题词汇：从身边开始", "家庭、学校、食物、天气、身体、城市、旅行等高频主题。", themesMd, 1, 4, 1},
-	{"vocabulary-word-formation", "构词法：词根、前缀与后缀", "从 happy、unhappy、happiness 看懂单词家族。", wordFormationMd, 4, 7, 2},
-	{"vocabulary-collocations", "词块、搭配与短语动词", "记住词语常和谁一起出现，表达会更准确自然。", collocationsMd, 3, 7, 3},
-	{"parts-noun", "名词与复数：数得清才说得准", "可数/不可数、规则复数、不规则复数和所有格。", nounsMd, 1, 4, 1},
-	{"parts-pronoun-determiner", "代词与限定词", "I/me、this/that、some/any、each/every 的用法地图。", pronounsMd, 2, 6, 2},
-	{"verb-action", "实义动词：表达动作和状态", "run、know、write 等动词直接表达动作、变化或状态。", actionVerbMd, 1, 4, 1},
-	{"verb-linking", "系动词：连接主语和说明", "be、become、seem、feel 等系动词后面通常接表语。", linkingVerbMd, 2, 5, 2},
-	{"parts-adjective-adverb", "形容词与副词", "描述事物、动作和程度，理解 -ly 与位置变化。", adjectivesMd, 2, 5, 3},
-	{"parts-function-words", "介词、连词与感叹词", "用小词表达空间、时间、原因、转折和情绪。", functionWordsMd, 2, 6, 4},
-	{"verbs-forms-auxiliaries", "动词形式与助动词", "原形、三单、过去式、分词，以及 do/be/have 如何帮忙。", verbFormsMd, 2, 6, 1},
-	{"verbs-modals", "情态动词：能力、义务和推测", "can、must、should、may、might 等表达态度和可能性。", modalsMd, 3, 7, 2},
-	{"verb-phrasal", "短语动词：动词加小词", "look up、give up、turn on 等组合常有新的整体含义。", phrasalVerbMd, 3, 6, 5},
-	{"parts-adverb", "副词：说明动作和程度", "副词修饰动词、形容词或整个句子，表达时间、方式和程度。", adverbsMd, 2, 5, 5},
-	{"parts-conjunction", "连词：把意思连接起来", "and、but、because、although 等词表达并列和逻辑关系。", conjunctionsMd, 2, 6, 7},
-	{"parts-determiner", "限定词：限定名词范围", "a、the、this、some、each 等词帮助我们确定名词指什么。", determinersMd, 2, 5, 8},
-	{"parts-numeral", "数词：表达数量和顺序", "基数词、序数词和数量表达让信息更准确。", numeralsMd, 1, 4, 9},
-	{"parts-interjection", "感叹词：表达即时情绪", "oh、wow、ouch 等短词表达惊讶、疼痛、赞叹等反应。", interjectionsMd, 1, 3, 10},
-	{"voice-passive", "被动语态：关注事情而不是谁做的", "be + 过去分词，以及时态、情态动词和 get-passive。", passiveMd, 4, 7, 1},
-	{"nonfinite-infinitive", "不定式：to do 的多种角色", "作目的、主语、宾语、宾补和后置修饰。", infinitiveMd, 4, 7, 2},
-	{"nonfinite-gerund-participle", "动名词与分词", "doing 可以是名词，也可以是进行/修饰的一部分。", gerundParticipleMd, 4, 7, 3},
-	{"grammar-questions-negation", "疑问句与否定句", "一般疑问、特殊疑问、反意疑问和 not 的位置。", questionsMd, 1, 5, 1},
-	{"grammar-comparison", "比较级与最高级", "比较两者、多者以及 as...as、less、the more...the more。", comparisonMd, 2, 6, 2},
-	{"grammar-conditionals", "条件句：如果……就……", "零、一、二、三条件句和混合条件句的时间与真实程度。", conditionalsMd, 4, 7, 3},
-	{"grammar-subjunctive", "虚拟语气：与事实相反的想象", "wish、if、as if 和正式建议中的虚拟表达。", subjunctiveMd, 5, 7, 4},
-	{"grammar-reported-speech", "直接引语与间接引语", "转述别人说的话时，处理时态、人称、指示词和问句。", reportedSpeechMd, 4, 7, 5},
-	{"grammar-inversion-emphasis", "倒装、强调与省略", "让句子更正式、更有重点：only、never、it-cleft 等结构。", inversionMd, 6, 7, 6},
-	{"grammar-punctuation", "标点与大小写", "逗号、句号、冒号、分号、引号和英文标题大小写。", punctuationMd, 2, 7, 7},
-	{"function-greetings", "问候、介绍与礼貌", "从 Hello 到 Nice to meet you，在不同关系中选择合适表达。", greetingsMd, 1, 3, 1},
-	{"function-requests", "请求、建议与邀请", "Can you...?、Would you mind...?、Why don't we...? 的语气梯度。", requestsMd, 2, 5, 2},
-	{"function-opinions", "表达观点、同意与不同意", "I think、In my view、I see your point but... 让交流更有层次。", opinionsMd, 3, 7, 3},
-	{"listening-foundation", "听力入门：先抓大意", "从关键词、语气、场景和图片线索建立听力信心。", listeningFoundationMd, 1, 3, 1},
-	{"listening-strategies", "听力进阶：预测、定位和复盘", "听前预测、听中记关键词、听后对照文本，形成闭环。", listeningStrategiesMd, 3, 7, 2},
-	{"speaking-fluency", "发音、跟读与流利度", "从单词准确到意群流畅，练习重音、停顿和自我修正。", speakingFluencyMd, 1, 5, 1},
-	{"speaking-conversation", "日常对话与交际策略", "开启话题、追问、澄清、接话和结束对话。", conversationMd, 2, 7, 2},
-	{"reading-foundation", "阅读入门：从词到段落", "先看标题和图片，再找主旨、细节和上下文线索。", readingFoundationMd, 1, 4, 1},
-	{"reading-strategies", "阅读进阶：结构、推断与批判性阅读", "区分事实和观点，理解指代、态度、论证和作者意图。", readingStrategiesMd, 4, 7, 2},
-	{"writing-foundation", "句子、段落与连接", "从完整句开始，写出有主题句、支持句和结尾的段落。", writingFoundationMd, 2, 5, 1},
-	{"writing-academic", "说明文、议论文与正式写作", "规划观点、组织论据、使用连接词并完成修改清单。", writingAcademicMd, 4, 7, 2},
-	{"learning-plan", "如何制定英语学习计划", "按目标、水平、时间和反馈设计可坚持的学习循环。", learningPlanMd, 1, 7, 1},
-	{"learning-method", "间隔复习、输入与输出", "把听读输入变成说写输出，使用小步、频繁、可测量的练习。", learningMethodMd, 1, 7, 2},
-	{"exam-cefr-roadmap", "考试与 CEFR 路线图", "把 Pre-A1、A1、A2、B1、B2、C1、C2 与学习目标对应起来。", examRoadmapMd, 1, 7, 1},
+func ent(title, summary, md string, min, max int) *catalogEntry {
+	return &catalogEntry{title: title, summary: summary, md: md, min: min, max: max}
 }
 
-func ensureContentCatalog(db *gorm.DB) error {
-	ids := map[string]int{}
-	var existingCategories []models.WikiCategory
-	if err := db.Select("id, code").Find(&existingCategories).Error; err != nil {
-		return err
-	}
-	for _, category := range existingCategories {
-		ids[category.Code] = category.Id
-	}
-	for _, seed := range categorySeeds {
-		var category models.WikiCategory
-		err := db.Where("code = ?", seed.code).First(&category).Error
-		if err == nil {
-			ids[seed.code] = category.Id
-			continue
-		}
-		if err != gorm.ErrRecordNotFound {
-			return err
-		}
-		parentID := 0
-		if seed.parent != "" {
-			parentID = ids[seed.parent]
-			if parentID == 0 {
-				return gorm.ErrRecordNotFound
-			}
-		}
-		category = models.WikiCategory{ParentId: parentID, Name: seed.name, Code: seed.code, Icon: seed.icon, Sort: seed.sort}
-		if err := db.Create(&category).Error; err != nil {
-			return err
-		}
-		ids[seed.code] = category.Id
-	}
-	if err := syncPartsOfSpeechCategories(db, ids); err != nil {
-		return err
-	}
-
-	for _, seed := range catalogEntries {
-		categoryID := ids[seed.category]
-		if categoryID == 0 {
-			return gorm.ErrRecordNotFound
-		}
-		var existing models.WikiEntry
-		err := db.Where("category_id = ? AND title = ?", categoryID, seed.title).First(&existing).Error
-		if err == nil {
-			continue
-		}
-		if err != gorm.ErrRecordNotFound {
-			return err
-		}
-		entry := models.WikiEntry{CategoryId: categoryID, Title: seed.title, Summary: seed.summary, ContentMd: seed.md, CefrMin: seed.min, CefrMax: seed.max, Status: "published", Sort: seed.sort}
-		if err := db.Create(&entry).Error; err != nil {
-			return err
+// tenseEntry 从 seed_content.go 的 tenseEntries 里取某个时态分类的默认正文
+func tenseEntry(code string) *catalogEntry {
+	for _, e := range tenseEntries {
+		if e.catCode == code {
+			return ent(e.title, e.summary, e.md, e.min, e.max)
 		}
 	}
 	return nil
 }
 
-// syncPartsOfSpeechCategories upgrades the original flat/combined menu in-place.
-// Category codes are kept stable so existing entries and user edits remain attached.
-func syncPartsOfSpeechCategories(db *gorm.DB, ids map[string]int) error {
-	type categoryUpdate struct {
-		code, parent, name string
-		sort               int
+// catalogNodes 九章目录树。分类名/code/排序/图标照抄内容主库,改动请先改库再同步这里。
+func catalogNodes() []catalogNode {
+	return []catalogNode{
+		// ── 预备篇 · 语音入门 ──
+		{"", "ch-phonics", "预备篇 · 语音入门", "", 1, nil},
+		{"ch-phonics", "phonetics", "英语音标", "icon-sound", 1,
+			ent("英语音标：让耳朵先找到方向", "认识元音、辅音和重音，用声音帮助记单词。", phoneticsMd, 1, 3)}, // 补充:库里该分类为空
+		{"phonetics", "phonetics-vowels", "元音 (Vowels)", "", 1, // 补充
+			ent("元音：嘴巴的形状", "用口型、舌位和长短音区分容易混淆的元音。", vowelsMd, 1, 4)},
+		{"phonetics", "phonetics-consonants", "辅音 (Consonants)", "", 2, // 补充
+			ent("辅音：气流和摩擦", "掌握清浊音、摩擦音和汉语里不常见的声音。", consonantsMd, 1, 4)},
+		{"phonetics", "phonetics-stress-rhythm", "重音、节奏与连读", "", 3, // 补充
+			ent("重音、节奏与连读", "英语不是每个词都同样重，节奏会帮助你听懂和说得自然。", stressRhythmMd, 2, 5)},
+		{"ch-phonics", "phonics-letters", "字母与拼读 (Phonics)", "", 2, // 补充
+			ent("字母、拼读与课堂英语", "认识字母名、字母音和最常用的课堂指令。", foundationStartMd, 1, 2)},
+
+		// ── 第一章 · 词类 ──(各词类库里已有正文,以下正文只作空库兜底)
+		{"", "word-class", "第一章 · 词类", "", 2, nil},
+		{"word-class", "pos-noun", "名词", "", 1,
+			ent("名词与复数：数得清才说得准", "可数/不可数、规则复数、不规则复数和所有格。", nounsMd, 1, 4)},
+		{"word-class", "pos-pronoun", "代词", "", 2,
+			ent("代词与限定词", "I/me、this/that、some/any、each/every 的用法地图。", pronounsMd, 2, 6)},
+		{"word-class", "pos-verb", "动词", "", 3,
+			ent("动词形式与助动词", "原形、三单、过去式、分词，以及 do/be/have 如何帮忙。", verbFormsMd, 2, 6)},
+		{"word-class", "pos-adjective", "形容词", "", 4,
+			ent("形容词与副词", "描述事物、动作和程度，理解 -ly 与位置变化。", adjectivesMd, 2, 5)},
+		{"word-class", "pos-adverb", "副词", "", 5,
+			ent("副词：说明动作和程度", "副词修饰动词、形容词或整个句子，表达时间、方式和程度。", adverbsMd, 2, 5)},
+		{"word-class", "pos-numeral", "数词", "", 6,
+			ent("数词：表达数量和顺序", "基数词、序数词和数量表达让信息更准确。", numeralsMd, 1, 4)},
+		{"word-class", "pos-article", "冠词", "", 7, nil},
+		{"word-class", "pos-preposition", "介词", "", 8,
+			ent("介词、连词与感叹词", "用小词表达空间、时间、原因、转折和情绪。", functionWordsMd, 2, 6)},
+		{"word-class", "pos-conjunction", "连词", "", 9,
+			ent("连词：把意思连接起来", "and、but、because、although 等词表达并列和逻辑关系。", conjunctionsMd, 2, 6)},
+		{"word-class", "pos-interjection", "感叹词", "", 10,
+			ent("感叹词：表达即时情绪", "oh、wow、ouch 等短词表达惊讶、疼痛、赞叹等反应。", interjectionsMd, 1, 3)},
+
+		// ── 第二章 · 句子成分 ──
+		{"", "sentence-elements", "第二章 · 句子成分", "", 3,
+			ent("句子成分：谁在做什么？", "找到句子的积木：主语、谓语、宾语、表语和修饰语。", sentenceElementsMd, 1, 4)},
+		{"sentence-elements", "se-subject", "主语 (Subject)", "", 1,
+			ent("主语：句子是谁或什么", "找到动作的发出者、状态的承受者，以及 it、there 等形式主语。", sentenceSubjectMd, 1, 4)},
+		{"sentence-elements", "se-predicate", "谓语 (Predicate)", "", 2,
+			ent("谓语：句子的发动机", "用实义动词、助动词和系动词说清楚发生了什么。", sentencePredicateMd, 1, 4)},
+		{"sentence-elements", "se-object", "宾语 (Object)", "", 3,
+			ent("宾语：动作指向谁或什么", "识别直接宾语、间接宾语，以及代词和从句作宾语。", sentenceObjectMd, 1, 4)},
+		{"sentence-elements", "se-predicative", "表语 (Predicative)", "", 4,
+			ent("表语：说明主语是什么或怎么样", "掌握系动词后面的名词、形容词和其他表语结构。", sentenceComplementMd, 1, 4)},
+		{"sentence-elements", "se-attribute", "定语 (Attribute)", "", 5,
+			ent("定语：给名词加说明", "用形容词、介词短语和定语从句描述人或事物。", sentenceAttributeMd, 2, 5)},
+		{"sentence-elements", "se-adverbial", "状语 (Adverbial)", "", 6,
+			ent("状语：补充时间、地点和方式", "说明动作何时、何地、如何发生，以及原因、条件和目的。", sentenceAdverbialMd, 1, 5)},
+		{"sentence-elements", "se-complement", "补语 (Complement)", "", 7,
+			ent("补语：把意思补完整", "理解宾语补足语和主语补足语，区分补语与普通状语。", sentenceObjectComplementMd, 3, 6)},
+		{"sentence-elements", "linking-verb", "系动词", "", 8,
+			ent("系动词：连接主语和说明", "be、become、seem、feel 等系动词后面通常接表语。", linkingVerbMd, 2, 5)},
+		{"sentence-elements", "sentence-elements-advanced", "长句拆解", "", 9, // 补充
+			ent("长句拆解：主干、修饰和逻辑", "面对长难句先找谓语和主干，再处理插入与从句。", sentenceAdvancedMd, 4, 7)},
+
+		// ── 第三章 · 五大基本句型 ──
+		{"", "basic-sentence-patterns", "第三章 · 五大基本句型", "", 4,
+			ent("五种基本句型：句子骨架", "用五个骨架读懂和造出大多数基础英语句子。", basicPatternsMd, 1, 4)},
+		{"basic-sentence-patterns", "pattern-sv", "主谓 (S+V)", "", 1, nil},
+		{"basic-sentence-patterns", "pattern-svp", "主系表 (S+V+P)", "", 2, nil},
+		{"basic-sentence-patterns", "pattern-svo", "主谓宾 (S+V+O)", "", 3, nil},
+		{"basic-sentence-patterns", "pattern-svoo", "双宾语 (S+V+IO+DO)", "", 4, nil},
+		{"basic-sentence-patterns", "pattern-svoc", "复合宾语 (S+V+O+C)", "", 5, nil},
+
+		// ── 第四章 · 句子种类 ──
+		{"", "sentence-mood", "第四章 · 句子种类", "", 5, nil},
+		{"sentence-mood", "mood-declarative", "陈述句 (Declarative)", "", 1, nil},
+		{"sentence-mood", "mood-interrogative", "疑问句 (Interrogative)", "", 2,
+			ent("疑问句与否定句", "一般疑问、特殊疑问、反意疑问和 not 的位置。", questionsMd, 1, 5)},
+		{"sentence-mood", "mood-imperative", "祈使句 (Imperative)", "", 3, nil},
+		{"sentence-mood", "mood-exclamatory", "感叹句 (Exclamatory)", "", 4, nil},
+
+		// ── 第五章 · 动词时态 ──(16 时态库里都有正文)
+		{"", "tense", "第五章 · 动词时态", "icon-clock-circle", 6,
+			ent("英语时态总览", "时态 = 时间 × 状态,一张图看懂 16 种时态", tenseIntroMd, 1, 7)},
+		{"tense", "tense-group-simple", "一般时态", "", 1, nil},
+		{"tense", "tense-group-present", "现在时态", "", 2, nil},
+		{"tense", "tense-group-past", "过去时态", "", 3, nil},
+		{"tense", "tense-group-future", "将来时态", "", 4, nil},
+		{"tense-group-simple", "tense-simple-present", "一般现在时", "", 1, tenseEntry("tense-simple-present")},
+		{"tense-group-simple", "tense-simple-past", "一般过去时", "", 2, tenseEntry("tense-simple-past")},
+		{"tense-group-simple", "tense-simple-future", "一般将来时", "", 3, tenseEntry("tense-simple-future")},
+		{"tense-group-present", "tense-present-continuous", "现在进行时", "", 1, tenseEntry("tense-present-continuous")},
+		{"tense-group-present", "tense-present-perfect", "现在完成时", "", 2, tenseEntry("tense-present-perfect")},
+		{"tense-group-present", "tense-present-perfect-continuous", "现在完成进行时", "", 3,
+			ent("现在完成进行时", "have/has been doing：动作从过去持续到现在。", tensePresentPerfectContinuousMd, 5, 6)},
+		{"tense-group-past", "tense-past-continuous", "过去进行时", "", 1, tenseEntry("tense-past-continuous")},
+		{"tense-group-past", "tense-past-perfect", "过去完成时", "", 2, tenseEntry("tense-past-perfect")},
+		{"tense-group-past", "tense-past-perfect-continuous", "过去完成进行时", "", 3,
+			ent("过去完成进行时", "had been doing：过去某时之前一直在做。", tensePastPerfectContinuousMd, 6, 7)},
+		{"tense-group-past", "tense-past-future", "过去将来时", "", 4,
+			ent("过去将来时 (Future in the Past)", "从过去的视角描述将来：would do。", tensePastFutureMd, 5, 6)},
+		{"tense-group-past", "tense-past-future-continuous", "过去将来进行时", "", 5,
+			ent("过去将来进行时", "表示从过去看将来某时正在进行。", tensePastFutureContinuousMd, 6, 7)},
+		{"tense-group-past", "tense-past-future-perfect", "过去将来完成时", "", 6,
+			ent("过去将来完成时", "表示从过去看将来某时已经完成。", tensePastFuturePerfectMd, 6, 7)},
+		{"tense-group-past", "tense-past-future-perfect-continuous", "过去将来完成进行时", "", 7,
+			ent("过去将来完成进行时", "表示从过去看将来某时已持续一段时间。", tensePastFuturePerfectContinuousMd, 7, 7)},
+		{"tense-group-future", "tense-future-continuous", "将来进行时", "", 1,
+			ent("将来进行时 (Future Continuous)", "表示将来某一时刻正在进行的动作。", tenseFutureContinuousMd, 5, 6)},
+		{"tense-group-future", "tense-future-perfect", "将来完成时", "", 2, tenseEntry("tense-future-perfect")},
+		{"tense-group-future", "tense-future-perfect-continuous", "将来完成进行时", "", 3,
+			ent("将来完成进行时", "到未来某时将已经持续一段时间。", tenseFuturePerfectContinuousMd, 6, 7)},
+
+		// ── 第六章 · 非谓语动词 ──
+		{"", "non-finite", "第六章 · 非谓语动词", "icon-link", 7, nil},
+		{"non-finite", "nf-infinitive", "不定式 (to do)", "", 1,
+			ent("不定式：to do 的多种角色", "作目的、主语、宾语、宾补和后置修饰。", infinitiveMd, 4, 7)},
+		{"non-finite", "nf-gerund", "动名词 (doing)", "", 2,
+			ent("动名词与分词", "doing 可以是名词，也可以是进行/修饰的一部分。", gerundParticipleMd, 4, 7)},
+		{"non-finite", "nf-present-participle", "现在分词 (doing)", "", 3, nil},
+		{"non-finite", "nf-past-participle", "过去分词 (done)", "", 4, nil},
+		{"non-finite", "nf-compare", "易混辨析(to do vs doing)", "", 5, nil},
+
+		// ── 第七章 · 从句 ──
+		{"", "clause", "第七章 · 从句", "icon-branch", 8, nil},
+		{"clause", "clause-noun", "名词性从句", "", 1,
+			ent("名词性从句：把一句话当成名词", "that、whether、what、who 引导的主语、宾语和表语从句。", nounClauseMd, 4, 7)},
+		{"clause", "clause-attributive", "定语从句", "", 2,
+			ent("定语从句：给名词加说明", "who、which、that 和 whose 把两个信息接成一句话。", relativeClauseMd, 4, 6)},
+		{"clause", "clause-adverbial", "状语从句", "", 3,
+			ent("状语从句：时间、原因、条件和让步", "because、when、if、although 等连接逻辑关系。", adverbialClauseMd, 3, 7)},
+		// if 引导的条件句是状语从句的一类;零/一/二/三类条件句的时间线在「状语从句」正文里没展开
+		{"clause-adverbial", "clause-conditional", "条件句 (If)", "", 1, // 补充
+			ent("条件句：如果……就……", "零、一、二、三条件句和混合条件句的时间与真实程度。", conditionalsMd, 4, 7)},
+
+		// ── 附录 · 词汇积累 ──
+		{"", "vocabulary", "附录 · 词汇积累", "icon-bookmark", 9,
+			ent("词汇学习地图：从会认到会用", "按主题、词块和间隔复习积累能真正开口的词汇。", vocabularyMd, 1, 7)}, // 补充:库里该分类为空
+		{"vocabulary", "vocabulary-high-frequency", "高频小词", "", 1, // 补充
+			ent("第一批高频词：I、you、be 和 have", "用最常见的小词组成自己的第一批句子。", foundationWordsMd, 1, 2)},
+		{"vocabulary", "vocabulary-themes", "主题词汇", "", 2, // 补充
+			ent("主题词汇：从身边开始", "家庭、学校、食物、天气、身体、城市、旅行等高频主题。", themesMd, 1, 4)},
+		{"vocabulary", "vocabulary-word-formation", "构词法", "", 3, // 补充
+			ent("构词法：词根、前缀与后缀", "从 happy、unhappy、happiness 看懂单词家族。", wordFormationMd, 4, 7)},
+		{"vocabulary", "vocabulary-collocations", "词块与搭配", "", 4, // 补充
+			ent("词块、搭配与短语动词", "记住词语常和谁一起出现，表达会更准确自然。", collocationsMd, 3, 7)},
+		{"vocabulary", "vocabulary-phrasal-verbs", "短语动词", "", 5, // 补充
+			ent("短语动词：动词加小词", "look up、give up、turn on 等组合常有新的整体含义。", phrasalVerbMd, 3, 6)},
 	}
-	updates := []categoryUpdate{
-		{"parts-noun", "parts-of-speech", "名词", 1},
-		{"parts-pronoun-determiner", "parts-of-speech", "代词", 2},
-		{"verb-system", "parts-of-speech", "动词", 3},
-		{"verb-action", "verb-system", "实义动词", 1},
-		{"verb-linking", "verb-system", "系动词", 2},
-		{"verbs-forms-auxiliaries", "verb-system", "助动词", 3},
-		{"verbs-modals", "verb-system", "情态动词", 4},
-		{"verb-phrasal", "verb-system", "短语动词", 5},
-		{"parts-adjective-adverb", "parts-of-speech", "形容词", 4},
-		{"parts-adverb", "parts-of-speech", "副词", 5},
-		{"parts-function-words", "parts-of-speech", "介词", 6},
-		{"parts-conjunction", "parts-of-speech", "连词", 7},
-		{"parts-determiner", "parts-of-speech", "限定词", 8},
-		{"parts-numeral", "parts-of-speech", "数词", 9},
-		{"parts-interjection", "parts-of-speech", "感叹词", 10},
+}
+
+// unplacedEntry 已写好但暂不入库的正文:九章里没有合适的位置,或内容已被现有条目覆盖。
+// 种子不会写入它们;要上线时先在库里建好对应章节/分类,再把它挪进 catalogNodes。
+type unplacedEntry struct {
+	catalogEntry
+	reason string
+}
+
+var unplacedCatalog = []unplacedEntry{
+	// 导读类:不属于任何一章,适合做首页/「导读」页
+	{catalogEntry{"英语知识全景图：从声音到表达", "一张地图看懂英语的六个层次、四项技能和不同阶段的学习重点。", englishSystemMd, 1, 7}, "导读性质,九章里无位置;建议做成首页或新增「导读」"},
+	{catalogEntry{"英语入门总览：先会用，再学规则", "从声音、词、短句和日常场景建立第一座英语小屋。", foundationsMd, 1, 2}, "导读性质,同上"},
+
+	// 内容已被现有条目覆盖(放进去会和已有正文重复,或把单篇页变成卡片列表)
+	{catalogEntry{"名词、冠词、介词：给事物贴标签", "从 a/an/the 到 in/on/at，掌握最常用的小词。", nounArticlePrepMd, 1, 4}, "第一章 名词/冠词/介词 三篇已覆盖"},
+	{catalogEntry{"实义动词：表达动作和状态", "run、know、write 等动词直接表达动作、变化或状态。", actionVerbMd, 1, 4}, "第一章「动词 (Verb)」已覆盖;如要细分可作 pos-verb 的子分类"},
+	{catalogEntry{"情态动词：能力、义务和推测", "can、must、should、may、might 等表达态度和可能性。", modalsMd, 3, 7}, "第一章「动词 (Verb)」已覆盖;如要细分可作 pos-verb 的子分类"},
+	{catalogEntry{"限定词：限定名词范围", "a、the、this、some、each 等词帮助我们确定名词指什么。", determinersMd, 2, 5}, "十大词类无「限定词」,冠词/代词两篇已覆盖"},
+	{catalogEntry{"比较级与最高级", "比较两者、多者以及 as...as、less、the more...the more。", comparisonMd, 2, 6}, "第一章「形容词 (Adjective)」已覆盖;如要细分可作 pos-adjective 的子分类"},
+
+	// 语法专题:九章里没有「语态 / 特殊句式」章
+	{catalogEntry{"被动语态：关注事情而不是谁做的", "be + 过去分词，以及时态、情态动词和 get-passive。", passiveMd, 4, 7}, "需新章(建议「特殊句式与语态」)"},
+	{catalogEntry{"虚拟语气：与事实相反的想象", "wish、if、as if 和正式建议中的虚拟表达。", subjunctiveMd, 5, 7}, "需新章(建议「特殊句式与语态」)"},
+	{catalogEntry{"直接引语与间接引语", "转述别人说的话时，处理时态、人称、指示词和问句。", reportedSpeechMd, 4, 7}, "需新章(建议「特殊句式与语态」)"},
+	{catalogEntry{"倒装、强调与省略", "让句子更正式、更有重点：only、never、it-cleft 等结构。", inversionMd, 6, 7}, "需新章(建议「特殊句式与语态」)"},
+	{catalogEntry{"标点与大小写", "逗号、句号、冒号、分号、引号和英文标题大小写。", punctuationMd, 2, 7}, "属写作规范,需新章(建议「听说读写」写作部分)"},
+
+	// 功能英语与四项技能:九章是语音 + 语法 + 词汇体系,没有技能类章节
+	{catalogEntry{"问候、介绍与礼貌", "从 Hello 到 Nice to meet you，在不同关系中选择合适表达。", greetingsMd, 1, 3}, "需新章(建议「附录 · 听说读写」或「功能英语」)"},
+	{catalogEntry{"请求、建议与邀请", "Can you...?、Would you mind...?、Why don't we...? 的语气梯度。", requestsMd, 2, 5}, "同上"},
+	{catalogEntry{"表达观点、同意与不同意", "I think、In my view、I see your point but... 让交流更有层次。", opinionsMd, 3, 7}, "同上"},
+	{catalogEntry{"听力入门：先抓大意", "从关键词、语气、场景和图片线索建立听力信心。", listeningFoundationMd, 1, 3}, "需新章(建议「附录 · 听说读写」)"},
+	{catalogEntry{"听力进阶：预测、定位和复盘", "听前预测、听中记关键词、听后对照文本，形成闭环。", listeningStrategiesMd, 3, 7}, "同上"},
+	{catalogEntry{"发音、跟读与流利度", "从单词准确到意群流畅，练习重音、停顿和自我修正。", speakingFluencyMd, 1, 5}, "同上"},
+	{catalogEntry{"日常对话与交际策略", "开启话题、追问、澄清、接话和结束对话。", conversationMd, 2, 7}, "同上"},
+	{catalogEntry{"阅读入门：从词到段落", "先看标题和图片，再找主旨、细节和上下文线索。", readingFoundationMd, 1, 4}, "同上"},
+	{catalogEntry{"阅读进阶：结构、推断与批判性阅读", "区分事实和观点，理解指代、态度、论证和作者意图。", readingStrategiesMd, 4, 7}, "同上"},
+	{catalogEntry{"句子、段落与连接", "从完整句开始，写出有主题句、支持句和结尾的段落。", writingFoundationMd, 2, 5}, "同上"},
+	{catalogEntry{"说明文、议论文与正式写作", "规划观点、组织论据、使用连接词并完成修改清单。", writingAcademicMd, 4, 7}, "同上"},
+
+	// 学习方法与考试
+	{catalogEntry{"如何制定英语学习计划", "按目标、水平、时间和反馈设计可坚持的学习循环。", learningPlanMd, 1, 7}, "需新章(建议「附录 · 学习方法与考试路线」)"},
+	{catalogEntry{"间隔复习、输入与输出", "把听读输入变成说写输出，使用小步、频繁、可测量的练习。", learningMethodMd, 1, 7}, "同上"},
+	{catalogEntry{"考试与 CEFR 路线图", "把 Pre-A1、A1、A2、B1、B2、C1、C2 与学习目标对应起来。", examRoadmapMd, 1, 7}, "同上"},
+}
+
+// ensureContentCatalog 按 catalogNodes 只补缺(规则见文件头注释)。调用方负责事务。
+func ensureContentCatalog(db *gorm.DB, nodes []catalogNode) error {
+	var all []models.WikiCategory
+	if err := db.Unscoped().Select("id, code, deleted_at").Find(&all).Error; err != nil {
+		return err
 	}
-	for _, update := range updates {
-		id := ids[update.code]
-		parentID := ids[update.parent]
-		if id == 0 || parentID == 0 {
-			return gorm.ErrRecordNotFound
+	known := make(map[string]bool, len(all)) // 库里出现过的 code(含软删除)
+	live := make(map[string]int, len(all))   // 未删除分类 code → id
+	for _, c := range all {
+		known[c.Code] = true
+		if !c.DeletedAt.Valid {
+			live[c.Code] = c.Id
 		}
-		if err := db.Model(&models.WikiCategory{}).Where("id = ?", id).Updates(map[string]interface{}{
-			"parent_id": parentID,
-			"name":      update.name,
-			"sort":      update.sort,
+	}
+
+	for _, n := range nodes {
+		id, ok := live[n.code]
+		if !ok {
+			if known[n.code] {
+				continue // 管理员删掉的分类,不复活(code 唯一索引也不允许重建)
+			}
+			parentID := 0
+			if n.parent != "" {
+				if parentID, ok = live[n.parent]; !ok {
+					continue // 父分类不存在/已删,整枝跳过
+				}
+			}
+			c := models.WikiCategory{ParentId: parentID, Name: n.name, Code: n.code, Icon: n.icon, Sort: n.sort}
+			if err := db.Create(&c).Error; err != nil {
+				return err
+			}
+			id = c.Id
+			known[n.code], live[n.code] = true, id
+		}
+
+		if n.entry == nil {
+			continue
+		}
+		var count int64
+		if err := db.Unscoped().Model(&models.WikiEntry{}).Where("category_id = ?", id).Count(&count).Error; err != nil {
+			return err
+		}
+		if count > 0 {
+			continue // 已有正文(含删掉的)就不动
+		}
+		e := n.entry
+		if err := db.Create(&models.WikiEntry{
+			CategoryId: id, Title: e.title, Summary: e.summary, ContentMd: e.md,
+			CefrMin: e.min, CefrMax: e.max, Status: "published", Sort: n.sort,
 		}).Error; err != nil {
 			return err
 		}
