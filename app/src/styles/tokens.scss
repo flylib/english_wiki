@@ -1,0 +1,73 @@
+// 设计令牌 —— 这一层只做「SCSS 名字 → CSS 变量」的映射。
+// 真正的三套色值在 app.scss 的 .theme-kids / .theme-teen / .theme-pro 里(按学段切换)。
+//
+// 这么做是为了主题能在运行时切换：SCSS 变量是编译期的，换不了；
+// 但把它们指向 CSS 变量之后，各组件里的 $primary 写法一个字都不用改。
+
+// —— 随主题变 ——
+$primary:      var(--c-primary);
+$primary-soft: var(--c-primary-soft);
+$primary-deep: var(--c-primary-deep);
+$accent-text:  var(--c-accent-text);
+$grad:         var(--c-grad);
+$grad-soft:    var(--c-grad-soft);
+
+$bg:           var(--c-bg);
+$card:         var(--c-card);
+$border:       var(--c-border);
+$line:         var(--c-line);
+
+$tint:         var(--c-tint);
+$tint-2:       var(--c-tint-2);
+$tint-line:    var(--c-tint-line);
+$tint-deep:    var(--c-tint-deep);
+$tint-soft:    var(--c-tint-soft);
+$tint-weak:    var(--c-tint-weak);   // 极浅的区块底色
+$tint-hair:    var(--c-tint-hair);   // 极浅的描边
+$tint-dash:    var(--c-tint-dash);   // 虚线框
+$hint-line:    var(--c-hint-line);   // 提示条描边
+
+$chip:         var(--c-chip);
+$soft-fill:    var(--c-soft-fill);   // 占位块、次级圆形底
+$hairline:     var(--c-hairline);    // 白底按钮的描边
+$control-off:  var(--c-control-off); // 开关关闭态
+$control-ring: var(--c-control-ring);// 单选未选中的圈
+$ring-track:   var(--c-ring-track);  // 进度环底色
+
+$shadow-card:    var(--c-shadow-card);
+$shadow-cta:     var(--c-shadow-cta);
+$shadow-cta-lg:  var(--c-shadow-cta-lg);
+$shadow-soft:    var(--c-shadow-soft);
+$shadow-seg:     var(--c-shadow-seg);
+$shadow-bubble:  var(--c-shadow-bubble);
+$shadow-send:    var(--c-shadow-send);
+$shadow-banner:  var(--c-shadow-banner);
+$shadow-fab:     var(--c-shadow-fab);
+
+
+// —— 不随主题变的中性色（与 theme/index.ts 的 NEUTRAL 保持一致）——
+$text:       #1F2937;
+$text-2:     #4B5563;
+$sub:        #6B7280;
+$muted:      #9CA3AF;
+$faint:      #C4B5BB;
+
+$success:    #22C55E;
+$success-bg: #F0FDF4;
+$success-fg: #16803D;
+
+$r-lg: 22px;
+$r-md: 20px;
+$r-sm: 18px;
+$r-xs: 13px;
+
+// 内容卡片圆角:小学主题更圆(24),其余 18,见 app.scss
+$r-card: var(--c-r-card);
+
+// ── 动效（docs/15 动效规范）：时长和曲线只用这几个，不要在页面里另写数字 ──
+$dur-fast: .16s;   // 按压反馈、图标颜色这类很小的变化
+$dur-base: .24s;   // 颜色、透明度、标签、开关、分段选择器
+$dur-slow: .32s;   // 弹层进出、下划线滑动、内容切换这类位移大的
+$ease: cubic-bezier(.22, .61, .36, 1);       // 标准：大多数状态变化
+$ease-out: cubic-bezier(.16, 1, .3, 1);      // 进场、跟手后的回位：起步快、落地稳（接近 iOS 的系统动画）
+$ease-in: cubic-bezier(.4, 0, 1, 1);         // 退场：慢慢起步、加速离开

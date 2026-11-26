@@ -8,6 +8,12 @@ server/static/uploads/
 web/node_modules/
 web/dist/
 
+# App / 小程序(Taro)
+app/node_modules/
+app/dist/
+app/.swc/
+app/project.private.config.json
+
 # 系统
 .DS_Store
 .idea/

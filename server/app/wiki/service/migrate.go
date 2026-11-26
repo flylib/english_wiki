@@ -19,5 +19,9 @@ func Migrate(db *gorm.DB) error {
 	if err := seedLevels(db); err != nil {
 		return err
 	}
+	// 放在 seedContent 前面:seedContent 失败会整体回滚并提前返回,不能连带影响这里
+	if err := ensureGradLevel(db); err != nil {
+		return err
+	}
 	return seedContent(db)
 }

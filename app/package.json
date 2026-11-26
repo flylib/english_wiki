@@ -1,0 +1,51 @@
+{
+  "name": "english-wiki-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "英语百科 App + 微信小程序(Taro 4 + Vue 3),骨架来自 love/app",
+  "templateInfo": {
+    "name": "default",
+    "typescript": true,
+    "css": "sass",
+    "framework": "Vue3"
+  },
+  "scripts": {
+    "dev:h5": "taro build --type h5 --watch",
+    "dev:weapp": "taro build --type weapp --watch",
+    "build:h5": "taro build --type h5",
+    "build:weapp": "taro build --type weapp"
+  },
+  "browserslist": [
+    "last 3 versions",
+    "Android >= 4.1",
+    "ios >= 9"
+  ],
+  "dependencies": {
+    "@babel/runtime": "^7.24.4",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.5.2",
+    "@tarojs/components": "4.2.1",
+    "@tarojs/helper": "4.2.1",
+    "@tarojs/plugin-framework-vue3": "4.2.1",
+    "@tarojs/plugin-platform-h5": "4.2.1",
+    "@tarojs/plugin-platform-weapp": "4.2.1",
+    "@tarojs/runtime": "4.2.1",
+    "@tarojs/shared": "4.2.1",
+    "@tarojs/taro": "4.2.1",
+    "vue": "^3.5.42"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^8.5.2",
+    "@capacitor/cli": "^8.5.2",
+    "@tarojs/cli": "4.2.1",
+    "@tarojs/webpack5-runner": "4.2.1",
+    "@types/webpack-env": "^1.18.5",
+    "@vue/babel-plugin-jsx": "^1.2.5",
+    "@vue/compiler-sfc": "^3.5.42",
+    "babel-preset-taro": "4.2.1",
+    "postcss": "^8.4.47",
+    "sass": "^1.79.4",
+    "typescript": "^5.6.2",
+    "vue-loader": "^17.4.2"
+  }
+}

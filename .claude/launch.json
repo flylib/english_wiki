@@ -4,9 +4,35 @@
     {
       "name": "web",
       "runtimeExecutable": "corepack",
-      "runtimeArgs": ["pnpm", "dev"],
+      "runtimeArgs": [
+        "pnpm",
+        "dev"
+      ],
       "cwd": "web",
       "port": 1798
+    },
+    {
+      "name": "web-1800",
+      "runtimeExecutable": "corepack",
+      "runtimeArgs": [
+        "pnpm",
+        "dev",
+        "--port",
+        "1800",
+        "--strictPort"
+      ],
+      "cwd": "web",
+      "port": 1800
+    },
+    {
+      "name": "app",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev:h5"
+      ],
+      "cwd": "app",
+      "port": 1799
     }
   ]
 }

@@ -1,0 +1,320 @@
+// ── 三套学段主题 ───────────────────────────────────────────
+// 小学 kids 暖橙,初中/高中 teen 蓝,大学/研究生 pro 青绿;色值来自 Visora 设计文件的颜色库。
+// 切换依据是用户选的学段(store.stage.theme),见 theme/index.ts。
+// 每个页面的根节点带 .theme-kids / .theme-teen / .theme-pro,变量由它往下继承。
+//
+// 加新颜色的规矩:三套都要给值,不要只加一套然后在别的里回落。
+
+// 小学:暖橙,圆角更大
+@mixin theme-kids {
+  --c-accent-text:   #E86A1A;   // 浅色底上的主题色字(标签、加粗关键词)
+  --c-primary:       #FF8A3D;
+  --c-primary-soft:  #FFB27A;
+  --c-primary-deep:  #E86A1A;
+  --c-grad:          linear-gradient(135deg, #FF8A3D, #FFB27A);
+  --c-grad-soft:     linear-gradient(135deg, #FFF1E3, #FFE6CF);
+
+  --c-bg:            #FFF9F2;
+  --c-card:          #FFFFFF;
+  --c-border:        #F6E6D6;
+  --c-line:          #FAEFE4;
+
+  --c-tint:          #FFF1E3;
+  --c-tint-2:        #FFE6CF;
+  --c-tint-line:     #FFD9B8;
+  --c-tint-deep:     #E86A1A;
+  --c-tint-soft:     #B5835F;
+  --c-tint-weak:     #FFFCF8;
+  --c-tint-hair:     #F8EADB;
+  --c-tint-dash:     #F2DCC6;
+  --c-hint-line:     #FFE2C7;
+
+  --c-chip:          #F8F5F1;
+  --c-soft-fill:     #F5EEE7;
+  --c-hairline:      #F0E4D8;
+  --c-control-off:   #ECE3DA;
+  --c-control-ring:  #E5D3C2;
+  --c-ring-track:    #F6E6D6;
+
+  --c-shadow-card:   0 4px 18px rgba(255, 138, 61, .07);
+  --c-shadow-cta:    0 6px 16px rgba(255, 138, 61, .30);
+  --c-fade-end:      rgba(255, 138, 61, .13);
+  --c-shadow-cta-lg: 0 6px 18px rgba(255, 138, 61, .34);
+  --c-shadow-soft:   0 2px 10px rgba(31, 41, 55, .06);
+  --c-shadow-seg:    0 2px 8px  rgba(255, 138, 61, .25);
+  --c-shadow-bubble: 0 3px 10px rgba(255, 138, 61, .22);
+  --c-shadow-send:   0 4px 12px rgba(255, 138, 61, .28);
+  --c-shadow-banner: 0 8px 20px rgba(255, 138, 61, .26);
+  --c-shadow-fab:    0 6px 16px rgba(255, 138, 61, .35);
+
+  --c-r-card:        24px;
+}
+
+// 初中、高中:蓝
+@mixin theme-teen {
+  --c-accent-text:   #4C6FFF;   // 浅色底上的主题色字(标签、加粗关键词)
+  --c-primary:       #4C6FFF;
+  --c-primary-soft:  #7C96FF;
+  --c-primary-deep:  #3553E0;
+  --c-grad:          linear-gradient(135deg, #4C6FFF, #7C96FF);
+  --c-grad-soft:     linear-gradient(135deg, #EEF2FF, #E3E9FF);
+
+  --c-bg:            #F6F8FF;
+  --c-card:          #FFFFFF;
+  --c-border:        #E6EBFA;
+  --c-line:          #EEF1FA;
+
+  --c-tint:          #EEF2FF;
+  --c-tint-2:        #E3E9FF;
+  --c-tint-line:     #D6DFFF;
+  --c-tint-deep:     #3553E0;
+  --c-tint-soft:     #6B7DB8;
+  --c-tint-weak:     #FAFBFF;
+  --c-tint-hair:     #E8ECFA;
+  --c-tint-dash:     #D9E0F5;
+  --c-hint-line:     #DCE3FF;
+
+  --c-chip:          #F4F6FA;
+  --c-soft-fill:     #EEF1F8;
+  --c-hairline:      #E3E8F4;
+  --c-control-off:   #DFE4EE;
+  --c-control-ring:  #CFD8EC;
+  --c-ring-track:    #E6EBFA;
+
+  --c-shadow-card:   0 4px 18px rgba(76, 111, 255, .07);
+  --c-shadow-cta:    0 6px 16px rgba(76, 111, 255, .30);
+  --c-fade-end:      rgba(76, 111, 255, .13);
+  --c-shadow-cta-lg: 0 6px 18px rgba(76, 111, 255, .34);
+  --c-shadow-soft:   0 2px 10px rgba(31, 41, 55, .06);
+  --c-shadow-seg:    0 2px 8px  rgba(76, 111, 255, .25);
+  --c-shadow-bubble: 0 3px 10px rgba(76, 111, 255, .22);
+  --c-shadow-send:   0 4px 12px rgba(76, 111, 255, .28);
+  --c-shadow-banner: 0 8px 20px rgba(76, 111, 255, .26);
+  --c-shadow-fab:    0 6px 16px rgba(76, 111, 255, .35);
+
+  --c-r-card:        18px;
+}
+
+// 大学、研究生:青绿
+@mixin theme-pro {
+  --c-accent-text:   #0F9D8A;   // 浅色底上的主题色字(标签、加粗关键词)
+  --c-primary:       #0F9D8A;
+  --c-primary-soft:  #4FC2B2;
+  --c-primary-deep:  #0B7F70;
+  --c-grad:          linear-gradient(135deg, #0F9D8A, #4FC2B2);
+  --c-grad-soft:     linear-gradient(135deg, #E6F5F2, #D6EFEA);
+
+  --c-bg:            #F5FAF9;
+  --c-card:          #FFFFFF;
+  --c-border:        #DCEEEA;
+  --c-line:          #EAF4F2;
+
+  --c-tint:          #E6F5F2;
+  --c-tint-2:        #D6EFEA;
+  --c-tint-line:     #C3E6DF;
+  --c-tint-deep:     #0B7F70;
+  --c-tint-soft:     #5F8F88;
+  --c-tint-weak:     #F8FCFB;
+  --c-tint-hair:     #E0F0EC;
+  --c-tint-dash:     #CDE5E0;
+  --c-hint-line:     #CDEBE4;
+
+  --c-chip:          #F3F6F6;
+  --c-soft-fill:     #EAF2F0;
+  --c-hairline:      #DDEBE8;
+  --c-control-off:   #DCE6E4;
+  --c-control-ring:  #C8DDD8;
+  --c-ring-track:    #DCEEEA;
+
+  --c-shadow-card:   0 4px 18px rgba(15, 157, 138, .07);
+  --c-shadow-cta:    0 6px 16px rgba(15, 157, 138, .30);
+  --c-fade-end:      rgba(15, 157, 138, .13);
+  --c-shadow-cta-lg: 0 6px 18px rgba(15, 157, 138, .34);
+  --c-shadow-soft:   0 2px 10px rgba(31, 41, 55, .06);
+  --c-shadow-seg:    0 2px 8px  rgba(15, 157, 138, .25);
+  --c-shadow-bubble: 0 3px 10px rgba(15, 157, 138, .22);
+  --c-shadow-send:   0 4px 12px rgba(15, 157, 138, .28);
+  --c-shadow-banner: 0 8px 20px rgba(15, 157, 138, .26);
+  --c-shadow-fab:    0 6px 16px rgba(15, 157, 138, .35);
+
+  --c-r-card:        18px;
+}
+
+// 页面元素拿不到动态 class，先给一套默认值，免得根节点外的区域没有颜色
+page,
+.taro_page {
+  @include theme-teen;
+}
+
+.theme-kids { @include theme-kids; }
+.theme-teen { @include theme-teen; }
+.theme-pro  { @include theme-pro; }
+
+page,
+.taro_page {
+  background: var(--c-bg);
+  color: $text;
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+view, text, scroll-view, input, textarea { box-sizing: border-box; }
+
+// H5 里 view 渲染成 <taro-view-core>，没有任何默认样式，等于 inline；
+// 小程序里 view 却是 block。放在 flex 容器里时会被自动当成块，看不出问题，
+// 一旦放进普通块容器，宽高就失效（分割线不显示、滑块轨道宽度为 0 都是这个原因）。
+// 这里补成 block，让两端表现一致。只影响 H5，小程序没有这个标签。
+taro-view-core { display: block; }
+
+// 单行输入框：H5 里 <input> 被包在 <taro-input-core> 里，页面写的 class（高度、内边距）落在外层，
+// 里面真正的 <input> 只有一行字高、贴在外层顶部，提示文字和输入的字就偏上。
+// 外层用 flex 垂直居中，所有输入框（输入前的提示、输入后的字）都在框里居中。小程序是原生控件，本来就居中。
+// 多行的 textarea 不动：它从第一行往下写，提示文字在左上角是对的。
+// （Taro 自带一条 taro-input-core { display: block }，加载得比这里晚，所以这里多带一层 body 提高优先级）
+body taro-input-core { display: flex; align-items: center; }
+body taro-input-core > .weui-input { flex: 1; min-width: 0; }
+
+.screen {
+  min-height: 100vh;
+  background: $bg;
+  display: flex;
+  flex-direction: column;
+}
+
+// 卡片：22 = 主卡 / 20 = 区块卡，两级，别再加第三级
+.card {
+  background: $card;
+  border: 1px solid $border;
+  border-radius: $r-md;
+}
+.card--hero {
+  border-radius: $r-lg;
+  box-shadow: $shadow-card;
+}
+
+.divider {
+  height: 1px;
+  background: $line;
+}
+
+.chip {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: $chip;
+  color: $text-2;
+  font-size: 12.5px;
+  transition: background $dur-base ease, color $dur-base ease, transform $dur-base $ease;
+}
+.chip--on {
+  background: $grad;
+  color: #fff;
+  font-weight: 600;
+}
+.chip--tint {
+  background: $tint;
+  color: $tint-deep;
+}
+
+.cta {
+  height: 48px;
+  border-radius: 16px;
+  background: $grad;
+  box-shadow: $shadow-cta;
+  color: #fff;
+  font-size: 15.5px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform $dur-fast $ease, box-shadow $dur-fast $ease;
+}
+
+// 所有可点元素共用的按压反馈
+.press {
+  transition: transform $dur-fast $ease, opacity $dur-fast ease;
+}
+.press:active {
+  transform: scale(.965);
+  opacity: .9;
+}
+.press-sm:active { transform: scale(.99); }
+
+// 次级页面入场：从右侧推入，配合原生返回手势
+.page-in {
+  animation: page-in $dur-slow $ease-out both;
+}
+@keyframes page-in {
+  from { opacity: 0; transform: translateX(24px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.stagger-item {
+  animation: rise $dur-slow $ease-out both;
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+// 骨架屏：首次加载时占位（组件见 components/Skel.vue）。
+// 一条浅色光带从左往右扫，颜色跟主题走；加载完成后整块换成真实内容，不做渐变替换
+.skel {
+  background: linear-gradient(90deg, $soft-fill 0%, $soft-fill 36%, $tint-weak 50%, $soft-fill 64%, $soft-fill 100%);
+  background-size: 300% 100%;
+  animation: skel-shine 1.3s ease-in-out infinite;
+  border-radius: 6px;
+  flex: none;
+}
+@keyframes skel-shine {
+  from { background-position: 100% 0; }
+  to   { background-position: 0 0; }
+}
+
+// 次级页面退场（H5，utils/nav.ts 的 back）：当前页往右滑出、淡出，下面垫着要回到的那一页
+.page-out { animation: page-out $dur-base $ease-in both; pointer-events: none; }
+@keyframes page-out {
+  from { opacity: 1; transform: translateX(0); }
+  to   { opacity: 0; transform: translateX(24px); }
+}
+.taro_page.page-under { display: block !important; }
+
+// 确认弹窗（Taro.showModal 的 H5 版）：换成和底部弹层一样的遮罩、圆角，打开时轻微放大淡入。
+// 它的样式是行内写的，所以这里要 !important
+.taro-modal__mask { background: rgba(17, 24, 39, .42) !important; }
+.taro-modal__content {
+  border-radius: 18px !important;
+  animation: modal-in $dur-slow $ease-out both;
+}
+@keyframes modal-in {
+  from { opacity: 0; transform: translate(-50%, -50%) scale(.94); }
+  to   { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
+.taro__modal { transition: opacity $dur-base ease !important; }
+// 按钮：确认用主题色（Taro 默认是绿色），取消用正文灰
+.taro-model__confirm { color: $primary !important; font-weight: 600; }
+.taro-model__cancel { color: $text-2 !important; }
+
+// 底部弹层跟着键盘上移（--kb 由 utils/motion.ts 的 watchKeyboard 写）：bottom 平滑过渡，不跳。
+// 选择器多一层 .taro_page 是为了压过各弹层自己的 transition；拖动时的行内样式仍然优先
+.taro_page [data-sheet] {
+  bottom: var(--kb, 0px);
+  transition: transform $dur-slow $ease-out, bottom $dur-slow $ease-out;
+}
+
+// 同一个位置换内容（头部标签、分段切换）：新内容按切换方向轻轻滑进来并淡入，只动 transform / opacity（docs/15）
+.swap-in { animation: swap-in-next $dur-slow $ease-out both; }
+.swap-in--prev { animation-name: swap-in-prev; }
+@keyframes swap-in-next {
+  from { opacity: 0; transform: translateX(18px); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes swap-in-prev {
+  from { opacity: 0; transform: translateX(-18px); }
+  to   { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-in, .stagger-item, .skel, .swap-in, .page-out, .taro-modal__content { animation: none; }
+  .press:active { transform: none; }
+}
