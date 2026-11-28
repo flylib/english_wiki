@@ -2,6 +2,14 @@
   "version": "0.0.1",
   "configurations": [
     {
+      "name": "backend",
+      "runtimeExecutable": "make",
+      "runtimeArgs": [
+        "backend"
+      ],
+      "port": 739
+    },
+    {
       "name": "web",
       "runtimeExecutable": "corepack",
       "runtimeArgs": [

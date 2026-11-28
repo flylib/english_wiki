@@ -13,6 +13,9 @@ func Migrate(db *gorm.DB) error {
 		&models.WikiEntry{},
 		&models.LevelSystem{},
 		&models.Level{},
+		&models.WikiCard{},
+		&models.WikiQuestion{},
+		&models.WikiMedia{},
 	); err != nil {
 		return err
 	}

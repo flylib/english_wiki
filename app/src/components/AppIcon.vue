@@ -40,6 +40,7 @@ const ICONS: Record<string, Icon> = {
   layers: { body: '<path d="M12 3 l9 5 -9 5 -9 -5z M3 13 l9 5 9 -5"/>' },
   refresh: { body: '<path d="M19.5 12 a7.5 7.5 0 1 1 -2.2 -5.3 M19.5 4.5 v4 h-4"/>' },
   info: { body: '<circle cx="12" cy="12" r="8.4"/><path d="M12 11 v5 M12 8 v.1"/>' },
+  speaker: { body: '<path d="M4 9.5 h3.5 L12 5.5 v13 L7.5 14.5 H4z M15.5 9 a4 4 0 0 1 0 6 M18 6.5 a7.5 7.5 0 0 1 0 11"/>' },
   trash: { body: '<path d="M5 7 h14 M10 4 h4 M7 7 l1 12.5 a1.5 1.5 0 0 0 1.5 1.5 h5 a1.5 1.5 0 0 0 1.5 -1.5 L17 7"/>' }
 }
 

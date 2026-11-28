@@ -59,9 +59,10 @@
         <a-table-column title="更新时间" :width="120">
           <template #cell="{ record }">{{ (record.updatedAt || '').slice(0, 10) }}</template>
         </a-table-column>
-        <a-table-column title="操作" :width="160">
+        <a-table-column title="操作" :width="220">
           <template #cell="{ record }">
             <a-button size="mini" type="text" @click="openForm(record)">编辑</a-button>
+            <a-button size="mini" type="text" @click="$router.push({ path: '/admin/card', query: { entryId: record.id } })">讲解卡</a-button>
             <a-popconfirm content="确认删除该条目?" type="warning" @ok="onDelete(record)">
               <a-button size="mini" type="text" status="danger">删除</a-button>
             </a-popconfirm>

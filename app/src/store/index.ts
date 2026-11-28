@@ -9,6 +9,8 @@ import { fetchMap } from '../api/app'
 const STAGE_KEY = 'wiki.stage'
 const LEARNED_KEY = 'wiki.learned'
 const LAST_KEY = 'wiki.last'
+const WRONG_KEY = 'wiki.wrong'
+const FEEDBACK_KEY = 'wiki.feedback'
 
 function read<T> (key: string, fallback: T): T {
   try {
@@ -37,6 +39,10 @@ export const store = reactive({
   learned: read<Record<string, number>>(LEARNED_KEY, {}),
   /** 最近打开的知识点 */
   last: read<{ entryId: number; name: string } | null>(LAST_KEY, null),
+  /** 错题本:题目 id → 哪个知识点、什么时候错的。阶段 4 的复习从这里出题 */
+  wrong: read<Record<string, { entryId: number; at: number }>>(WRONG_KEY, {}),
+  /** 讲解卡底部"看懂了吗":entryId → got / not,和看的是哪个学段的卡 */
+  feedback: read<Record<string, { v: 'got' | 'not'; card: string; at: number }>>(FEEDBACK_KEY, {}),
 
   /** 知识地图(按当前学段) */
   map: [] as MapChapter[],
@@ -59,8 +65,12 @@ export function markLearned (entryId: number) {
 export function clearLearned () {
   store.learned = {}
   store.last = null
+  store.wrong = {}
+  store.feedback = {}
   write(LEARNED_KEY, {})
   write(LAST_KEY, null)
+  write(WRONG_KEY, {})
+  write(FEEDBACK_KEY, {})
 }
 
 export function setLast (entryId: number, name: string) {
@@ -69,6 +79,24 @@ export function setLast (entryId: number, name: string) {
 }
 
 export const isLearned = (entryId: number) => !!store.learned[entryId]
+
+/** 记一道题的对错:错了进错题本,后来做对了就移出 */
+export function recordAnswer (questionId: number, entryId: number, right: boolean) {
+  const has = !!store.wrong[questionId]
+  if (right === !has) return
+  const next = { ...store.wrong }
+  if (right) delete next[questionId]
+  else next[questionId] = { entryId, at: Date.now() }
+  store.wrong = next
+  write(WRONG_KEY, next)
+}
+
+export const wrongCount = computed(() => Object.keys(store.wrong).length)
+
+export function setFeedback (entryId: number, v: 'got' | 'not', card: string) {
+  store.feedback = { ...store.feedback, [entryId]: { v, card, at: Date.now() } }
+  write(FEEDBACK_KEY, store.feedback)
+}
 
 /** 加载当前学段的知识地图;学段没变且已经加载过就不重复请求 */
 export async function loadMap (force = false) {

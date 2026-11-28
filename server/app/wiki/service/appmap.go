@@ -45,8 +45,9 @@ type mapEntryRow struct {
 	HasFigure  bool
 }
 
-// BuildMap 按 CEFR 区间 [min, max] 筛出已发布条目并组装知识地图;没有内容的章不出现
-func BuildMap(db *gorm.DB, min, max int) ([]MapChapter, error) {
+// BuildMap 按 CEFR 区间 [min, max] 筛出已发布条目并组装知识地图;没有内容的章不出现。
+// 给 stage 写了已发布讲解卡的知识点不看 CEFR 也要出现(比如给小学生讲的"现在完成时"),并打上"讲解卡"标签。
+func BuildMap(db *gorm.DB, stage string, min, max int) ([]MapChapter, error) {
 	var cats []models.WikiCategory
 	if err := db.Order("sort asc, id asc").Find(&cats).Error; err != nil {
 		return nil, err
@@ -55,11 +56,22 @@ func BuildMap(db *gorm.DB, min, max int) ([]MapChapter, error) {
 	q := db.Model(&models.WikiEntry{}).
 		Select("id, category_id, title, summary, cefr_min, cefr_max, sort, (content_md LIKE '%<svg%') AS has_figure").
 		Where("status = ?", "published")
-	if min > 0 {
-		q = q.Where("cefr_max >= ?", min)
+	carded := map[int]bool{}
+	if stage != "" {
+		var ids []int
+		if err := db.Model(&models.WikiCard{}).Where("stage = ? AND status = ?", stage, "published").Pluck("entry_id", &ids).Error; err != nil {
+			return nil, err
+		}
+		for _, id := range ids {
+			carded[id] = true
+		}
 	}
-	if max > 0 {
-		q = q.Where("cefr_min <= ?", max)
+	if min > 0 && max > 0 {
+		cond := db.Where("cefr_max >= ? AND cefr_min <= ?", min, max)
+		if len(carded) > 0 {
+			cond = cond.Or("id in ?", keys(carded))
+		}
+		q = q.Where(cond)
 	}
 	if err := q.Order("sort asc, id asc").Scan(&rows).Error; err != nil {
 		return nil, err
@@ -85,8 +97,11 @@ func BuildMap(db *gorm.DB, min, max int) ([]MapChapter, error) {
 
 	toItem := func(r mapEntryRow, name, group string) MapItem {
 		it := MapItem{EntryId: r.Id, Name: name, Title: r.Title, Summary: r.Summary, CefrMin: r.CefrMin, CefrMax: r.CefrMax, Group: group}
+		if carded[r.Id] {
+			it.Tags = append(it.Tags, "讲解卡")
+		}
 		if r.HasFigure {
-			it.Tags = []string{"图解"}
+			it.Tags = append(it.Tags, "图解")
 		}
 		return it
 	}
@@ -126,4 +141,12 @@ func BuildMap(db *gorm.DB, min, max int) ([]MapChapter, error) {
 		chapters = append(chapters, ch)
 	}
 	return chapters, nil
+}
+
+func keys(m map[int]bool) []int {
+	out := make([]int, 0, len(m))
+	for k := range m {
+		out = append(out, k)
+	}
+	return out
 }

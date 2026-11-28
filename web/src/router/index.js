@@ -36,6 +36,22 @@ const routes = [
         },
       },
       {
+        path: '/admin/card',
+        name: 'wiki-admin-card',
+        component: () => import('../views/wiki/admin/card.vue'),
+        meta: {
+          title: '讲解卡与练习题',
+        },
+      },
+      {
+        path: '/admin/media',
+        name: 'wiki-admin-media',
+        component: () => import('../views/wiki/admin/media.vue'),
+        meta: {
+          title: '媒体库',
+        },
+      },
+      {
         path: '/profile',
         name: 'profile',
         component: () => import('../views/profile/index.vue'),

@@ -2,7 +2,6 @@
 server/english-wiki
 server/go-admin
 server/temp/
-server/static/uploads/
 
 # 前端
 web/node_modules/

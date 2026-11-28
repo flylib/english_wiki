@@ -1,0 +1,189 @@
+{
+  "entryTitle": "现在完成时 (Present Perfect)",
+  "cards": [
+    {
+      "stage": "primary",
+      "title": "小熊的蜂蜜罐",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "pp-kids-bear.gif", "caption": "动画" },
+          { "type": "sentence", "en": "I **have eaten** the honey.", "zh": "蜂蜜被我吃光啦!", "audio": "pp-a-honey.m4a" },
+          { "type": "hint", "text": "听到 have eaten,就是“已经……了”" }
+        ]},
+        { "blocks": [
+          { "type": "plain", "text": "have + 变了样的动词\n= 已经做完啦,现在还能看到结果!" },
+          { "type": "examples", "title": "跟我读", "items": [
+            { "en": "I have finished my picture.", "zh": "我画完画啦!(画就在这儿)", "audio": "pp-a-picture.m4a" },
+            { "en": "She has washed her hands.", "zh": "她洗好手啦!(手现在干干净净)", "audio": "pp-a-hands.m4a" },
+            { "en": "We have cleaned the room.", "zh": "我们把房间打扫好啦!", "audio": "pp-a-room.m4a" }
+          ]},
+          { "type": "hint", "text": "他、她、它(he / she / it)后面用 has" }
+        ]},
+        { "blocks": [
+          { "type": "formula", "parts": ["I / you / we", "**have**", "eaten"] },
+          { "type": "formula", "parts": ["he / she / it", "**has**", "eaten"] },
+          { "type": "chips", "title": "动词变身卡", "items": [
+            { "en": "eat → eaten" }, { "en": "see → seen" }, { "en": "do → done" }, { "en": "finish → finished" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "小熊把蜂蜜吃光了,它会怎么说?", "options": ["I eat the honey.", "I have eaten the honey.", "I eating the honey."], "answer": 1,
+          "explanation": "已经吃光了、罐子现在是空的,就用 have eaten。" },
+        { "type": "choice", "prompt": "选一选,空里填哪个?", "stem": "She ___ washed her hands.", "options": ["have", "has"], "answer": 1,
+          "explanation": "she(她)后面用 has。" },
+        { "type": "order", "prompt": "把词排成一句话", "context": "我画完画啦!", "options": ["finished", "I", "my picture", "have", "."], "answer": ["I", "have", "finished", "my picture", "."],
+          "explanation": "I have finished my picture. —— 我(I)+ 已经(have)+ 画完(finished)+ 我的画。" }
+      ]
+    },
+    {
+      "stage": "junior",
+      "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "pp-junior-timeline.gif", "caption": "动图" },
+          { "type": "plain", "text": "过去做的事,现在还管用,\n就用 have + 过去分词。" },
+          { "type": "sentence", "en": "I **have eaten**.", "zh": "我吃过了。(所以现在不饿)", "audio": "pp-a-eaten.m4a" },
+          { "type": "formula", "parts": ["主语", "**have / has**", "过去分词"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "She has lost her key.", "zh": "她把钥匙丢了。(现在进不了门)", "audio": "pp-a-key.m4a" },
+            { "en": "We have lived here for ten years.", "zh": "我们在这住了十年。(现在还住这)", "audio": "pp-a-lived.m4a" },
+            { "en": "Have you finished your homework?", "zh": "你作业写完了吗?(现在能出去玩吗)", "audio": "pp-a-homework.m4a" }
+          ]},
+          { "type": "hint", "text": "he / she / it 和一个人的名字后面用 has,其余用 have" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "I have seen him yesterday.", "right": "I saw him yesterday.",
+            "why": "有 yesterday 这类明确的过去时间,\n就不能用现在完成时。" },
+          { "type": "chips", "title": "常和它一起出现的词", "items": [
+            { "en": "already" }, { "en": "yet" }, { "en": "ever" }, { "en": "never" }, { "en": "just" }, { "en": "for" }, { "en": "since" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出正确的一句", "context": "他把钥匙丢了,现在进不了门。",
+          "options": ["He lost his key yesterday.", "He has lost his key.", "He have lost his key.", "He is losing his key."], "answer": 1,
+          "explanation": "主语是 He,要用 has,不是 have。\nhas lost = 过去丢的,现在还没找到。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "She ___ (finish) her homework already.", "answer": ["has finished", "'s finished"],
+          "explanation": "already(已经)是现在完成时的信号词;she 后面用 has,finish 的过去分词是 finished。" },
+        { "type": "order", "prompt": "连词成句", "context": "你作业写完了吗?", "options": ["finished", "your", "Have", "homework", "you", "?"], "answer": ["Have", "you", "finished", "your", "homework", "?"],
+          "explanation": "问句把 have 提到最前面:Have you finished …?" }
+      ]
+    },
+    {
+      "stage": "senior",
+      "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "pp-senior-since-for.gif", "caption": "动图" },
+          { "type": "plain", "text": "现在完成时 = 从过去连到现在的一根线。\n关心的是“到现在为止”的结果和状态。" },
+          { "type": "sentence", "en": "I **have lived** here **since** 2020.", "zh": "我从 2020 年起就住在这儿。(现在还住)", "audio": "pp-a-since.m4a" },
+          { "type": "formula", "parts": ["**since** + 起点", "**for** + 一段时间"] }
+        ]},
+        { "blocks": [
+          { "type": "compare", "title": "have been to 和 have gone to", "items": [
+            { "en": "He has been to Beijing.", "zh": "去过北京,人已经回来了" },
+            { "en": "He has gone to Beijing.", "zh": "去北京了,人现在不在这" }
+          ]},
+          { "type": "mistake", "title": "容易错", "wrong": "He has died for three years.", "right": "He has been dead for three years.",
+            "why": "die、buy、leave 这类“一下就完”的动词不能跟 for / since,\n要换成能持续的说法:be dead、have、be away。" }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "高考常见句型", "items": [
+            { "en": "This is the first time I have visited the museum.", "zh": "这是我第一次参观这个博物馆。", "audio": "pp-a-firsttime.m4a" },
+            { "en": "It has been three years since we last met.", "zh": "我们上次见面到现在已经三年了。", "audio": "pp-a-threeyears.m4a" },
+            { "en": "So far, we have learned 2,000 words.", "zh": "到目前为止,我们学了两千个单词。", "audio": "pp-a-sofar.m4a" }
+          ]},
+          { "type": "chips", "title": "信号词", "items": [
+            { "en": "so far" }, { "en": "up to now" }, { "en": "in the past few years" }, { "en": "since …" }, { "en": "for …" }, { "en": "already" }, { "en": "yet" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "— Is Tom in the classroom?\n— No, he ___ the library.", "options": ["has been to", "has gone to", "went", "goes"], "answer": 1,
+          "explanation": "Tom 现在不在教室,人在图书馆 → has gone to(去了还没回来)。has been to 是“去过、已经回来了”。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "My grandpa ___ for five years.", "options": ["has died", "has been dead", "died", "was dead"], "answer": 1,
+          "explanation": "die 一下就完,不能跟 for five years;换成能持续的 be dead → has been dead。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "This is the first time I ___ (visit) the museum.", "answer": ["have visited", "'ve visited"],
+          "explanation": "固定句型:This is the first time + 现在完成时。" }
+      ]
+    },
+    {
+      "stage": "college",
+      "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "pp-college-compare.gif", "caption": "动图 · 两条线" },
+          { "type": "plain", "text": "简历、邮件里最常用:\n经历算到现在、事情刚办完,都用它。" },
+          { "type": "sentence", "en": "I **have** just **sent** you the file.", "zh": "文件我刚发你了。(你现在可以查收)", "audio": "pp-a-sent.m4a" }
+        ]},
+        { "blocks": [
+          { "type": "compare", "title": "和一般过去时怎么选", "items": [
+            { "en": "I have worked at Huawei for two years.", "zh": "现在还在华为" },
+            { "en": "I worked at Huawei for two years.", "zh": "已经离开了" }
+          ]},
+          { "type": "examples", "title": "邮件常用", "items": [
+            { "en": "I have attached my CV.", "zh": "简历已附上。", "audio": "pp-a-cv.m4a" },
+            { "en": "Have you had a chance to review it?", "zh": "您看过了吗?(礼貌地催)", "audio": "pp-a-review.m4a" },
+            { "en": "We have received your application.", "zh": "我们已收到你的申请。", "audio": "pp-a-received.m4a" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "I have graduated from Peking University in 2022.", "right": "I graduated from Peking University in 2022.",
+            "why": "写了具体年份,就用一般过去时;\n只说“已经毕业了”才用 have graduated。" },
+          { "type": "chips", "title": "四六级写作好用", "items": [
+            { "en": "In recent years, …" }, { "en": "It has been widely accepted that …" }, { "en": "has become increasingly popular" }, { "en": "Great changes have taken place" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "简历里写你现在的工作,哪句对?", "options": ["I have worked as a teacher since 2023.", "I work as a teacher since 2023.", "I worked as a teacher since 2023."], "answer": 0,
+          "explanation": "since 2023 = 从 2023 年到现在,要用现在完成时。" },
+        { "type": "fill", "prompt": "四六级作文开头,用括号里的词填空", "stem": "In recent years, online learning ___ (become) increasingly popular.", "answer": ["has become", "'s become"],
+          "explanation": "in recent years(近几年)说的是到现在为止的变化,用 has become。" },
+        { "type": "order", "prompt": "连词成句", "context": "我们已收到你的申请。", "options": ["received", "We", "application", "have", "your", "."], "answer": ["We", "have", "received", "your", "application", "."],
+          "explanation": "We have received your application. —— 邮件里的固定说法。" }
+      ]
+    },
+    {
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "pp-graduate-parse.gif", "caption": "动图 · 逐层拆句" },
+          { "type": "plain", "text": "have done = 过去做的研究,\n结论到现在还成立。" },
+          { "type": "compare", "title": "和一般过去时怎么选", "items": [
+            { "en": "have identified", "zh": "结论现在还算数" },
+            { "en": "identified", "zh": "只说当时做了这件事" }
+          ]},
+          { "type": "chips", "title": "论文里常见", "items": [
+            { "en": "has been shown" }, { "en": "have demonstrated" }, { "en": "has remained" }, { "en": "has received considerable attention" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "文献综述里的时态", "items": [
+            { "en": "Previous studies have shown that sleep affects memory.", "zh": "已有研究表明睡眠影响记忆。(总结现有知识)", "audio": "pp-a-shown.m4a" },
+            { "en": "Smith (2019) found that sleep affects memory.", "zh": "Smith 2019 年发现……(讲某一篇,用过去时)", "audio": "pp-a-smith.m4a" },
+            { "en": "Little attention has been paid to rural students.", "zh": "农村学生很少受到关注。(指出研究空白)", "audio": "pp-a-attention.m4a" }
+          ]},
+          { "type": "hint", "text": "综述用现在完成时,讲具体某篇用一般过去时,写结论用一般现在时" }
+        ]},
+        { "blocks": [
+          { "type": "sentence", "en": "To date, no study **has examined** this question.", "zh": "到目前为止,还没有研究考察过这个问题。(经典的“研究空白”句)", "audio": "pp-a-todate.m4a" },
+          { "type": "mistake", "title": "容易错", "wrong": "In 2019, Smith has found that …", "right": "In 2019, Smith found that …",
+            "why": "出现具体年份、具体某一项研究,用一般过去时。" }
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "指出研究空白,哪句最地道?", "options": ["No study examined this issue.", "To date, no study has examined this issue.", "No study is examining this issue."], "answer": 1,
+          "explanation": "“到目前为止还没人研究过”= to date + 现在完成时,论文引言的标准写法。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "Considerable attention ___ (pay) to this topic in recent years.", "answer": ["has been paid"],
+          "explanation": "attention 是被关注的,用被动;in recent years 说到现在为止 → has been paid。" },
+        { "type": "choice", "prompt": "讲某一篇具体研究,选哪个?", "stem": "Smith (2019) ___ that sleep affects memory.", "options": ["has found", "found", "has been found"], "answer": 1,
+          "explanation": "带年份的具体某一篇研究,用一般过去时 found;总结整个领域才用 have found。" }
+      ]
+    }
+  ]
+}

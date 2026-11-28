@@ -52,16 +52,22 @@ func (e App) Map(c *gin.Context) {
 		return
 	}
 	st := service.FindStage(stages, c.Query("stage"))
-	min, max := 0, 0
+	code, min, max := "", 0, 0
 	if st != nil {
-		min, max = st.CefrMin, st.CefrMax
+		code, min, max = st.Code, st.CefrMin, st.CefrMax
 	}
-	chapters, err := service.BuildMap(db, min, max)
+	chapters, err := service.BuildMap(db, code, min, max)
 	if err != nil {
 		e.Error(500, err, "读取知识地图失败")
 		return
 	}
 	e.OK(appMapResp{Stage: st, Chapters: chapters}, "")
+}
+
+type appCard struct {
+	Stage   string               `json:"stage"` // 这张卡是哪个学段的(换成更简单的讲法时和请求的学段不同)
+	Title   string               `json:"title"`
+	Screens []service.CardScreen `json:"screens"`
 }
 
 type appLessonResp struct {
@@ -71,21 +77,83 @@ type appLessonResp struct {
 	CefrMin  int               `json:"cefrMin"`
 	CefrMax  int               `json:"cefrMax"`
 	Sections []service.Section `json:"sections"`
+	// 有讲解卡时 App 用分屏讲解卡,Sections 仍然下发,讲解卡出错时兜底
+	Card *appCard `json:"card"`
+	// 比当前卡更简单的讲法在哪个学段(空 = 没有)。"没看懂 → 换个更简单的讲法"用
+	Simpler string `json:"simpler"`
+	// 这个学段能做的练习题数(0 = 不显示"去做题")
+	QuizCount int `json:"quizCount"`
 }
 
-// Lesson 一个知识点的讲解内容(内容块)。
-// 现在由 Markdown 正文拆出来;阶段 2 有了按学段写的讲解卡后,先取 stage 对应的卡,没有再回落到这里。
+// Lesson 一个知识点的讲解内容。
+// 先取 stage 对应学段的讲解卡(card 参数可指定取别的学段,"换个更简单的讲法"用),
+// 没有卡就只有 Markdown 正文拆出来的内容块。
 func (e App) Lesson(c *gin.Context) {
 	e.MakeContext(c)
 	m, ok := e.publishedEntry(c)
 	if !ok {
 		return
 	}
+	db, _ := e.GetOrm()
 	ver := strconv.FormatInt(m.UpdatedAt.Unix(), 36)
 	sections := service.ParseLesson(m.ContentMd, func(i int) string {
 		return fmt.Sprintf("/api/v1/app/figure/%d/%d?v=%s", m.Id, i, ver)
 	})
-	e.OK(appLessonResp{Id: m.Id, Title: m.Title, Summary: m.Summary, CefrMin: m.CefrMin, CefrMax: m.CefrMax, Sections: sections}, "")
+	resp := appLessonResp{Id: m.Id, Title: m.Title, Summary: m.Summary, CefrMin: m.CefrMin, CefrMax: m.CefrMax, Sections: sections}
+
+	stage := c.Query("stage")
+	var cards []models.WikiCard
+	if err := db.Where("entry_id = ? AND status = ?", m.Id, "published").Find(&cards).Error; err != nil {
+		e.Error(500, err, "读取讲解卡失败")
+		return
+	}
+	has := map[string]bool{}
+	byStage := map[string]models.WikiCard{}
+	for _, cd := range cards {
+		has[cd.Stage] = true
+		byStage[cd.Stage] = cd
+	}
+	want := c.DefaultQuery("card", stage)
+	if cd, ok := byStage[want]; ok {
+		screens, err := service.ParseScreens(cd.Screens)
+		if err == nil && len(screens) > 0 {
+			if err := service.ResolveCardMedia(db, screens); err != nil {
+				e.Error(500, err, "读取媒体失败")
+				return
+			}
+			resp.Card = &appCard{Stage: cd.Stage, Title: cd.Title, Screens: screens}
+			resp.Simpler = service.SimplerStage(cd.Stage, has)
+		}
+	}
+	if stage != "" {
+		var n int64
+		db.Model(&models.WikiQuestion{}).Where("entry_id = ? AND status = ? AND stage in ?", m.Id, "published", []string{stage, ""}).Count(&n)
+		resp.QuizCount = int(n)
+	}
+	e.OK(resp, "")
+}
+
+// Quiz 一个知识点在某学段的练习题(该学段的题 + 通用题)
+func (e App) Quiz(c *gin.Context) {
+	e.MakeContext(c)
+	m, ok := e.publishedEntry(c)
+	if !ok {
+		return
+	}
+	db, _ := e.GetOrm()
+	var list []models.WikiQuestion
+	if err := db.Where("entry_id = ? AND status = ? AND stage in ?", m.Id, "published", []string{c.Query("stage"), ""}).
+		Order("sort asc, id asc").Find(&list).Error; err != nil {
+		e.Error(500, err, "读取题目失败")
+		return
+	}
+	out := make([]service.Question, 0, len(list))
+	for _, q := range list {
+		if v, err := service.ToQuestion(q); err == nil {
+			out = append(out, v)
+		}
+	}
+	e.OK(gin.H{"entryId": m.Id, "title": m.Title, "questions": out}, "")
 }
 
 // Figure 正文里第 idx 张图,独立 SVG 文件(颜色变量已换成实际色值)

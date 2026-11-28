@@ -25,6 +25,18 @@
         </template>
         <template #default>分类管理</template>
       </a-doption>
+      <a-doption v-if="isSuper" @click="$router.push('/admin/card')">
+        <template #icon>
+          <icon-book />
+        </template>
+        <template #default>讲解卡与练习题</template>
+      </a-doption>
+      <a-doption v-if="isSuper" @click="$router.push('/admin/media')">
+        <template #icon>
+          <icon-image />
+        </template>
+        <template #default>媒体库</template>
+      </a-doption>
       <a-doption @click="handleLogout">
         <template #icon>
           <icon-export />

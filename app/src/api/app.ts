@@ -64,6 +64,35 @@ export interface Section {
   blocks: Block[]
 }
 
+/** 讲解卡(server/app/wiki/service/card.go):分屏,每屏一列内容块 */
+export interface CardItem {
+  en: string
+  zh?: string
+  audioUrl?: string
+}
+
+export interface CardBlock {
+  type: 'media' | 'plain' | 'sentence' | 'formula' | 'examples' | 'mistake' | 'compare' | 'chips' | 'hint' | 'text'
+  title?: string
+  text?: string
+  en?: string
+  zh?: string
+  wrong?: string
+  right?: string
+  why?: string
+  caption?: string
+  parts?: string[]
+  items?: CardItem[]
+  media?: { url: string; kind: 'image' | 'gif' | 'video'; width?: number; height?: number; duration?: number }
+  audioUrl?: string
+}
+
+export interface Card {
+  stage: string
+  title: string
+  screens: { blocks: CardBlock[] }[]
+}
+
 export interface Lesson {
   id: number
   title: string
@@ -71,11 +100,30 @@ export interface Lesson {
   cefrMin: number
   cefrMax: number
   sections: Section[]
+  /** 当前学段(或"换个讲法"指定学段)的讲解卡;没有时用 sections */
+  card: Card | null
+  /** 比当前卡更简单的讲法在哪个学段,空 = 没有 */
+  simpler: string
+  quizCount: number
+}
+
+/** 练习题(server/app/wiki/service/question.go)。第一版答案随题下发,App 里判对错 */
+export interface Question {
+  id: number
+  type: 'choice' | 'fill' | 'order'
+  typeName: string
+  prompt: string
+  context?: string
+  stem?: string
+  options?: string[]
+  answer: number | string[]
+  explanation: string
 }
 
 export const fetchStages = () => get<Stage[]>('/api/v1/app/stages')
 export const fetchMap = (stage: string) => get<{ stage: Stage | null; chapters: MapChapter[] }>('/api/v1/app/map', { stage })
-export const fetchLesson = (id: number, stage?: string) => get<Lesson>(`/api/v1/app/lesson/${id}`, { stage })
+export const fetchLesson = (id: number, stage?: string, card?: string) => get<Lesson>(`/api/v1/app/lesson/${id}`, { stage, card })
+export const fetchQuiz = (id: number, stage?: string) => get<{ entryId: number; title: string; questions: Question[] }>(`/api/v1/app/quiz/${id}`, { stage })
 
 const CEFR = ['', 'Pre-A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2']
 export const cefrText = (min: number, max: number) =>

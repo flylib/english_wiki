@@ -16,6 +16,9 @@ func registerWikiRouter(v1 *gin.RouterGroup, authMiddleware *jwt.GinJWTMiddlewar
 	cat := apis.Category{}
 	entry := apis.Entry{}
 	level := apis.LevelApi{}
+	card := apis.Card{}
+	question := apis.QuestionApi{}
+	media := apis.Media{}
 
 	r := v1.Group("/wiki").Use(authMiddleware.MiddlewareFunc())
 	{
@@ -34,5 +37,23 @@ func registerWikiRouter(v1 *gin.RouterGroup, authMiddleware *jwt.GinJWTMiddlewar
 
 		// 等级体系
 		r.GET("/level/systems", level.Systems)
+
+		// 讲解卡(按知识点 × 学段,一个学段一张)
+		r.GET("/card/overview", card.Overview)
+		r.GET("/card", card.List)
+		r.POST("/card", card.Save)
+		r.POST("/card/preview", card.Preview)
+		r.DELETE("/card/:id", card.Delete)
+
+		// 题目
+		r.GET("/question", question.List)
+		r.POST("/question", question.Insert)
+		r.PUT("/question/:id", question.Update)
+		r.DELETE("/question/:id", question.Delete)
+
+		// 媒体库
+		r.GET("/media", media.List)
+		r.POST("/media", media.Upload)
+		r.DELETE("/media/:id", media.Delete)
 	}
 }

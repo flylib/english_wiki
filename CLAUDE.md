@@ -24,6 +24,9 @@ english_wiki/
 - `wiki_category` 分类树(parent_id;code 唯一)
 - `wiki_entry` 条目(Markdown 正文、cefr_min/max、status draft/published)
 - `wiki_level_system` / `wiki_level` 等级体系与档位(seed 三套:cefr/grade/exam)
+- `wiki_card` 讲解卡(models/learn.go):知识点 × 学段唯一一张,`screens` 存"屏 → 内容块"JSON(块类型见 `service/card.go`);没卡的学段 App 回落到 Markdown 正文。"没看懂 → 换个更简单的讲法"= 取更低学段里最近的一张卡,不单独存简单版
+- `wiki_question` 练习题:choice / fill / order 三种,`stage` 为空 = 通用;选项和答案按题型存 JSON(`service/question.go`)
+- `wiki_media` 媒体:文件在 `server/static/uploads/年月/`,DB 存相对路径,对外 `/api/v1/media/<path>`(不用登录)。**uploads 目录随仓库提交**(和 go-admin-db.db 一样是内容的一部分)
 - seed 数据在 `app/wiki/service/seed_levels.go`、`seed_content.go`(仅空库兜底样例);**内容主库是仓库自带的 go-admin-db.db**(16 时态 + 从句三类等全量内容,经管理后台/API 维护)
 
 ## 启动(根目录 Makefile)
@@ -45,17 +48,20 @@ make deps       # go mod download + Web 的 pnpm install + App 的 npm install(�
 - `/wiki` 阅读页(views/wiki/reader):左分类树 + 顶部水平切换(cascader) + 条目卡片/详情(marked 渲染 Markdown)
   - 分类点击约定:分类**直挂恰好 1 篇**条目 → 直接铺开正文(介绍页/单篇模式,如「英语时态」总览、各具体时态);直挂 0 篇 → 汇总子分类内容出卡片列表;多篇 → 卡片列表。介绍页正文里可嵌 SVG(v-html 直出,配色用 arco CSS 变量适配暗色)。
 - `/admin/entry`、`/admin/category` 管理页(入口在右上角头像下拉,仅超管)
+- `/admin/card?entryId=&stage=` 讲解卡与练习题:左边按屏/块编辑、右边手机预览(`CardPreview.vue`,样式要和 App 的 `CardBlocks.vue` 同步改);`/admin/media` 媒体库。条目列表每行有"讲解卡"入口
 - 登录后跳 `/wiki`(views/login/index.vue)
 
 ## App / 小程序(app/)
 
-- 页面:`pages/index`(四个标签常驻一页:首页 / 知识地图 / 复习 / 我的,加悬浮底栏和右侧 AI 按钮)、`pages/welcome`(选学段)、`pages/lesson`(讲解页)。
+- 页面:`pages/index`(四个标签常驻一页:首页 / 知识地图 / 复习 / 我的,加悬浮底栏和右侧 AI 按钮)、`pages/welcome`(选学段)、`pages/lesson`(讲解页:有讲解卡就分屏 + "看懂了吗",没有就是 Markdown 拆块)、`pages/quiz`(练习 → 反馈 → 小结)。
 - 学段决定主题:小学 kids 橙、初中/高中 teen 蓝、大学/研究生 pro 青绿。色板在 `src/app.scss` 的 `.theme-*`,JS 里用的在 `src/theme/index.ts`,两边一起改。
-- 第一版没有账号:学段、学完的知识点、最近在学都存在本机(`src/store/index.ts`,键 `wiki.*`)。
+- 第一版没有账号:学段、学完的知识点、最近在学、错题本(`wiki.wrong`)、"看懂了吗"(`wiki.feedback`)都存在本机(`src/store/index.ts`,键 `wiki.*`)。
 - 数据接口是后端 `/api/v1/app/*`,**不需要登录**(`server/app/wiki/router/app.go` 挂在 routerNoCheckRole):
   - `GET /app/stages` 五个学段及 CEFR 区间(年级来自 `wiki_level` 的 grade 体系,启动时补了"研究生"档 GRAD)
   - `GET /app/map?stage=` 知识地图:章 → 知识点;直接挂在章上的条目是该章总览(intro)
-  - `GET /app/lesson/:id` 正文拆成内容块(`service/blocks.go`,goldmark 解析),按 `##` 分段
+  - `GET /app/lesson/:id?stage=&card=` 正文拆成内容块(`service/blocks.go`,goldmark 解析),按 `##` 分段;另带该学段的讲解卡 `card`(`card=` 可指定别的学段)、`simpler`、`quizCount`
+  - `GET /app/quiz/:id?stage=` 该学段的题 + 通用题,答案一起下发(第一版没账号,App 里判分)
+  - 知识地图里,某学段写了已发布讲解卡的知识点不看 CEFR 也会出现(如小学的"现在完成时"),带"讲解卡"标签
   - `GET /app/figure/:id/:idx` 正文里第 idx 张内嵌 SVG,颜色变量换成兜底色后单独输出
 - 请求层(`src/api/request.ts`):go-admin 永远返回 HTTP 200,要看返回体 `code`,不是 200 就是出错、`msg` 给用户看。这点和 love 不一样。
 - 正文里的图是按网页宽度(约 860)画的,手机上按 3/4 显示、可横滑、点开放大;阶段 2 的讲解卡图要按手机尺寸画。
@@ -67,9 +73,10 @@ make deps       # go mod download + Web 的 pnpm install + App 的 npm install(�
 - **arco cascader** 默认只回传**叶子值**(非路径数组),reader 里 cefrRange 已兼容两种形态。
 - 新增接口照 `app/wiki/router/wiki.go` 注册;模块经 `cmd/api/wiki.go` 挂进 AppRouters;写操作在 API 内部校验超管(`user.GetRoleName(c) == "admin"`)。
 - 后端端口改动要同步三处:`server/config/settings.sqlite.yml`、`web/vite.config.js` 代理、`app/config/index.ts`(H5 代理和小程序的 API_BASE)。
-- 媒体文件(规划中):落 `server/static/uploads/`,DB 只存相对路径(已 gitignore)。
+- 样板间内容的来源在 `content/present-perfect/`:`make_media.py` 用 PIL 画动图、macOS `say` 出朗读,`import.py` 走后台接口导入(登录 → 上传 → 存卡 → 换题),可重复跑。
+- 本机 1798 / 1799 常被别的项目占着(dartvm、mcp-hub 的 vite),别去杀;`.claude/launch.json` 里有 `backend`、`web-1800`,预览工具会自动换端口。
 - 后端冒烟:`POST /api/v1/login {username:admin,password:123456,code:0,uuid:x}` 拿 token 打 `/api/v1/wiki/*`。
 
 ## 下一步(未做)
 
-- 按 docs/02-执行计划.md 推进;阶段 1(底座)已完成,下一步是阶段 2 样板间(讲解卡表、媒体上传、题目、五个学段的"现在完成时")。
+- 按 docs/02-执行计划.md 推进;阶段 1 已完成,阶段 2 的功能和"现在完成时"五张卡已做完(状态见 02 文档),剩:找真人试看、量真人制作成本、在微信开发者工具里跑小程序。

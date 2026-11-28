@@ -2,7 +2,8 @@ export default defineAppConfig({
   pages: [
     'pages/index/index',
     'pages/welcome/index',
-    'pages/lesson/index'
+    'pages/lesson/index',
+    'pages/quiz/index'
   ],
   window: {
     backgroundTextStyle: 'light',
