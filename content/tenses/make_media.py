@@ -3,26 +3,21 @@
 
 时间轴动图用同一个模板画:一条"过去 → 现在 → 将来"的轴,每种时态只描述轴上发生了什么
 (点 = 一下子的动作,条 = 一段时间在进行,箭头 = 从某个时刻往将来看,竖线 = 参照时刻)。
-朗读用 macOS 的 say(Samantha 美音),文件名按句子算哈希,import.py 用同一个规则找文件。
+朗读和导入的公共部分在 content/_lib/kit.py。
 
     python3 content/tenses/make_media.py out_dir [只生成某几张 gif 的文件名…]
-
-画图的小工具(字体、渐变、缓动、存 GIF)复用 content/present-perfect/make_media.py。
 """
-import hashlib
-import importlib.util
-import json
 import math
 import os
-import subprocess
 import sys
 
 from PIL import Image, ImageDraw
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-_spec = importlib.util.spec_from_file_location('ppm', os.path.join(HERE, '..', 'present-perfect', 'make_media.py'))
-ppm = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(ppm)
+sys.path.insert(0, os.path.join(HERE, '..', '_lib'))
+import kit  # noqa: E402
+
+ppm = kit.draw
 zh, en, hexrgb, seg, gradient, ctext, alpha, layer, save_gif, durations = (
     ppm.zh, ppm.en, ppm.hexrgb, ppm.seg, ppm.gradient, ppm.ctext, ppm.alpha, ppm.layer, ppm.save_gif, ppm.durations)
 
@@ -32,12 +27,6 @@ PAST, NOW, FUT = 150, 335, 520
 WHITE = hexrgb('#FFFFFF')
 GOLD = hexrgb('#FFB020')
 SOFT = hexrgb('#FFD38A')
-
-
-def audio_name(sentence):
-    """朗读文件名:去掉 ** 后按句子算哈希(import.py 用同一个规则)"""
-    s = sentence.replace('**', '').strip()
-    return 't-' + hashlib.sha1(s.encode()).hexdigest()[:10] + '.m4a'
 
 
 def axis(d):
@@ -217,19 +206,6 @@ GIFS = {
 }
 
 
-def sentences(cards):
-    """卡片里所有要朗读的英文:sentence 块和 examples 的每一项"""
-    out = []
-    for c in cards:
-        for sc in c['screens']:
-            for b in sc['blocks']:
-                if b['type'] == 'sentence':
-                    out.append(b['en'])
-                if b['type'] == 'examples':
-                    out.extend(it['en'] for it in b['items'])
-    return out
-
-
 def main(out):
     os.makedirs(out, exist_ok=True)
     only = set(sys.argv[2:])
@@ -242,15 +218,7 @@ def main(out):
         print(name, os.path.getsize(os.path.join(out, name)) // 1024, 'KB')
     if only:
         return
-    cards = json.load(open(os.path.join(HERE, 'cards.json'), encoding='utf-8'))['cards']
-    done = 0
-    for s in dict.fromkeys(sentences(cards)):
-        path = os.path.join(out, audio_name(s))
-        if not os.path.exists(path):
-            subprocess.run(['say', '-v', 'Samantha', '-r', '165', '-o', path, '--file-format=m4af', '--data-format=aac',
-                            s.replace('**', '')], check=True)
-            done += 1
-    print(done, 'audio files')
+    kit.make_audio(kit.load_cards(HERE), out)
 
 
 if __name__ == '__main__':

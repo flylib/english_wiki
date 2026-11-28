@@ -78,8 +78,9 @@ make deps       # go mod download + Web 的 pnpm install + App 的 npm install(�
 - **arco cascader** 默认只回传**叶子值**(非路径数组),reader 里 cefrRange 已兼容两种形态。
 - 新增接口照 `app/wiki/router/wiki.go` 注册;模块经 `cmd/api/wiki.go` 挂进 AppRouters;写操作在 API 内部校验超管(`user.GetRoleName(c) == "admin"`)。
 - 后端端口改动要同步三处:`server/config/settings.sqlite.yml`、`web/vite.config.js` 代理、`app/config/index.ts`(H5 代理和小程序的 API_BASE)。
-- 讲解卡内容的来源在 `content/`:`present-perfect/`(样板间,五个学段)、`tenses/`(第五章动词时态,初中 7 + 高中 8 张)。每个目录:`cards.json` 写卡和题,`make_media.py` 用 PIL 画动图、macOS `say` 出朗读,`import.py` 走后台接口导入(登录 → 上传 → 存卡 → 换题),可重复跑。`tenses/` 的时间轴动图是一个模板按时态配置出来的,例句朗读按句子哈希自动命名,cards.json 里不用写 audio。
-  - 导入"换题"是先删后建,后台删除是软删除,会在库里留下已删的旧题;导入完提交数据库前清一下:`sqlite3 server/go-admin-db.db "delete from wiki_question where deleted_at is not null"`
+- 讲解卡内容的来源在 `content/`,按批次一个目录:`present-perfect/`(样板间,五个学段)、`tenses/`(第五章动词时态)、`clauses-nonfinite/`(第七章从句 + 第六章非谓语)。每个目录:`cards.json` 写卡和题,`make_media.py` 画动图(PIL),`import.py` 走后台接口导入(`python3 content/<批次>/import.py <素材目录> [--dry]`),可重复跑。公共部分在 `content/_lib/kit.py`:例句朗读(macOS `say`,按句子哈希命名,cards.json 里不用写 audio)、导入(按 entryId 核对标题、同名媒体复用、题目没变就不动)。
+  - 动图模板:`tenses/` 是时间轴,`clauses-nonfinite/` 是"句子积木"(从句 / 非谓语掉进空位、弧线指向修饰的词)。**首帧要能看懂**(慢网、只显示首帧时不能是空的)。媒体按文件名复用,改了已上传的图要么换文件名,要么覆盖 `server/static/uploads/` 里那个文件并更新 `wiki_media.size`
+  - 后台删题是软删除;`present-perfect/import.py` 还是先删后建,跑完会留已删的旧题,提交前清:`sqlite3 server/go-admin-db.db "delete from wiki_question where deleted_at is not null"`
   - 讲解卡块的约定:`formula` 各段之间会自动显示"+",只用来写"主语 + 关键部分 + 后面跟什么";并列的几种说法用 `chips`。`**加粗**` 只在 sentence、examples 的英文和 formula 里生效
 - 本机 1798 / 1799 常被别的项目占着(dartvm、mcp-hub 的 vite),别去杀;`.claude/launch.json` 里有 `backend`、`web-1800`,预览工具会自动换端口。
 - 后端冒烟:`POST /api/v1/login {username:admin,password:123456,code:0,uuid:x}` 拿 token 打 `/api/v1/wiki/*`。

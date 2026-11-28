@@ -1,0 +1,532 @@
+{
+  "note": "第七章 从句 + 第六章 非谓语动词:初中 6 张(含宾语从句,挂在名词性从句上)+ 高中 9 张。动图见 make_media.py,例句朗读自动生成。",
+  "cards": [
+    {
+      "entryId": 20, "entryTitle": "定语从句 (Attributive Clause)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "clause-attributive.gif", "caption": "动图" },
+          { "type": "plain", "text": "一个名词说不清是“哪一个”时,\n在它后面接一句话补充说明,这句话就是定语从句。" },
+          { "type": "sentence", "en": "The boy **who is reading** is my brother.", "zh": "那个正在看书的男孩是我弟弟。" },
+          { "type": "formula", "parts": ["名词(先行词)", "**who / which / that**", "从句"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "I have a friend **who** can speak French.", "zh": "我有个会说法语的朋友。" },
+            { "en": "This is the book **which** I bought yesterday.", "zh": "这是我昨天买的书。" },
+            { "en": "The girl **that** won the prize is in my class.", "zh": "得奖的那个女孩在我们班。" }
+          ]},
+          { "type": "hint", "text": "先行词是人:用 who / that\n先行词是物:用 which / that" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "This is the pen which I bought it yesterday.", "right": "This is the pen which I bought yesterday.", "why": "which 已经代替了 the pen,\n从句里不能再加 it。" },
+          { "type": "chips", "title": "常用的关系词", "items": [
+            { "en": "who" }, { "en": "which" }, { "en": "that" }, { "en": "whom" }, { "en": "whose" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "The man ___ lives next door is a doctor.", "options": ["who", "which", "what", "whose"], "answer": 0,
+          "explanation": "先行词 the man 是人,从句里缺主语 → who。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "I like the cake ___ my mom made.", "options": ["who", "which", "what", "where"], "answer": 1,
+          "explanation": "先行词 the cake 是物 → which(也可以用 that)。what 不能引导定语从句。" },
+        { "type": "order", "prompt": "连词成句", "context": "我认识那个穿红衣服的女孩。", "options": ["know", "I", "who", "the girl", "is wearing red", "."], "answer": ["I", "know", "the girl", "who", "is wearing red", "."],
+          "explanation": "I know the girl who is wearing red. —— 先说名词 the girl,再用 who 接从句修饰她。" }
+      ]
+    },
+    {
+      "entryId": 21, "entryTitle": "状语从句 (Adverbial Clause)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "clause-adverbial.gif", "caption": "动图" },
+          { "type": "plain", "text": "给主句加个背景:什么时候、什么原因、什么条件。\n连词是什么意思,从句就是什么意思。" },
+          { "type": "sentence", "en": "**When** I got home, my mom **was cooking**.", "zh": "我到家的时候,妈妈正在做饭。" },
+          { "type": "formula", "parts": ["**连词**", "从句", "主句"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "常见的几种", "items": [
+            { "en": "I stayed at home **because** it was raining.", "zh": "因为下雨,我待在家里。(原因)" },
+            { "en": "**If** you study hard, you **will** pass the exam.", "zh": "只要努力学习,你就能通过考试。(条件)" },
+            { "en": "**Although** he is young, he knows a lot.", "zh": "他虽然年纪小,但懂得很多。(让步)" }
+          ]},
+          { "type": "hint", "text": "从句放在前面,中间加逗号;\n放在后面,一般不加" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Although it was late, but he kept working.", "right": "Although it was late, he kept working.", "why": "although 和 but 不能同时用,\nbecause 和 so 也不能同时用。" },
+          { "type": "chips", "title": "常用连词", "items": [
+            { "en": "when" }, { "en": "while" }, { "en": "before" }, { "en": "after" }, { "en": "because" }, { "en": "if" }, { "en": "although" }, { "en": "as soon as" }, { "en": "until" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "I will call you ___ I arrive in Beijing.", "options": ["because", "as soon as", "although", "so"], "answer": 1,
+          "explanation": "“一到北京就打电话”→ as soon as(一……就……)。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "___ it was raining hard, they still went out.", "options": ["Because", "If", "Although", "When"], "answer": 2,
+          "explanation": "雨很大,可还是出去了 → 让步,用 although(后面不要再加 but)。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "We won't go to the park if it ___ (rain) tomorrow.", "answer": ["rains"],
+          "explanation": "if 引导的条件状语从句:主句用将来时,从句用一般现在时表示将来 → rains。" }
+      ]
+    },
+    {
+      "entryId": 66, "entryTitle": "条件句 (Conditional Sentences)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "clause-if.gif", "caption": "动图" },
+          { "type": "plain", "text": "if 就是“如果”。说有可能发生的事:\nif 后面用一般现在时,主句用 will。" },
+          { "type": "sentence", "en": "**If** it **rains** tomorrow, we **will stay** at home.", "zh": "如果明天下雨,我们就待在家。" },
+          { "type": "formula", "parts": ["if 从句:**一般现在时**", "主句:**will + 动词原形**"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "If you **are** hungry, there **is** some bread on the table.", "zh": "你要是饿了,桌上有面包。" },
+            { "en": "If you **heat** ice, it **melts**.", "zh": "冰一加热就会化。(规律:两边都用一般现在时)" },
+            { "en": "**Unless** you **hurry**, you **will miss** the bus.", "zh": "你再不快点,就赶不上车了。" }
+          ]},
+          { "type": "hint", "text": "unless = if … not\n(除非;如果不)" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "If it will rain tomorrow, we will stay at home.", "right": "If it rains tomorrow, we will stay at home.", "why": "if 从句里不用 will,\n用一般现在时表示将来(主将从现)。" },
+          { "type": "chips", "title": "这些连词也是“主将从现”", "items": [
+            { "en": "if" }, { "en": "unless" }, { "en": "when" }, { "en": "as soon as" }, { "en": "until" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "If you ___ to the party, you will have a good time.", "options": ["come", "will come", "came", "coming"], "answer": 0,
+          "explanation": "if 从句用一般现在时表示将来 → come。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "You'll be late ___ you get up now.", "options": ["if", "unless", "because", "when"], "answer": 1,
+          "explanation": "“除非你现在起床,否则会迟到”→ unless(= if you don't)。" },
+        { "type": "order", "prompt": "连词成句", "context": "如果你需要帮忙,就给我打电话。", "options": ["need", "If", "help,", "you", "call me", "."], "answer": ["If", "you", "need", "help,", "call me", "."],
+          "explanation": "If you need help, call me. —— 主句也可以是祈使句。" }
+      ]
+    },
+    {
+      "entryId": 22, "entryTitle": "名词性从句 (Noun Clause)", "stage": "junior", "title": "宾语从句",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "clause-object.gif", "caption": "动图" },
+          { "type": "plain", "text": "初中最常考的是宾语从句:\n一整句话放在动词后面,当宾语。" },
+          { "type": "sentence", "en": "I think **that** he **is** right.", "zh": "我认为他是对的。(that 可以省略)" },
+          { "type": "formula", "parts": ["主语 + 动词", "**that / if / 疑问词**", "主语 + 谓语"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "三种连接词", "items": [
+            { "en": "She says **that** she likes English.", "zh": "她说她喜欢英语。(that:陈述一件事)" },
+            { "en": "I don't know **if** he will come.", "zh": "我不知道他会不会来。(if / whether:是否)" },
+            { "en": "Can you tell me **where** the station **is**?", "zh": "你能告诉我车站在哪吗?(疑问词)" }
+          ]},
+          { "type": "hint", "text": "主句是过去时,宾语从句一般也用过去的时态:\nHe said he was busy." }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Can you tell me where is the station?", "right": "Can you tell me where the station is?", "why": "宾语从句要用陈述语序:\n主语在前,动词在后。" },
+          { "type": "chips", "title": "常用连接词", "items": [
+            { "en": "that" }, { "en": "if" }, { "en": "whether" }, { "en": "what" }, { "en": "where" }, { "en": "when" }, { "en": "why" }, { "en": "how" }, { "en": "who" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Could you tell me ___?", "options": ["where does he live", "where he lives", "where did he live", "where lives he"], "answer": 1,
+          "explanation": "宾语从句用陈述语序 → where he lives。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "I don't know ___ he will come tomorrow.", "options": ["that", "if", "what", "which"], "answer": 1,
+          "explanation": "“会不会来”是“是否”的意思 → if / whether。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "He said he ___ (be) busy.", "answer": ["was"],
+          "explanation": "主句 said 是过去时,宾语从句跟着用过去时 → was。" }
+      ]
+    },
+    {
+      "entryId": 47, "entryTitle": "不定式 (Infinitive)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "nonfinite-infinitive.gif", "caption": "动图" },
+          { "type": "plain", "text": "to + 动词原形,\n常说“想做、打算做、要去做”的事。" },
+          { "type": "sentence", "en": "I **want to be** a doctor.", "zh": "我想当医生。" },
+          { "type": "formula", "parts": ["want / hope / decide", "**to**", "动词原形"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "It's time **to go** to bed.", "zh": "该睡觉了。" },
+            { "en": "I have a lot of homework **to do**.", "zh": "我有很多作业要做。(修饰 homework)" },
+            { "en": "She went to the shop **to buy** some milk.", "zh": "她去商店买牛奶。(表示目的:为了)" }
+          ]},
+          { "type": "hint", "text": "常接 to do 的动词:want、hope、decide、\nplan、would like、need、learn" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "I want go shopping.", "right": "I want to go shopping.", "why": "want 后面要用 to do,\nto 不能丢。" },
+          { "type": "compare", "title": "这几个动词后面不带 to", "items": [
+            { "en": "Let me help you.", "zh": "let / make / have:让某人做事" },
+            { "en": "I saw him go out.", "zh": "see / hear / watch:看见、听见某人做事" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "I hope ___ you again soon.", "options": ["see", "to see", "seeing", "saw"], "answer": 1,
+          "explanation": "hope 后面接 to do → to see。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Our teacher made us ___ the text again.", "options": ["read", "to read", "reading", "reads"], "answer": 0,
+          "explanation": "make sb. do:make 后面用不带 to 的不定式 → read。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "He got up early ___ (catch) the first bus.", "answer": ["to catch"],
+          "explanation": "早起是为了赶头班车,表示目的 → to catch。" }
+      ]
+    },
+    {
+      "entryId": 48, "entryTitle": "动名词 (Gerund)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "nonfinite-gerund.gif", "caption": "动图" },
+          { "type": "plain", "text": "动词加 ing,当名词用,\n说的是“做某事”这件事本身。" },
+          { "type": "sentence", "en": "**Swimming** is my favorite sport.", "zh": "游泳是我最喜欢的运动。" },
+          { "type": "formula", "parts": ["介词 / enjoy / finish", "**动词 ing**", "……"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "I enjoy **listening** to music.", "zh": "我喜欢听音乐。" },
+            { "en": "Thank you for **helping** me.", "zh": "谢谢你帮我。(介词 for 后面)" },
+            { "en": "Have you finished **cleaning** your room?", "zh": "你房间打扫完了吗?" }
+          ]},
+          { "type": "hint", "text": "介词(for、at、about、in、of…)后面的动词,\n一律用 doing" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Would you mind to open the window?", "right": "Would you mind opening the window?", "why": "mind 后面接 doing,\n不接 to do。" },
+          { "type": "chips", "title": "后面跟 doing 的", "items": [
+            { "en": "enjoy" }, { "en": "finish" }, { "en": "mind" }, { "en": "keep" }, { "en": "practice" }, { "en": "be good at" }, { "en": "be interested in" }, { "en": "how about" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "My father enjoys ___ football on TV.", "options": ["watch", "to watch", "watching", "watched"], "answer": 2,
+          "explanation": "enjoy 后面接 doing → watching。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "How about ___ a picnic this Sunday?", "options": ["have", "to have", "having", "had"], "answer": 2,
+          "explanation": "how about 里的 about 是介词,介词后面用 doing → having。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "Keep ___ (practice), and you'll get better.", "answer": ["practicing", "practising"],
+          "explanation": "keep doing:一直做 → practicing(英式拼写 practising)。" }
+      ]
+    },
+
+    {
+      "entryId": 22, "entryTitle": "名词性从句 (Noun Clause)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "clause-noun.gif", "caption": "动图" },
+          { "type": "plain", "text": "一整句话放在名词的位置上,\n当主语、宾语、表语、同位语,就是名词性从句。" },
+          { "type": "sentence", "en": "**What he said** is true.", "zh": "他说的是真的。" },
+          { "type": "formula", "parts": ["**that / whether / what / 疑问词**", "主语 + 谓语(陈述语序)"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "四种名词性从句", "items": [
+            { "en": "**That he passed the exam** surprised everyone.", "zh": "他通过了考试,大家都很吃惊。(主语从句)" },
+            { "en": "I wonder **whether it will rain**.", "zh": "我想知道会不会下雨。(宾语从句)" },
+            { "en": "The problem is **how we can get there in time**.", "zh": "问题是我们怎么才能及时赶到。(表语从句)" },
+            { "en": "The news **that we won the game** excited us.", "zh": "我们赢了比赛的消息让大家很兴奋。(同位语从句)" }
+          ]},
+          { "type": "hint", "text": "主语从句太长,常用 it 作形式主语:\nIt is clear that he is right." }
+        ]},
+        { "blocks": [
+          { "type": "compare", "title": "what 和 that", "items": [
+            { "en": "What he needs is help.", "zh": "what 在从句里当成分(needs 的宾语),意思是“……的东西”" },
+            { "en": "That he needs help is clear.", "zh": "that 不当成分,只起连接作用,本身没有意思" }
+          ]},
+          { "type": "mistake", "title": "容易错", "wrong": "I don't know if or not he will come.", "right": "I don't know whether or not he will come.", "why": "if 不能直接跟 or not,也不能放在句首引导主语从句,\n这些情况都用 whether。" }
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "___ he will come to the party is still unknown.", "options": ["If", "Whether", "That", "What"], "answer": 1,
+          "explanation": "放在句首当主语、表示“是否”,只能用 whether,不能用 if。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "The teacher was satisfied with ___ we had done.", "options": ["that", "what", "which", "whether"], "answer": 1,
+          "explanation": "介词 with 后面的宾语从句,从句里 done 缺宾语 → what(……的事)。" },
+        { "type": "fill", "prompt": "填一个连接词", "stem": "The fact ___ he lied made me angry.", "answer": ["that"],
+          "explanation": "同位语从句说明 the fact 的内容,从句完整、不缺成分 → that(不能省略)。" }
+      ]
+    },
+    {
+      "entryId": 20, "entryTitle": "定语从句 (Attributive Clause)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "clause-attributive.gif", "caption": "动图" },
+          { "type": "plain", "text": "定语从句的关键:先找先行词,\n再看关系词在从句里当什么成分。" },
+          { "type": "sentence", "en": "This is the town **where** I grew up.", "zh": "这是我长大的小镇。" },
+          { "type": "formula", "parts": ["先行词", "**关系代词 / 关系副词**", "从句"] }
+        ]},
+        { "blocks": [
+          { "type": "compare", "title": "which 还是 where?看从句缺什么", "items": [
+            { "en": "This is the factory which we visited.", "zh": "visited 缺宾语 → 关系代词 which / that" },
+            { "en": "This is the factory where my father works.", "zh": "works 不缺宾语,缺地点 → 关系副词 where" }
+          ]},
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "He is the only person **that** I can trust.", "zh": "他是我唯一能信任的人。(先行词有 the only,只用 that)" },
+            { "en": "My brother, **who** lives in Shanghai, is a doctor.", "zh": "我哥哥住在上海,是一名医生。(非限制性:有逗号,不用 that)" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "He failed the exam, that made his parents sad.", "right": "He failed the exam, which made his parents sad.", "why": "非限制性定语从句(前面有逗号)不能用 that;\n指代前面整句话用 which。" },
+          { "type": "chips", "title": "关系词", "items": [
+            { "en": "who" }, { "en": "whom" }, { "en": "whose" }, { "en": "which" }, { "en": "that" }, { "en": "where" }, { "en": "when" }, { "en": "why" }, { "en": "as" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "I'll never forget the days ___ we spent together.", "options": ["when", "where", "which", "what"], "answer": 2,
+          "explanation": "spent 缺宾语(spent the days)→ 关系代词 which / that,不能用 when。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "I'll never forget the days ___ we lived in the countryside.", "options": ["which", "when", "where", "what"], "answer": 1,
+          "explanation": "lived 不缺宾语,缺时间状语(in those days)→ when。和上一题对比着记。" },
+        { "type": "fill", "prompt": "填一个关系词", "stem": "The girl, ___ father is a famous doctor, studies very hard.", "answer": ["whose"],
+          "explanation": "“她的”父亲,表示所属 → whose。" }
+      ]
+    },
+    {
+      "entryId": 21, "entryTitle": "状语从句 (Adverbial Clause)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "clause-adverbial.gif", "caption": "动图" },
+          { "type": "plain", "text": "状语从句看连词定意思。\n高考爱考几个长得像、意思不同的连词。" },
+          { "type": "sentence", "en": "I **won't** leave **until** you **come** back.", "zh": "你不回来,我就不走。" },
+          { "type": "formula", "parts": ["**连词**", "从句", "主句"] }
+        ]},
+        { "blocks": [
+          { "type": "compare", "title": "长得像的连词", "items": [
+            { "en": "I waited until he came.", "zh": "until:一直等到他来" },
+            { "en": "I didn't leave until he came.", "zh": "not … until:直到他来我才走" },
+            { "en": "It was two hours before he came.", "zh": "before:过了两小时他才来" },
+            { "en": "It is two years since he left.", "zh": "since:他离开已经两年了" }
+          ]},
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "**However hard** it is, I will try.", "zh": "不管多难,我都会试试。(however = no matter how)" },
+            { "en": "**Once** you begin, you must finish.", "zh": "一旦开始,就必须做完。" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Whatever you say, but I won't change my mind.", "right": "Whatever you say, I won't change my mind.", "why": "让步状语从句已经有 whatever / although,\n主句就不能再用 but。" },
+          { "type": "chips", "title": "高考常考连词", "items": [
+            { "en": "until" }, { "en": "before" }, { "en": "since" }, { "en": "once" }, { "en": "even if" }, { "en": "as long as" }, { "en": "whatever" }, { "en": "however" }, { "en": "in case" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "It was not long ___ he realized his mistake.", "options": ["since", "before", "until", "when"], "answer": 1,
+          "explanation": "It was not long before …:没过多久就……,固定句型。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Take an umbrella ___ it rains.", "options": ["unless", "in case", "so that", "although"], "answer": 1,
+          "explanation": "带把伞,以防下雨 → in case(以防万一)。" },
+        { "type": "fill", "prompt": "填一个连词", "stem": "It has been three years ___ we last met.", "answer": ["since"],
+          "explanation": "It has been + 一段时间 + since …:自从……以来已经……了。" }
+      ]
+    },
+    {
+      "entryId": 66, "entryTitle": "条件句 (Conditional Sentences)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "clause-conditional.gif", "caption": "动图" },
+          { "type": "plain", "text": "条件句看两件事:是不是真的、说的是哪个时间。\n不是真的,就把时态往过去退一步。" },
+          { "type": "sentence", "en": "**If** I **were** you, I **would accept** the offer.", "zh": "如果我是你,我就接受这份工作。" },
+          { "type": "formula", "parts": ["if:**一般过去时(be 用 were)**", "主句:**would + 动词原形**"] }
+        ]},
+        { "blocks": [
+          { "type": "compare", "title": "三种虚拟条件", "items": [
+            { "en": "If I had time, I would go.", "zh": "和现在相反:if 用过去时,主句 would do" },
+            { "en": "If I had had time, I would have gone.", "zh": "和过去相反:if 用 had done,主句 would have done" },
+            { "en": "If it should rain tomorrow, we would stay home.", "zh": "将来不太可能:if 用 should / were to do" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "高考常见句型", "items": [
+            { "en": "**Had** I **known** it, I **would have told** you.", "zh": "我要是早知道,就告诉你了。(省掉 if,had 提到前面)" },
+            { "en": "If I **had taken** your advice, I **would be** fine now.", "zh": "要是当初听了你的话,我现在就没事了。(过去影响现在)" }
+          ]},
+          { "type": "mistake", "title": "容易错", "wrong": "If I was you, I will accept it.", "right": "If I were you, I would accept it.", "why": "虚拟条件主句用 would,\nif 从句里 be 统一用 were。" }
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "If I ___ you, I would take the job.", "options": ["am", "was", "were", "had been"], "answer": 2,
+          "explanation": "和现在事实相反的虚拟,be 统一用 were。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "___ for your help, I would have failed.", "options": ["If it were not", "Had it not been", "If it is not", "Were it not"], "answer": 1,
+          "explanation": "would have failed 说明和过去相反 → If it had not been for …,省掉 if、倒装成 Had it not been for。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "If he ___ (study) harder last year, he would have passed the exam.", "answer": ["had studied"],
+          "explanation": "last year、would have passed 说明和过去相反 → if 从句用 had done。" }
+      ]
+    },
+    {
+      "entryId": 47, "entryTitle": "不定式 (Infinitive)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "nonfinite-infinitive.gif", "caption": "动图" },
+          { "type": "plain", "text": "句子里已经有谓语了,别的动作就变成非谓语。\nto do 常带“将来、目的、还没发生”的意思。" },
+          { "type": "sentence", "en": "I have a lot of work **to do**.", "zh": "我有很多活要干。" },
+          { "type": "chips", "title": "不定式能当的成分", "items": [
+            { "en": "主语" }, { "en": "宾语" }, { "en": "定语" }, { "en": "状语(目的、结果)" }, { "en": "宾语补足语" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "高考常见用法", "items": [
+            { "en": "It is important **to keep** a diary in English.", "zh": "用英语写日记很重要。(it 作形式主语)" },
+            { "en": "He was the first **to arrive**.", "zh": "他是第一个到的。(序数词后面用 to do)" },
+            { "en": "He hurried to the station, only **to find** the train had left.", "zh": "他赶到车站,结果发现火车已经开走了。(only to do:没想到的结果)" }
+          ]},
+          { "type": "hint", "text": "和修饰的词是被动关系,用 to be done:\nthe meeting to be held tomorrow(明天要开的会)" }
+        ]},
+        { "blocks": [
+          { "type": "compare", "title": "不定式的三种形式", "items": [
+            { "en": "He seems to know the answer.", "zh": "to do:和谓语同时,或在它之后" },
+            { "en": "He seems to be reading.", "zh": "to be doing:正在进行" },
+            { "en": "He seems to have known it.", "zh": "to have done:在谓语之前就发生了" }
+          ]},
+          { "type": "mistake", "title": "容易错", "wrong": "The man was seen enter the house.", "right": "The man was seen to enter the house.", "why": "主动句 see sb. do 省掉 to;\n变成被动句时,to 要还回来。" }
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "The meeting ___ next week is very important.", "options": ["held", "to be held", "holding", "being held"], "answer": 1,
+          "explanation": "next week 说明会还没开(将来),会是被举行的 → to be held。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "He got to the station, only ___ the train had left.", "options": ["finding", "to find", "found", "find"], "answer": 1,
+          "explanation": "only to do 表示出乎意料的结果。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "The boy was made ___ (clean) the classroom.", "answer": ["to clean"],
+          "explanation": "make sb. do 变成被动:be made to do,to 要还回来。" }
+      ]
+    },
+    {
+      "entryId": 48, "entryTitle": "动名词 (Gerund)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "nonfinite-gerund.gif", "caption": "动图" },
+          { "type": "plain", "text": "动名词 = 动作变成的名词。\n介词后面、某些动词后面,一律用 doing。" },
+          { "type": "sentence", "en": "I'm looking forward to **hearing** from you.", "zh": "期待你的回信。" },
+          { "type": "chips", "title": "这些 to 是介词,后面用 doing", "items": [
+            { "en": "look forward to" }, { "en": "be used to" }, { "en": "devote … to" }, { "en": "pay attention to" }, { "en": "when it comes to" }, { "en": "object to" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "高考常见用法", "items": [
+            { "en": "I couldn't help **laughing** when I saw it.", "zh": "我一看到它就忍不住笑了。(can't help doing)" },
+            { "en": "This problem is worth **discussing**.", "zh": "这个问题值得讨论。(be worth doing:主动形式表被动)" },
+            { "en": "Do you mind **my opening** the window?", "zh": "我开窗你介意吗?(doing 前面可以加 my / his 说明谁做)" }
+          ]},
+          { "type": "hint", "text": "常接 doing 的动词:enjoy、finish、mind、avoid、\nconsider、deny、suggest、practise、escape" }
+        ]},
+        { "blocks": [
+          { "type": "compare", "title": "doing 的被动和完成", "items": [
+            { "en": "He hates being laughed at.", "zh": "being done:被动" },
+            { "en": "He regretted having said that.", "zh": "having done:在谓语之前就做了" }
+          ]},
+          { "type": "mistake", "title": "容易错", "wrong": "I'm used to get up early.", "right": "I'm used to getting up early.", "why": "be used to 里的 to 是介词,后面用 doing;\nused to do 才是“过去常常”。" }
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "We are all looking forward to ___ the famous writer.", "options": ["meet", "meeting", "be met", "have met"], "answer": 1,
+          "explanation": "look forward to 的 to 是介词 → meeting。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "The film is well worth ___.", "options": ["seeing", "to see", "being seen", "seen"], "answer": 0,
+          "explanation": "be worth doing:用主动形式表示被动的意思 → seeing。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "He denied ___ (take) the money.", "answer": ["taking", "having taken"],
+          "explanation": "deny 后面接 doing;强调发生在“否认”之前,也可以用 having taken。" }
+      ]
+    },
+    {
+      "entryId": 49, "entryTitle": "现在分词 (Present Participle)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "nonfinite-present-participle.gif", "caption": "动图" },
+          { "type": "plain", "text": "现在分词 doing 当定语、状语、补语:\n和它的逻辑主语是主动关系,常常“正在”或同时发生。" },
+          { "type": "sentence", "en": "**Hearing** the news, she burst into tears.", "zh": "听到这个消息,她哭了起来。" },
+          { "type": "chips", "title": "现在分词能当的成分", "items": [
+            { "en": "定语" }, { "en": "状语(时间、原因、伴随、结果)" }, { "en": "宾语补足语" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "The girl **standing** by the door is my sister.", "zh": "站在门口的女孩是我姐姐。(定语)" },
+            { "en": "He sat there, **reading** a newspaper.", "zh": "他坐在那里看报纸。(伴随)" },
+            { "en": "**Having finished** his homework, he went out to play.", "zh": "写完作业后,他出去玩了。(having done:先做完再做别的)" }
+          ]},
+          { "type": "hint", "text": "分词作状语时,它的逻辑主语\n必须就是主句的主语" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Walking in the street, a car hit him.", "right": "Walking in the street, he was hit by a car.", "why": "走在街上的是“他”,不是车;\n分词的逻辑主语要和主句主语一致。" },
+          { "type": "compare", "title": "doing 和 having done", "items": [
+            { "en": "Seeing the teacher, he stood up.", "zh": "一看见老师就站起来:几乎同时" },
+            { "en": "Having lived there for years, he knew the city well.", "zh": "先在那住了好多年,所以熟悉这座城市" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "The boy ___ under the tree is my cousin.", "options": ["sit", "sat", "sitting", "to sit"], "answer": 2,
+          "explanation": "男孩自己坐着,主动、正在 → sitting 作定语。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "___ his homework, he went to bed.", "options": ["Finishing", "Having finished", "Finished", "To finish"], "answer": 1,
+          "explanation": "写完作业在先,睡觉在后,强调先后 → having finished。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "The teacher came in, ___ (carry) a pile of books.", "answer": ["carrying"],
+          "explanation": "进来的同时抱着一摞书,伴随状语;老师是主动抱书的 → carrying。" }
+      ]
+    },
+    {
+      "entryId": 50, "entryTitle": "过去分词 (Past Participle)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "nonfinite-past-participle.gif", "caption": "动图" },
+          { "type": "plain", "text": "过去分词 done:和它的逻辑主语是被动关系,\n常常带“已经完成”的意思。" },
+          { "type": "sentence", "en": "**Seen** from the hill, the town looks beautiful.", "zh": "从山上看,小镇很美。(小镇是被看的)" },
+          { "type": "chips", "title": "过去分词能当的成分", "items": [
+            { "en": "定语" }, { "en": "状语" }, { "en": "宾语补足语" }, { "en": "表语" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "compare", "title": "doing 还是 done?看主动还是被动", "items": [
+            { "en": "The news was exciting.", "zh": "-ing:令人……(说事物)" },
+            { "en": "We were excited at the news.", "zh": "-ed:感到……(说人)" },
+            { "en": "a developing country", "zh": "发展中的(主动、正在)" },
+            { "en": "a developed country", "zh": "发达的(被动、完成)" }
+          ]},
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "The book **written** by Lu Xun is very popular.", "zh": "鲁迅写的这本书很受欢迎。(书是被写的)" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "I had my bike repair yesterday.", "right": "I had my bike repaired yesterday.", "why": "have sth. done:找人把某事做了,\n车是被修的,用过去分词。" },
+          { "type": "examples", "title": "高考常见句型", "items": [
+            { "en": "**Given** more time, I could do better.", "zh": "要是多给点时间,我能做得更好。" },
+            { "en": "When **asked**, he said nothing.", "zh": "被问到的时候,他什么也没说。(连词 + done)" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "___ in 1931, the school has a long history.", "options": ["Founding", "Founded", "To found", "Having founded"], "answer": 1,
+          "explanation": "学校是被建立的,被动 → Founded。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "We were ___ at the ___ news.", "options": ["exciting; exciting", "excited; exciting", "excited; excited", "exciting; excited"], "answer": 1,
+          "explanation": "人“感到”兴奋用 excited,消息“令人”兴奋用 exciting。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "You'd better get your hair ___ (cut).", "answer": ["cut"],
+          "explanation": "get sth. done:头发是被剪的,cut 的过去分词还是 cut。" }
+      ]
+    },
+    {
+      "entryId": 51, "entryTitle": "易混辨析:to do vs doing", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "nonfinite-compare.gif", "caption": "动图" },
+          { "type": "plain", "text": "有些动词后面接 to do 和 doing 都行,但意思不一样:\nto do 往往是“还没做、接下来做”,doing 是“正在做、做过了”。" },
+          { "type": "sentence", "en": "Remember **to lock** the door.", "zh": "记得锁门。(还没锁)" },
+          { "type": "chips", "title": "两种都能接、意思不同的", "items": [
+            { "en": "remember" }, { "en": "forget" }, { "en": "stop" }, { "en": "try" }, { "en": "regret" }, { "en": "mean" }, { "en": "go on" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "compare", "title": "意思不同", "items": [
+            { "en": "I remember locking the door.", "zh": "记得锁过门了(已经做了)" },
+            { "en": "Remember to lock the door.", "zh": "记得要去锁门(还没做)" },
+            { "en": "Try to open it.", "zh": "尽力去打开" },
+            { "en": "Try opening it.", "zh": "试试打开它,看看行不行" },
+            { "en": "I mean to help you.", "zh": "我打算帮你" },
+            { "en": "Missing the bus means waiting an hour.", "zh": "意味着要等一个小时" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "高考常见句型", "items": [
+            { "en": "I regret **to tell** you that you failed.", "zh": "很遗憾地告诉你,你没通过。(要说的事)" },
+            { "en": "I regret **telling** him the secret.", "zh": "我后悔把秘密告诉了他。(已经说了)" },
+            { "en": "After a rest, they went on **to discuss** the next problem.", "zh": "休息之后,他们接着讨论下一个问题。" }
+          ]},
+          { "type": "hint", "text": "go on doing:继续做同一件事\ngo on to do:做完一件,接着做另一件" }
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Don't forget ___ the letter for me on your way home.", "options": ["posting", "to post", "posted", "post"], "answer": 1,
+          "explanation": "别忘了去寄信(还没寄)→ forget to do。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "He stopped ___ when the teacher came in.", "options": ["talking", "to talk", "talk", "talked"], "answer": 0,
+          "explanation": "老师进来,他就不说话了 → stop doing(停止正在做的事)。stop to do 是停下来去做另一件事。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "I'll never forget ___ (visit) the Great Wall for the first time.", "answer": ["visiting"],
+          "explanation": "忘不了第一次去长城的经历(已经去过)→ forget doing。" }
+      ]
+    }
+  ]
+}
