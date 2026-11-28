@@ -174,7 +174,7 @@ function play(url) {
 .c-mis__row { border-radius: 12px; padding: 9px 12px; font-weight: 600; margin-bottom: 8px; &.bad { background: #fef2f2; color: #b91c1c; } &.good { background: #f0fdf4; color: #15803d; } }
 .c-cmp { display: flex; align-items: center; gap: 8px; padding: 7px 10px; border-radius: 10px; font-size: 13px; margin-top: 6px; b { font-weight: 600; } em { font-style: normal; color: #4b5563; } span { color: var(--p); } &.first { background: var(--tint); } }
 .c-chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.c-hint { background: var(--tint); border-radius: 16px; padding: 12px 14px; font-weight: 600; font-size: 14px; }
+.c-hint { background: var(--tint); border-radius: 16px; padding: 12px 14px; font-weight: 600; font-size: 14px; white-space: pre-line; }
 .c-text { line-height: 1.7; white-space: pre-line; }
 .c-ask { text-align: center; font-weight: 600; font-size: 15px; margin-top: 6px; &__btns { display: flex; gap: 12px; margin: 10px 0 6px; span { flex: 1; width: auto; } } }
 </style>

@@ -78,7 +78,9 @@ make deps       # go mod download + Web 的 pnpm install + App 的 npm install(�
 - **arco cascader** 默认只回传**叶子值**(非路径数组),reader 里 cefrRange 已兼容两种形态。
 - 新增接口照 `app/wiki/router/wiki.go` 注册;模块经 `cmd/api/wiki.go` 挂进 AppRouters;写操作在 API 内部校验超管(`user.GetRoleName(c) == "admin"`)。
 - 后端端口改动要同步三处:`server/config/settings.sqlite.yml`、`web/vite.config.js` 代理、`app/config/index.ts`(H5 代理和小程序的 API_BASE)。
-- 样板间内容的来源在 `content/present-perfect/`:`make_media.py` 用 PIL 画动图、macOS `say` 出朗读,`import.py` 走后台接口导入(登录 → 上传 → 存卡 → 换题),可重复跑。
+- 讲解卡内容的来源在 `content/`:`present-perfect/`(样板间,五个学段)、`tenses/`(第五章动词时态,初中 7 + 高中 8 张)。每个目录:`cards.json` 写卡和题,`make_media.py` 用 PIL 画动图、macOS `say` 出朗读,`import.py` 走后台接口导入(登录 → 上传 → 存卡 → 换题),可重复跑。`tenses/` 的时间轴动图是一个模板按时态配置出来的,例句朗读按句子哈希自动命名,cards.json 里不用写 audio。
+  - 导入"换题"是先删后建,后台删除是软删除,会在库里留下已删的旧题;导入完提交数据库前清一下:`sqlite3 server/go-admin-db.db "delete from wiki_question where deleted_at is not null"`
+  - 讲解卡块的约定:`formula` 各段之间会自动显示"+",只用来写"主语 + 关键部分 + 后面跟什么";并列的几种说法用 `chips`。`**加粗**` 只在 sentence、examples 的英文和 formula 里生效
 - 本机 1798 / 1799 常被别的项目占着(dartvm、mcp-hub 的 vite),别去杀;`.claude/launch.json` 里有 `backend`、`web-1800`,预览工具会自动换端口。
 - 后端冒烟:`POST /api/v1/login {username:admin,password:123456,code:0,uuid:x}` 拿 token 打 `/api/v1/wiki/*`。
 

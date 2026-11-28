@@ -80,7 +80,8 @@
           { "type": "media", "media": "pp-senior-since-for.gif", "caption": "动图" },
           { "type": "plain", "text": "现在完成时 = 从过去连到现在的一根线。\n关心的是“到现在为止”的结果和状态。" },
           { "type": "sentence", "en": "I **have lived** here **since** 2020.", "zh": "我从 2020 年起就住在这儿。(现在还住)", "audio": "pp-a-since.m4a" },
-          { "type": "formula", "parts": ["**since** + 起点", "**for** + 一段时间"] }
+          { "type": "formula", "parts": ["**since**", "起点(2020、last year)"] },
+          { "type": "formula", "parts": ["**for**", "一段时间(ten years)"] }
         ]},
         { "blocks": [
           { "type": "compare", "title": "have been to 和 have gone to", "items": [

@@ -1,0 +1,524 @@
+{
+  "note": "第五章 动词时态:初中 7 张 + 高中 8 张讲解卡(现在完成时在 content/present-perfect)。媒体文件名见 make_media.py;例句朗读按句子自动生成,不用写 audio。",
+  "cards": [
+    {
+      "entryId": 1, "entryTitle": "一般现在时 (Simple Present)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "tense-present-simple.gif", "caption": "动图" },
+          { "type": "plain", "text": "经常做的事、一直如此的事,\n用一般现在时。" },
+          { "type": "sentence", "en": "I **get up** at 6:30 every day.", "zh": "我每天六点半起床。(天天都这样)" },
+          { "type": "formula", "parts": ["主语", "**动词原形**", "……"] },
+          { "type": "formula", "parts": ["he / she / it", "**动词 + s / es**", "……"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "She **goes** to school by bike.", "zh": "她骑自行车上学。" },
+            { "en": "The sun **rises** in the east.", "zh": "太阳从东方升起。(一直如此)" },
+            { "en": "**Do** you **like** English?", "zh": "你喜欢英语吗?" }
+          ]},
+          { "type": "hint", "text": "he / she / it 和单个人名后面,动词要加 s 或 es:\ngoes、watches、studies" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "He like playing football.", "right": "He likes playing football.", "why": "主语是 he(第三人称单数),\n动词要加 s。" },
+          { "type": "chips", "title": "常和它一起出现的词", "items": [
+            { "en": "always" }, { "en": "usually" }, { "en": "often" }, { "en": "sometimes" }, { "en": "never" }, { "en": "every day" }, { "en": "on Sundays" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "My mother ___ breakfast at 7 every morning.", "options": ["make", "makes", "made", "is making"], "answer": 1,
+          "explanation": "every morning 说明是天天如此的习惯;my mother 是第三人称单数,用 makes。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "Tom often ___ (watch) TV on Sundays.", "answer": ["watches"],
+          "explanation": "often 表示经常;主语 Tom 是单数,watch 以 ch 结尾,加 es → watches。" },
+        { "type": "order", "prompt": "连词成句", "context": "她每天骑车上学。", "options": ["to school", "by bike", "She", "every day", "goes", "."], "answer": ["She", "goes", "to school", "by bike", "every day", "."],
+          "explanation": "She goes to school by bike every day. —— 主语 she 后面,go 要变成 goes。" }
+      ]
+    },
+    {
+      "entryId": 3, "entryTitle": "一般过去时 (Simple Past)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "tense-past-simple.gif", "caption": "动图" },
+          { "type": "plain", "text": "过去某个时候做的事,已经做完了,\n动词变成过去式。" },
+          { "type": "sentence", "en": "I **played** football yesterday.", "zh": "我昨天踢了足球。" },
+          { "type": "formula", "parts": ["主语", "**动词过去式**", "……"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "We **visited** the museum last week.", "zh": "我们上周参观了博物馆。" },
+            { "en": "She **went** to Beijing two years ago.", "zh": "她两年前去了北京。(go → went)" },
+            { "en": "**Did** you **finish** your homework?", "zh": "你作业写完了吗?(问句用 did,动词还原)" }
+          ]},
+          { "type": "hint", "text": "规则动词加 ed:play → played,stop → stopped,study → studied\n不规则的要单独记:go → went,see → saw,eat → ate" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Did you went to the park?", "right": "Did you go to the park?", "why": "问句、否定句里已经有 did 了,\n后面的动词要用原形。" },
+          { "type": "chips", "title": "常和它一起出现的词", "items": [
+            { "en": "yesterday" }, { "en": "last night" }, { "en": "last week" }, { "en": "two days ago" }, { "en": "in 2020" }, { "en": "just now" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "We ___ a great time at the party last night.", "options": ["have", "had", "has", "will have"], "answer": 1,
+          "explanation": "last night 是过去的时间,have 的过去式是 had。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "She ___ (not go) to school yesterday because she was ill.", "answer": ["didn't go", "did not go"],
+          "explanation": "过去式的否定:didn't + 动词原形,不能说 didn't went。" },
+        { "type": "order", "prompt": "连词成句", "context": "你昨天看见汤姆了吗?", "options": ["see", "Tom", "Did", "yesterday", "you", "?"], "answer": ["Did", "you", "see", "Tom", "yesterday", "?"],
+          "explanation": "一般过去时的问句:Did + 主语 + 动词原形?" }
+      ]
+    },
+    {
+      "entryId": 4, "entryTitle": "一般将来时 (Simple Future)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "tense-future-simple.gif", "caption": "动图" },
+          { "type": "plain", "text": "还没发生、将来要做的事,\n用 will 或 be going to。" },
+          { "type": "sentence", "en": "I **will visit** my grandma tomorrow.", "zh": "我明天要去看奶奶。" },
+          { "type": "formula", "parts": ["主语", "**will**", "动词原形"] },
+          { "type": "formula", "parts": ["主语", "**am / is / are going to**", "动词原形"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "It **will rain** this afternoon.", "zh": "今天下午会下雨。(预测)" },
+            { "en": "I'm **going to buy** a new bike.", "zh": "我打算买辆新自行车。(早就计划好了)" },
+            { "en": "**Will** you **come** to my party?", "zh": "你会来我的聚会吗?" }
+          ]},
+          { "type": "hint", "text": "will 后面、be going to 后面,\n动词一律用原形" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "She will goes shopping tomorrow.", "right": "She will go shopping tomorrow.", "why": "will 后面跟动词原形,\n不管主语是谁都不加 s。" },
+          { "type": "chips", "title": "常和它一起出现的词", "items": [
+            { "en": "tomorrow" }, { "en": "next week" }, { "en": "next year" }, { "en": "soon" }, { "en": "in two days" }, { "en": "this weekend" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Look at the dark clouds! It ___ rain.", "options": ["is going to", "goes to", "rained", "rains"], "answer": 0,
+          "explanation": "看到乌云,马上要下雨——有迹象的预测用 be going to。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "My father ___ (fly) to Shanghai next Monday.", "answer": ["will fly", "is going to fly", "'ll fly"],
+          "explanation": "next Monday 是将来的时间:will fly 或 is going to fly 都对。" },
+        { "type": "order", "prompt": "连词成句", "context": "这个周末你打算做什么?", "options": ["going to", "What", "you", "do", "are", "this weekend", "?"], "answer": ["What", "are", "you", "going to", "do", "this weekend", "?"],
+          "explanation": "What are you going to do this weekend? —— 疑问词 + are + 主语 + going to do。" }
+      ]
+    },
+    {
+      "entryId": 2, "entryTitle": "现在进行时 (Present Continuous)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "tense-present-progressive.gif", "caption": "动图" },
+          { "type": "plain", "text": "就在现在、正在做的事,\n用 be + 动词 ing。" },
+          { "type": "sentence", "en": "Look! The children **are playing** in the park.", "zh": "看!孩子们正在公园里玩。" },
+          { "type": "formula", "parts": ["主语", "**am / is / are**", "动词 ing"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "I **am doing** my homework now.", "zh": "我现在正在写作业。" },
+            { "en": "She **is talking** on the phone.", "zh": "她正在打电话。" },
+            { "en": "**Are** they **watching** TV?", "zh": "他们在看电视吗?" }
+          ]},
+          { "type": "hint", "text": "加 ing 的变化:write → writing(去 e)\nrun → running(双写)、lie → lying" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "He reading a book now.", "right": "He is reading a book now.", "why": "现在进行时少不了 be 动词,\nam / is / are 一定要有。" },
+          { "type": "chips", "title": "常和它一起出现的词", "items": [
+            { "en": "now" }, { "en": "right now" }, { "en": "at the moment" }, { "en": "Look!" }, { "en": "Listen!" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Listen! Someone ___ in the next room.", "options": ["sings", "is singing", "sang", "sing"], "answer": 1,
+          "explanation": "Listen! 说明此刻正在发生,用 is singing。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "Be quiet! The baby ___ (sleep).", "answer": ["is sleeping", "'s sleeping"],
+          "explanation": "Be quiet! 让大家安静,因为宝宝正在睡 → is sleeping。" },
+        { "type": "order", "prompt": "连词成句", "context": "你们现在在做什么?", "options": ["doing", "What", "now", "you", "are", "?"], "answer": ["What", "are", "you", "doing", "now", "?"],
+          "explanation": "What are you doing now? —— 疑问词 + be + 主语 + 动词 ing。" }
+      ]
+    },
+    {
+      "entryId": 6, "entryTitle": "过去进行时 (Past Continuous)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "tense-past-progressive.gif", "caption": "动图" },
+          { "type": "plain", "text": "过去某个时刻正在做的事,\n用 was / were + 动词 ing。" },
+          { "type": "sentence", "en": "I **was doing** my homework at 8 last night.", "zh": "昨晚八点我正在写作业。" },
+          { "type": "formula", "parts": ["主语", "**was / were**", "动词 ing"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "What **were** you **doing** at this time yesterday?", "zh": "昨天这个时候你在干什么?" },
+            { "en": "When the phone rang, I **was taking** a shower.", "zh": "电话响的时候,我正在洗澡。" },
+            { "en": "She **was reading** while her brother **was playing** games.", "zh": "她在看书,她弟弟在玩游戏。" }
+          ]},
+          { "type": "hint", "text": "I / he / she / it 用 was,\nyou / we / they 用 were" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "When Mom came in, I play computer games.", "right": "When Mom came in, I was playing computer games.", "why": "妈妈进来的那一刻,玩游戏正在进行,\n要用过去进行时。" },
+          { "type": "chips", "title": "常和它一起出现的词", "items": [
+            { "en": "at 8 last night" }, { "en": "at this time yesterday" }, { "en": "at that time" }, { "en": "when …" }, { "en": "while …" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "— Why didn't you answer my call?\n— Sorry, I ___ a shower.", "options": ["take", "took", "was taking", "am taking"], "answer": 2,
+          "explanation": "你打电话的那一刻,我正在洗澡 → 过去进行时 was taking。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "They ___ (play) basketball at 4 yesterday afternoon.", "answer": ["were playing"],
+          "explanation": "at 4 yesterday afternoon 是过去的一个时刻;they 用 were → were playing。" },
+        { "type": "order", "prompt": "连词成句", "context": "妈妈回家的时候,我正在做饭。", "options": ["cooking", "When", "Mom", "came home,", "was", "I", "."], "answer": ["When", "Mom", "came home,", "I", "was", "cooking", "."],
+          "explanation": "When Mom came home, I was cooking. —— 突然发生的短动作用一般过去时,正在进行的背景用过去进行时。" }
+      ]
+    },
+    {
+      "entryId": 13, "entryTitle": "过去将来时 (Past Future)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "tense-past-future.gif", "caption": "动图" },
+          { "type": "plain", "text": "站在过去说“将来要做”,\nwill 变成 would。" },
+          { "type": "sentence", "en": "He said he **would come** to the party.", "zh": "他说他会来参加聚会。" },
+          { "type": "formula", "parts": ["主语", "**would**", "动词原形"] },
+          { "type": "formula", "parts": ["主语", "**was / were going to**", "动词原形"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "I told Mom I **would be** home by six.", "zh": "我跟妈妈说六点前到家。" },
+            { "en": "She didn't know if it **would rain** the next day.", "zh": "她不知道第二天会不会下雨。" },
+            { "en": "We **were going to have** a picnic, but it rained.", "zh": "我们本来打算去野餐,结果下雨了。" }
+          ]},
+          { "type": "hint", "text": "前面是过去时(said、told、knew、thought),\n后面说的“将来”就用 would" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Tom said he will call me.", "right": "Tom said he would call me.", "why": "said 是过去时,\n后面的 will 要跟着变成 would。" },
+          { "type": "chips", "title": "常和它一起出现的词", "items": [
+            { "en": "said" }, { "en": "told" }, { "en": "thought" }, { "en": "knew" }, { "en": "the next day" }, { "en": "the following week" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Lily told me that she ___ me a book.", "options": ["will lend", "would lend", "lends", "has lent"], "answer": 1,
+          "explanation": "told 是过去时,站在过去说将来 → would lend。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "I didn't know when he ___ (come) back.", "answer": ["would come"],
+          "explanation": "didn't know 是过去时,后面说的将来用 would come。" },
+        { "type": "order", "prompt": "连词成句", "context": "他说他第二天会给我打电话。", "options": ["call", "He said", "would", "me", "he", "the next day", "."], "answer": ["He said", "he", "would", "call", "me", "the next day", "."],
+          "explanation": "He said he would call me the next day. —— 过去说将来:will 变 would,tomorrow 变 the next day。" }
+      ]
+    },
+    {
+      "entryId": 12, "entryTitle": "将来进行时 (Future Continuous)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "tense-future-progressive.gif", "caption": "动图" },
+          { "type": "plain", "text": "将来某个时刻,正在做的事,\n用 will be + 动词 ing。" },
+          { "type": "sentence", "en": "At this time tomorrow, I **will be flying** to Beijing.", "zh": "明天这个时候,我正坐飞机去北京。" },
+          { "type": "formula", "parts": ["主语", "**will be**", "动词 ing"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "Don't call me at 8. I **will be having** dinner.", "zh": "八点别给我打电话,那时我正在吃饭。" },
+            { "en": "This time next week, we **will be lying** on the beach.", "zh": "下周这个时候,我们正躺在沙滩上。" },
+            { "en": "What **will** you **be doing** at 10 tomorrow?", "zh": "明天十点你会在做什么?" }
+          ]},
+          { "type": "compare", "title": "will do 和 will be doing", "items": [
+            { "en": "I will call you at 8.", "zh": "八点会打电话给你(一个动作)" },
+            { "en": "I will be cooking at 8.", "zh": "八点那会儿正在做饭(正在进行)" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "At 8 tomorrow I will doing my homework.", "right": "At 8 tomorrow I will be doing my homework.", "why": "will 后面要先有 be,\n再跟动词 ing。" },
+          { "type": "chips", "title": "常和它一起出现的词", "items": [
+            { "en": "at this time tomorrow" }, { "en": "this time next week" }, { "en": "at 8 tomorrow" }, { "en": "when you arrive" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Don't come at 3 tomorrow afternoon. I ___ a meeting then.", "options": ["have", "will be having", "had", "was having"], "answer": 1,
+          "explanation": "明天下午三点那一刻正在开会 → 将来进行时 will be having。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "This time next week, we ___ (travel) in Yunnan.", "answer": ["will be travelling", "will be traveling", "'ll be travelling", "'ll be traveling"],
+          "explanation": "this time next week 是将来的一个时刻,那时正在旅行 → will be travelling(美式写 traveling 也对)。" },
+        { "type": "order", "prompt": "连词成句", "context": "明天这个时候你会在做什么?", "options": ["be", "What", "doing", "will", "you", "at this time tomorrow", "?"], "answer": ["What", "will", "you", "be", "doing", "at this time tomorrow", "?"],
+          "explanation": "What will you be doing …? —— will 提到主语前面,be doing 留在后面。" }
+      ]
+    },
+
+    {
+      "entryId": 3, "entryTitle": "一般过去时 (Simple Past)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "tense-past-simple.gif", "caption": "动图" },
+          { "type": "plain", "text": "一般过去时只说“过去发生了什么”,和现在没关系。\n高考最常拿它和现在完成时比。" },
+          { "type": "sentence", "en": "I **lost** my key yesterday, but I **found** it later.", "zh": "我昨天把钥匙丢了,后来找到了。" },
+          { "type": "formula", "parts": ["主语", "**动词过去式**", "明确的过去时间"] }
+        ]},
+        { "blocks": [
+          { "type": "compare", "title": "一般过去时 和 现在完成时", "items": [
+            { "en": "I lost my key yesterday.", "zh": "只说昨天丢了,现在找没找到不关心" },
+            { "en": "I have lost my key.", "zh": "丢了,现在还没有,进不了门" }
+          ]},
+          { "type": "mistake", "title": "容易错", "wrong": "I have seen the film last week.", "right": "I saw the film last week.", "why": "有 last week、ago、in 2010 这类明确的过去时间,\n不能用现在完成时。" }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "高考常见句型", "items": [
+            { "en": "I **didn't recognize** you just now.", "zh": "我刚才没认出你来。(just now = 刚才)" },
+            { "en": "I **thought** you **were** in Beijing.", "zh": "我还以为你在北京呢。(其实不在)" },
+            { "en": "It **was** not until midnight that he **finished** the work.", "zh": "直到半夜他才把活干完。" }
+          ]},
+          { "type": "chips", "title": "信号词", "items": [
+            { "en": "just now" }, { "en": "the other day" }, { "en": "… ago" }, { "en": "last …" }, { "en": "in 1998" }, { "en": "at that time" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "— Have you seen my phone?\n— Yes, I ___ it on the sofa a minute ago.", "options": ["see", "saw", "have seen", "had seen"], "answer": 1,
+          "explanation": "a minute ago 是明确的过去时间 → saw。问句用现在完成时,回答说出具体时间就换成一般过去时。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Sorry, I ___ you were busy. I'll call back later.", "options": ["don't know", "didn't know", "haven't known", "won't know"], "answer": 1,
+          "explanation": "打电话那会儿不知道你忙(现在知道了)→ didn't know。“我刚才不知道 / 我原以为”是高考常考点。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "It was not until he got home that he ___ (realize) he had lost his wallet.", "answer": ["realized", "realised"],
+          "explanation": "It was not until … that … 说的是过去的事 → realized。" }
+      ]
+    },
+    {
+      "entryId": 4, "entryTitle": "一般将来时 (Simple Future)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "tense-future-simple.gif", "caption": "动图" },
+          { "type": "plain", "text": "说将来有好几种说法,\n区别在于“有多确定、是不是早就安排好了”。" },
+          { "type": "sentence", "en": "The train **leaves** at 9 tomorrow, so I'm **going to get up** early.", "zh": "火车明天九点开,所以我打算早点起床。" },
+          { "type": "chips", "title": "表示将来的几种说法", "items": [{ "en": "will do" }, { "en": "be going to do" }, { "en": "be doing" }, { "en": "be about to do" }] }
+        ]},
+        { "blocks": [
+          { "type": "compare", "title": "几种将来说法", "items": [
+            { "en": "I will help you.", "zh": "will:临时决定、单纯预测" },
+            { "en": "I'm going to study abroad.", "zh": "be going to:早有打算、有迹象" },
+            { "en": "We are leaving tonight.", "zh": "be doing:安排好的近期计划" },
+            { "en": "The film starts at 7.", "zh": "一般现在时:时刻表、日程" },
+            { "en": "I was about to leave when he came.", "zh": "be about to:马上就要(不跟具体时间)" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "We are about to leave in ten minutes.", "right": "We are about to leave.", "why": "be about to 本身就是“马上”,\n不能再跟具体的将来时间。" },
+          { "type": "examples", "title": "高考常见句型", "items": [
+            { "en": "If it **rains** tomorrow, we **will stay** at home.", "zh": "如果明天下雨,我们就待在家。(主将从现)" },
+            { "en": "I'**ll tell** him as soon as he **comes** back.", "zh": "他一回来我就告诉他。" }
+          ]},
+          { "type": "chips", "title": "这些词引导的从句,用一般现在时表将来", "items": [
+            { "en": "if" }, { "en": "unless" }, { "en": "when" }, { "en": "as soon as" }, { "en": "until" }, { "en": "before" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "— The phone is ringing.\n— OK, I ___ it.", "options": ["answer", "will answer", "am going to answer", "answered"], "answer": 1,
+          "explanation": "听到电话响,临时决定去接 → will。be going to 是早有打算。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "I'll call you as soon as I ___ in Shanghai.", "options": ["arrive", "will arrive", "arrived", "am arriving"], "answer": 0,
+          "explanation": "as soon as 引导的时间状语从句,主将从现 → arrive。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "I ___ (be) about to go out when it began to rain.", "answer": ["was"],
+          "explanation": "was about to do … when …:正要做某事,突然……。高考高频句型。" }
+      ]
+    },
+    {
+      "entryId": 2, "entryTitle": "现在进行时 (Present Continuous)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "tense-present-progressive.gif", "caption": "动图" },
+          { "type": "plain", "text": "现在进行时不只说“此刻正在做”,\n还能说“这段时间在做”、安排好的将来、带情绪的“老是”。" },
+          { "type": "sentence", "en": "I **am reading** a novel by Lu Xun these days.", "zh": "这几天我在读鲁迅的一本小说。" },
+          { "type": "formula", "parts": ["主语", "**am / is / are**", "动词 ing"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "四种用法", "items": [
+            { "en": "Be quiet! The baby **is sleeping**.", "zh": "安静!宝宝在睡觉。(此刻)" },
+            { "en": "She **is preparing** for the exam this term.", "zh": "这学期她在准备考试。(这段时间)" },
+            { "en": "We **are flying** to Sanya next Monday.", "zh": "我们下周一飞三亚。(安排好的将来)" },
+            { "en": "He **is always borrowing** my pen!", "zh": "他老是借我的笔!(带着不满)" }
+          ]},
+          { "type": "hint", "text": "always / constantly + 进行时,\n常带抱怨或赞叹的语气" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "I am knowing the answer.", "right": "I know the answer.", "why": "know、like、want、belong、seem 这类表示状态、感觉的动词,\n一般不用进行时。" },
+          { "type": "chips", "title": "一般不用进行时的动词", "items": [
+            { "en": "know" }, { "en": "believe" }, { "en": "like" }, { "en": "want" }, { "en": "belong to" }, { "en": "own" }, { "en": "seem" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "— Where is Mr. Li?\n— He ___ a meeting in Room 302.", "options": ["has", "is having", "had", "has had"], "answer": 1,
+          "explanation": "问的是他现在在哪:此刻正在开会 → is having。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "This house ___ my grandfather.", "options": ["belongs to", "is belonging to", "is belonged to", "belong to"], "answer": 0,
+          "explanation": "belong to 表示状态,不用进行时,也没有被动;主语 this house 是单数 → belongs to。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "My brother ___ (always / lose) his keys. It drives me crazy!", "answer": ["is always losing", "'s always losing"],
+          "explanation": "always + 进行时表示抱怨:老是丢钥匙,烦死了 → is always losing。" }
+      ]
+    },
+    {
+      "entryId": 11, "entryTitle": "现在完成进行时 (Present Perfect Continuous)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "tense-present-perfect-continuous.gif", "caption": "动图" },
+          { "type": "plain", "text": "从过去开始,一直做到现在,\n而且很可能还在接着做。" },
+          { "type": "sentence", "en": "I **have been waiting** for you for two hours!", "zh": "我已经等了你两个小时了!" },
+          { "type": "formula", "parts": ["主语", "**have / has been**", "动词 ing"] }
+        ]},
+        { "blocks": [
+          { "type": "compare", "title": "现在完成时 和 现在完成进行时", "items": [
+            { "en": "I have written three letters.", "zh": "写完了三封:强调结果" },
+            { "en": "I have been writing letters all morning.", "zh": "一上午都在写:强调过程,可能还没写完" }
+          ]},
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "It **has been raining** since last night.", "zh": "从昨晚一直下雨下到现在。" },
+            { "en": "You look tired. What **have** you **been doing**?", "zh": "你看起来很累,一直在忙什么?(看得到痕迹)" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "I have been knowing him for ten years.", "right": "I have known him for ten years.", "why": "know 这类状态动词不用进行时,\n用现在完成时就能表示“一直”。" },
+          { "type": "chips", "title": "信号词", "items": [
+            { "en": "for …" }, { "en": "since …" }, { "en": "all day" }, { "en": "all morning" }, { "en": "these days" }, { "en": "lately" }, { "en": "recently" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "— Your eyes are red.\n— I ___ for the exam all night.", "options": ["studied", "have been studying", "am studying", "had studied"], "answer": 1,
+          "explanation": "从昨晚学到现在,眼睛红是留下的痕迹 → have been studying。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "So far she ___ three novels.", "options": ["has been writing", "has written", "writes", "was writing"], "answer": 1,
+          "explanation": "three novels 是写完的数量,强调结果 → has written。完成进行时强调过程,不跟“完成了几个”。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "It ___ (snow) since this morning, and the roads are all white.", "answer": ["has been snowing", "'s been snowing"],
+          "explanation": "since this morning 一直下到现在、还在下 → has been snowing。" }
+      ]
+    },
+    {
+      "entryId": 6, "entryTitle": "过去进行时 (Past Continuous)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "tense-past-progressive.gif", "caption": "动图" },
+          { "type": "plain", "text": "过去某一刻正在做的事。\n高考常拿它当“背景”,配一个突然发生的短动作。" },
+          { "type": "sentence", "en": "I **was walking** home when it **began** to rain.", "zh": "我正走在回家的路上,这时下起雨来。" },
+          { "type": "formula", "parts": ["主语", "**was / were**", "动词 ing"] }
+        ]},
+        { "blocks": [
+          { "type": "compare", "title": "when 和 while", "items": [
+            { "en": "I was reading when he came in.", "zh": "when 后面常接短动作:他进来的那一下" },
+            { "en": "While I was reading, he was watching TV.", "zh": "while 后面接持续动作:两件事同时在进行" }
+          ]},
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "What **were** you **doing** at 9 last night?", "zh": "昨晚九点你在干什么?" },
+            { "en": "He **was** always **complaining** about the food.", "zh": "他那时总在抱怨饭菜。(带不满)" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "While I was walking in the park, I was meeting an old friend.", "right": "While I was walking in the park, I met an old friend.", "why": "遇见是一下子的事,用一般过去时;\n只有背景动作才用进行时。" },
+          { "type": "chips", "title": "信号词", "items": [
+            { "en": "at that time" }, { "en": "at this time yesterday" }, { "en": "from 7 to 9 last night" }, { "en": "when …" }, { "en": "while …" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "— I called you yesterday afternoon, but nobody answered.\n— Sorry, I ___ in the garden.", "options": ["worked", "was working", "have worked", "had worked"], "answer": 1,
+          "explanation": "你打电话的那一刻,我正在花园干活 → was working。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "He was about to leave ___ the phone rang.", "options": ["while", "when", "as", "after"], "answer": 1,
+          "explanation": "was about to do … when …:正要……这时突然……,固定用 when。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "While Mom ___ (cook), Dad was cleaning the windows.", "answer": ["was cooking"],
+          "explanation": "while 连接两个同时进行的动作,两边都用过去进行时。" }
+      ]
+    },
+    {
+      "entryId": 7, "entryTitle": "过去完成时 (Past Perfect)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "tense-past-perfect.gif", "caption": "动图" },
+          { "type": "plain", "text": "过去的过去:\n两件过去的事,先发生的那件用 had done。" },
+          { "type": "sentence", "en": "When I got to the station, the train **had** already **left**.", "zh": "我到车站的时候,火车已经开走了。" },
+          { "type": "formula", "parts": ["主语", "**had**", "过去分词"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "常见句型", "items": [
+            { "en": "By the end of last year, we **had learned** 3,000 words.", "zh": "到去年年底,我们已经学了三千个单词。" },
+            { "en": "He said he **had been** to Paris twice.", "zh": "他说他去过巴黎两次。(转述)" },
+            { "en": "I **had** hardly **sat** down when the phone rang.", "zh": "我刚坐下,电话就响了。" }
+          ]},
+          { "type": "hint", "text": "by the end of + 过去时间、by then、\nby the time + 过去时,都是过去完成时的强信号" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "After he finished the work, he had gone home.", "right": "After he had finished the work, he went home.", "why": "先干完活、后回家:先发生的用 had done,\n后发生的用一般过去时。(有 after / before 说清了先后,也可以都用一般过去时)" },
+          { "type": "chips", "title": "信号词", "items": [
+            { "en": "by then" }, { "en": "by the end of last …" }, { "en": "by the time …" }, { "en": "It was the first time …" }, { "en": "hardly … when …" }, { "en": "no sooner … than …" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "By the time we arrived, the film ___ for ten minutes.", "options": ["was on", "has been on", "had been on", "is on"], "answer": 2,
+          "explanation": "by the time + 过去时,到那时已经持续了十分钟 → had been on。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "It was the first time that she ___ a panda.", "options": ["saw", "has seen", "had seen", "sees"], "answer": 2,
+          "explanation": "It was the first time that + 过去完成时(对比:It is the first time + 现在完成时)。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "She told me she ___ (lose) her wallet the day before.", "answer": ["had lost"],
+          "explanation": "丢钱包发生在“告诉我”之前,是过去的过去 → had lost。" }
+      ]
+    },
+    {
+      "entryId": 13, "entryTitle": "过去将来时 (Past Future)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "tense-past-future.gif", "caption": "动图" },
+          { "type": "plain", "text": "站在过去的某一刻,说当时的“将来”。\n常出现在宾语从句、间接引语里。" },
+          { "type": "sentence", "en": "She promised that she **would** never **be** late again.", "zh": "她保证以后再也不迟到了。" },
+          { "type": "chips", "title": "过去将来的几种说法", "items": [{ "en": "would do" }, { "en": "was / were going to do" }, { "en": "was / were about to do" }] }
+        ]},
+        { "blocks": [
+          { "type": "compare", "title": "直接引语 → 间接引语", "items": [
+            { "en": "\"I will come tomorrow,\" he said.", "zh": "原话:I will … tomorrow" },
+            { "en": "He said he would come the next day.", "zh": "转述:will → would,tomorrow → the next day" }
+          ]},
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "I **was going to call** you, but I forgot.", "zh": "我本来要给你打电话的,结果忘了。(打算落空)" },
+            { "en": "Nobody knew what **would happen** next.", "zh": "没人知道接下来会发生什么。" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "He told me that he will leave for London the next week.", "right": "He told me that he would leave for London the next week.", "why": "told 是过去时,从句里的将来要跟着往后退一步 → would。" },
+          { "type": "chips", "title": "信号词", "items": [
+            { "en": "said / told / promised" }, { "en": "wondered" }, { "en": "the next day" }, { "en": "the following week" }, { "en": "was going to" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "I wondered whether he ___ to the party.", "options": ["will come", "would come", "comes", "has come"], "answer": 1,
+          "explanation": "wondered 是过去时,宾语从句里说当时的将来 → would come。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "We ___ to go camping, but it rained all day.", "options": ["are going", "were going", "will go", "go"], "answer": 1,
+          "explanation": "was / were going to do 常表示“原本打算……(结果没做成)”。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "The teacher said the exam ___ (hold) the following Friday.", "answer": ["would be held"],
+          "explanation": "said 是过去时,the following Friday 是当时的将来;考试是“被举行”→ would be held。" }
+      ]
+    },
+    {
+      "entryId": 12, "entryTitle": "将来进行时 (Future Continuous)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "tense-future-progressive.gif", "caption": "动图" },
+          { "type": "plain", "text": "将来某一刻正在进行的事;\n也常用来客气地问别人的安排。" },
+          { "type": "sentence", "en": "This time next year, I **will be studying** at university.", "zh": "明年这个时候,我就在上大学了。" },
+          { "type": "formula", "parts": ["主语", "**will be**", "动词 ing"] }
+        ]},
+        { "blocks": [
+          { "type": "compare", "title": "Will you …? 和 Will you be …ing?", "items": [
+            { "en": "Will you lend me your car tonight?", "zh": "直接提请求,有点硬" },
+            { "en": "Will you be using your car tonight?", "zh": "先客气地问对方安排,不给压力" }
+          ]},
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "Don't phone me between 7 and 8. We **will be having** dinner.", "zh": "七点到八点别打电话,那时我们在吃晚饭。" },
+            { "en": "When you arrive, I **will be waiting** at the gate.", "zh": "你到的时候,我会在门口等着。" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "When you arrive, we will be wait for you.", "right": "When you arrive, we will be waiting for you.", "why": "will be 后面要用动词 ing,\n不能用原形。" },
+          { "type": "chips", "title": "信号词", "items": [
+            { "en": "at this time tomorrow" }, { "en": "this time next year" }, { "en": "at 8 tonight" }, { "en": "when you arrive" }, { "en": "between … and …" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Please don't call me at 10 tomorrow morning. I ___ an exam then.", "options": ["take", "will be taking", "took", "have taken"], "answer": 1,
+          "explanation": "明天上午十点那一刻正在考试 → will be taking。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "— ___ the computer this afternoon?\n— No, you can use it.", "options": ["Will you use", "Will you be using", "Did you use", "Have you used"], "answer": 1,
+          "explanation": "想借电脑,先客气地问对方下午的安排 → Will you be using …?" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "Hurry up, or the guests ___ (wait) for us when we get there.", "answer": ["will be waiting", "'ll be waiting"],
+          "explanation": "等我们到的时候,客人正在等着 → will be waiting。" }
+      ]
+    }
+  ]
+}

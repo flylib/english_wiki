@@ -285,6 +285,7 @@ const preview = (url: string) => {
   font-weight: 600;
   color: $text;
   line-height: 1.5;
+  white-space: pre-line;
 }
 
 .cb-text { font-size: 15px; color: $text; line-height: 1.75; white-space: pre-line; }
