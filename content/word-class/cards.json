@@ -1,0 +1,732 @@
+{
+  "note": "第一章 词类:初中 10 张 + 高中 10 张讲解卡。动图文件名见 media.json / make_media.py;例句朗读按句子自动生成,不用写 audio。",
+  "cards": [
+    {
+      "entryId": 25, "entryTitle": "名词 (Noun)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-noun.gif", "caption": "动图" },
+          { "type": "plain", "text": "名词就是人、事、物的名字。\n英语名词要先分清:能不能数、是一个还是好几个。" },
+          { "type": "sentence", "en": "There are three **apples** and some **milk** in the fridge.", "zh": "冰箱里有三个苹果和一些牛奶。(apple 能数,milk 不能数)" },
+          { "type": "formula", "parts": ["two / many / a few", "**可数名词复数**"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "I have two **boxes** of pencils.", "zh": "我有两盒铅笔。(x 结尾加 es)" },
+            { "en": "Look at those **children** over there.", "zh": "看那边那些孩子。(child 的复数不规则)" },
+            { "en": "This is **Lucy's** bike.", "zh": "这是露西的自行车。(名词加 's 表示“谁的”)" },
+            { "en": "Please give me **a piece of** paper.", "zh": "请给我一张纸。(不可数名词借量词来数)" }
+          ]},
+          { "type": "hint", "text": "复数的变化:book → books、box → boxes、\ncity → cities、leaf → leaves、man → men" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "I have many homeworks today.", "right": "I have a lot of homework today.", "why": "homework 是不可数名词,\n不能加 s,也不能用 many。" },
+          { "type": "chips", "title": "常考的不可数名词", "items": [
+            { "en": "water" }, { "en": "milk" }, { "en": "bread" }, { "en": "money" }, { "en": "news" }, { "en": "advice" }, { "en": "information" }, { "en": "homework" }, { "en": "weather" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "There are many ___ in the zoo.", "options": ["monkey", "monkeys", "monkeies", "a monkey"], "answer": 1,
+          "explanation": "many 后面用复数;monkey 是元音字母 e + y 结尾,直接加 s → monkeys。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Can you give me some ___?", "options": ["advices", "piece of advice", "advice", "an advice"], "answer": 2,
+          "explanation": "advice 不可数,不加 s、不加 an;some advice 就对了。要数可以说 a piece of advice。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "This is ___ (Lucy) new schoolbag.", "answer": ["Lucy's", "Lucy’s"],
+          "explanation": "“露西的”书包,名词所有格:Lucy 加 's → Lucy's。" }
+      ]
+    },
+    {
+      "entryId": 26, "entryTitle": "代词 (Pronoun)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-pronoun.gif", "caption": "动图" },
+          { "type": "plain", "text": "代词用来代替名词,省得一直重复。\n站的位置不同,样子就不同:I、me、my、mine。" },
+          { "type": "sentence", "en": "This is **my** bike. That one is **yours**.", "zh": "这是我的自行车,那辆是你的。(my 后面跟名词,yours 单独用)" },
+          { "type": "formula", "parts": ["**my / your / his / her / our / their**", "名词"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "**He** often helps **me** with my English.", "zh": "他常帮我学英语。(he 作主语,me 作宾语)" },
+            { "en": "Is this your pen? — No, it's **his**.", "zh": "这是你的笔吗?——不是,是他的。(名词性物主代词)" },
+            { "en": "We enjoyed **ourselves** at the party.", "zh": "我们在聚会上玩得很开心。(反身代词:动作回到自己身上)" }
+          ]},
+          { "type": "hint", "text": "动词、介词后面用宾格:\nhelp me、with him、for them" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Me and Tom are good friends.", "right": "Tom and I are good friends.", "why": "作主语要用主格 I;\n和别人并列时,礼貌起见把 I 放在后面。" },
+          { "type": "chips", "title": "一套五种形式", "items": [
+            { "en": "I / me / my / mine / myself" }, { "en": "he / him / his / his / himself" }, { "en": "she / her / her / hers / herself" }, { "en": "we / us / our / ours / ourselves" }, { "en": "they / them / their / theirs / themselves" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Mr. Wang teaches ___ English.", "options": ["we", "us", "our", "ours"], "answer": 1,
+          "explanation": "teach sb. sth.:teaches 后面要用宾格 → us。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "— Whose schoolbag is this? — It's ___.", "options": ["my", "me", "mine", "I"], "answer": 2,
+          "explanation": "后面没有名词,要单独用 → 名词性物主代词 mine(= my schoolbag)。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "Help ___ (you) to some fish, kids.", "answer": ["yourselves"],
+          "explanation": "help yourself to …:随便吃……;对象是 kids(复数)→ yourselves。" }
+      ]
+    },
+    {
+      "entryId": 27, "entryTitle": "动词 (Verb)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-verb.gif", "caption": "动图" },
+          { "type": "plain", "text": "动词说的是“做什么”或“是什么状态”。\n一句话离不开动词,它还会跟着主语和时间变。" },
+          { "type": "sentence", "en": "My brother **plays** basketball every Sunday.", "zh": "我弟弟每周日打篮球。(主语是三单,动词加 s)" },
+          { "type": "formula", "parts": ["can / must / should", "**动词原形**"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "The soup **tastes** good.", "zh": "这汤很好喝。(系动词,后面接形容词)" },
+            { "en": "I **didn't finish** my homework yesterday.", "zh": "我昨天没写完作业。(助动词 did 帮忙构成否定)" },
+            { "en": "We should **listen to** our teachers.", "zh": "我们应该听老师的话。(listen 后面要先加 to)" }
+          ]},
+          { "type": "hint", "text": "listen、arrive、look 后面要先加介词才能接名词:\nlisten to、arrive at / in、look at" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "He can swims very fast.", "right": "He can swim very fast.", "why": "情态动词后面一律用动词原形,\n不加 s,也不加 ed。" },
+          { "type": "chips", "title": "常见不规则动词", "items": [
+            { "en": "go - went - gone" }, { "en": "see - saw - seen" }, { "en": "eat - ate - eaten" }, { "en": "take - took - taken" }, { "en": "write - wrote - written" }, { "en": "buy - bought - bought" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "My uncle ___ to work by subway every day.", "options": ["go", "goes", "going", "is go"], "answer": 1,
+          "explanation": "every day 说明是习惯;my uncle 是第三人称单数 → goes。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "He doesn't ___ coffee.", "options": ["like", "likes", "liked", "liking"], "answer": 0,
+          "explanation": "doesn't 已经表示了三单,后面的动词用原形 → like。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "Yesterday we went to the park and ___ (see) many beautiful flowers.", "answer": ["saw"],
+          "explanation": "yesterday 说明是过去;see 是不规则动词,过去式是 saw。" }
+      ]
+    },
+    {
+      "entryId": 28, "entryTitle": "形容词 (Adjective)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-adjective.gif", "caption": "动图" },
+          { "type": "plain", "text": "形容词说人或东西“什么样”:大小、颜色、好坏。\n放在名词前面,或者放在 be、look 这类词后面。" },
+          { "type": "sentence", "en": "This box is **heavier than** that one.", "zh": "这个箱子比那个重。(heavy:y 变 i 加 er)" },
+          { "type": "formula", "parts": ["A + be", "**形容词比较级**", "than + B"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "It's a **sunny** day today.", "zh": "今天是个晴天。(放在名词前)" },
+            { "en": "The classroom looks **clean** and **tidy**.", "zh": "教室看起来干净整洁。(放在 look 后面)" },
+            { "en": "This book is **more interesting than** that one.", "zh": "这本书比那本有趣。(长词用 more)" },
+            { "en": "Lily is **the youngest** in our class.", "zh": "莉莉是我们班年纪最小的。(三个以上比,用最高级)" }
+          ]},
+          { "type": "hint", "text": "比较级的变化:tall → taller、big → bigger、\nhappy → happier、good → better" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "He is more taller than me.", "right": "He is taller than me.", "why": "taller 本身就是比较级,\n前面不能再加 more。" },
+          { "type": "compare", "title": "-ing 和 -ed 别用反", "items": [
+            { "en": "The film is boring.", "zh": "-ing:东西让人觉得……(电影很无聊)" },
+            { "en": "I am bored.", "zh": "-ed:人自己觉得……(我觉得无聊)" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "The Yangtze River is ___ river in China.", "options": ["long", "longer", "the longest", "longest"], "answer": 2,
+          "explanation": "在全中国的河里比,三者以上用最高级,前面加 the → the longest。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Your idea sounds ___.", "options": ["good", "well", "nicely", "badly"], "answer": 0,
+          "explanation": "sound 在这里是系动词(听起来),后面接形容词 → good。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "This question is ___ (easy) than that one.", "answer": ["easier"],
+          "explanation": "有 than,用比较级;easy 是辅音 + y 结尾,y 变 i 加 er → easier。" }
+      ]
+    },
+    {
+      "entryId": 29, "entryTitle": "副词 (Adverb)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-adverb.gif", "caption": "动图" },
+          { "type": "plain", "text": "副词说动作“怎么做、多久一次”,\n也能说“有多……”。很多是形容词加 ly。" },
+          { "type": "sentence", "en": "The old man walks **slowly**.", "zh": "老人走得很慢。(slow 加 ly,说明怎么走)" },
+          { "type": "formula", "parts": ["动词", "**副词**(形容词 + ly)"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "I **often** play football after school.", "zh": "我放学后常踢足球。(频率副词放在实义动词前)" },
+            { "en": "She is **never** late for class.", "zh": "她上课从不迟到。(放在 be 动词后)" },
+            { "en": "This bag is **too** heavy for me.", "zh": "这个包对我来说太重了。(修饰形容词)" },
+            { "en": "He speaks English **well**.", "zh": "他英语说得好。(good 的副词是 well)" }
+          ]},
+          { "type": "hint", "text": "多久一次,从多到少:\nalways > usually > often > sometimes > seldom > never" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "She dances very good.", "right": "She dances very well.", "why": "修饰动词 dance 要用副词 well,\ngood 是形容词。" },
+          { "type": "compare", "title": "加不加 ly,意思不一样", "items": [
+            { "en": "He works hard.", "zh": "hard:努力地" },
+            { "en": "He hardly works.", "zh": "hardly:几乎不" },
+            { "en": "She got up late.", "zh": "late:晚" },
+            { "en": "Have you seen him lately?", "zh": "lately:最近" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Please drive ___. The road is wet.", "options": ["careful", "carefully", "care", "careless"], "answer": 1,
+          "explanation": "修饰动词 drive(怎么开车)用副词 → carefully。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Tom is ___ late for school. He always gets up early.", "options": ["often", "usually", "never", "always"], "answer": 2,
+          "explanation": "他总是早起,所以“从不”迟到 → never。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "The children are playing ___ (happy) in the park.", "answer": ["happily"],
+          "explanation": "修饰动词 play 用副词;happy 是辅音 + y 结尾,y 变 i 加 ly → happily。" }
+      ]
+    },
+    {
+      "entryId": 30, "entryTitle": "数词 (Numeral)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-numeral.gif", "caption": "动图" },
+          { "type": "plain", "text": "数词有两种:基数词说“有几个”,\n序数词说“第几个”,前面常加 the。" },
+          { "type": "sentence", "en": "My classroom is on **the third** floor.", "zh": "我的教室在三楼。(第几层用序数词)" },
+          { "type": "formula", "parts": ["**the + 序数词**", "名词"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "There are **forty-two** students in our class.", "zh": "我们班有 42 个学生。(几十和几之间加连字符)" },
+            { "en": "Today is my **twelfth** birthday.", "zh": "今天是我 12 岁生日。(twelve → twelfth)" },
+            { "en": "The dictionary costs **one hundred and twenty** yuan.", "zh": "这本词典 120 元。(百和十之间加 and)" }
+          ]},
+          { "type": "hint", "text": "要单独记的序数词:first、second、third、\nfifth、eighth、ninth、twelfth、twentieth" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "There are five hundreds students in our school.", "right": "There are five hundred students in our school.", "why": "hundred 前面有具体数字时不加 s;\nhundreds of 才是“好几百”。" },
+          { "type": "chips", "title": "序数词的缩写", "items": [
+            { "en": "1st" }, { "en": "2nd" }, { "en": "3rd" }, { "en": "4th" }, { "en": "21st" }, { "en": "22nd" }, { "en": "23rd" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "September is the ___ month of the year.", "options": ["nine", "ninth", "nineth", "nineteen"], "answer": 1,
+          "explanation": "“第九个”月用序数词;nine 变序数词要去掉 e → ninth。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "There are ___ people in the park on weekends.", "options": ["two thousands", "thousands of", "thousand of", "two thousands of"], "answer": 1,
+          "explanation": "没有具体数字、表示“成千上万”用 thousands of;有具体数字时说 two thousand。" },
+        { "type": "fill", "prompt": "用括号里的词填空", "stem": "Today is Lucy's ___ (twenty) birthday.", "answer": ["twentieth", "20th"],
+          "explanation": "“第二十个”生日用序数词;twenty 变 y 为 ie 再加 th → twentieth。" }
+      ]
+    },
+    {
+      "entryId": 31, "entryTitle": "冠词 (Article)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-article.gif", "caption": "动图" },
+          { "type": "plain", "text": "a / an 是“一个”,第一次提到、随便哪一个;\nthe 是“这个、那个”,大家都知道说的是哪个。" },
+          { "type": "sentence", "en": "There is **an** egg and **a** banana on the plate.", "zh": "盘子里有一个鸡蛋和一根香蕉。(egg 读音元音开头,用 an)" },
+          { "type": "formula", "parts": ["**an**", "读音是元音开头的词(an egg、an hour)"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "I bought **a** new bike. **The** bike is blue.", "zh": "我买了辆新自行车,这辆车是蓝色的。(第一次说用 a,再说用 the)" },
+            { "en": "We waited for **an** hour.", "zh": "我们等了一个小时。(hour 的 h 不发音,用 an)" },
+            { "en": "My sister studies at **a** university in Beijing.", "zh": "我姐姐在北京一所大学读书。(university 读音是辅音开头,用 a)" },
+            { "en": "**The** moon goes around **the** earth.", "zh": "月亮绕着地球转。(独一无二的东西用 the)" }
+          ]},
+          { "type": "hint", "text": "a 还是 an,看读音不看字母:\nan hour、an apple、a university、a useful book" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "My father is engineer.", "right": "My father is an engineer.", "why": "单数可数名词前面要有 a / an / the 这类词;\nengineer 读音元音开头,用 an。" },
+          { "type": "chips", "title": "这些说法不加冠词", "items": [
+            { "en": "have breakfast" }, { "en": "play football" }, { "en": "by bus" }, { "en": "go to school" }, { "en": "at night" }, { "en": "study math" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "There is ___ old man under the tree.", "options": ["a", "an", "/"], "answer": 1,
+          "explanation": "old 读音以元音开头 → an old man。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "My brother plays ___ piano, and I play ___ basketball.", "options": ["the; the", "/; the", "the; /", "/; /"], "answer": 2,
+          "explanation": "乐器前加 the(play the piano),球类前不加冠词(play basketball)。" },
+        { "type": "fill", "prompt": "填 a 或 an", "stem": "Mr. Li is ___ honest man, and everyone likes him.", "answer": ["an"],
+          "explanation": "honest 的 h 不发音,读音以元音开头 → an honest man。" }
+      ]
+    },
+    {
+      "entryId": 32, "entryTitle": "介词 (Preposition)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-preposition.gif", "caption": "动图" },
+          { "type": "plain", "text": "介词放在名词前面,说“在哪儿、什么时候、和谁”。\n最常用的是 in、on、at。" },
+          { "type": "sentence", "en": "Our first class starts **at** eight **on** Monday mornings.", "zh": "周一早上的第一节课八点开始。(几点用 at,具体某天的早上用 on)" },
+          { "type": "formula", "parts": ["**介词**", "名词 / 代词 / 动词 ing"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "My birthday is **in** May.", "zh": "我的生日在五月。(月份、年份、季节用 in)" },
+            { "en": "There is a map **on** the wall.", "zh": "墙上有一张地图。(在表面上用 on)" },
+            { "en": "Let's meet **at** the school gate.", "zh": "我们在校门口见吧。(一个小地点用 at)" },
+            { "en": "The cat is hiding **under** the bed.", "zh": "猫躲在床底下。" }
+          ]},
+          { "type": "hint", "text": "说时间:in 管大的(年、月、季节),\non 管某一天,at 管几点几分" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "I am good at play basketball.", "right": "I am good at playing basketball.", "why": "介词 at 后面的动词,\n要用 ing 形式。" },
+          { "type": "chips", "title": "常用搭配", "items": [
+            { "en": "be good at" }, { "en": "be afraid of" }, { "en": "be interested in" }, { "en": "listen to" }, { "en": "look at" }, { "en": "arrive in / at" }, { "en": "thank … for" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Children's Day is ___ June 1st.", "options": ["in", "on", "at", "of"], "answer": 1,
+          "explanation": "具体某一天(6 月 1 日)用 on。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "We usually have a long holiday ___ summer.", "options": ["in", "on", "at", "of"], "answer": 0,
+          "explanation": "季节、月份、年份前用 in → in summer。" },
+        { "type": "order", "prompt": "连词成句", "context": "她对音乐很感兴趣。", "options": ["in", "music", "She", "interested", "is", "."], "answer": ["She", "is", "interested", "in", "music", "."],
+          "explanation": "She is interested in music. —— be interested in 是固定搭配。" }
+      ]
+    },
+    {
+      "entryId": 33, "entryTitle": "连词 (Conjunction)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-conjunction.gif", "caption": "动图" },
+          { "type": "plain", "text": "连词把词和句子连起来:\nand 是“和”,but 是“但是”,or 是“或者”,so 是“所以”。" },
+          { "type": "sentence", "en": "I was tired, **but** I finished my homework.", "zh": "我很累,但还是写完了作业。" },
+          { "type": "formula", "parts": ["句子", "**and / but / or / so**", "句子"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "Would you like tea **or** juice?", "zh": "你想喝茶还是果汁?(选择用 or)" },
+            { "en": "He got up late, **so** he missed the bus.", "zh": "他起晚了,所以没赶上公交车。(结果用 so)" },
+            { "en": "**Both** Lily **and** Lucy are in Class 3.", "zh": "莉莉和露西都在三班。(两个都)" },
+            { "en": "Put on your coat, **or** you'll catch a cold.", "zh": "穿上外套,不然你会感冒的。" }
+          ]},
+          { "type": "hint", "text": "祈使句 + and:那么就……\n祈使句 + or:不然就……" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Because he was ill, so he didn't go to school.", "right": "Because he was ill, he didn't go to school.", "why": "because 和 so 只能用一个,\n中文“因为……所以……”别照搬。" },
+          { "type": "compare", "title": "否定句里用 or", "items": [
+            { "en": "I like apples and bananas.", "zh": "肯定句:用 and" },
+            { "en": "I don't like apples or bananas.", "zh": "否定句:用 or" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Study hard, ___ you will make progress.", "options": ["or", "and", "but", "so"], "answer": 1,
+          "explanation": "祈使句 + and:努力学习,那么就会进步。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "I don't like swimming ___ running.", "options": ["and", "or", "but", "so"], "answer": 1,
+          "explanation": "否定句里连接两样东西用 or。" },
+        { "type": "order", "prompt": "连词成句", "context": "我和我妹妹都喜欢画画。", "options": ["like", "I", "Both", "drawing", "and", "my sister", "."], "answer": ["Both", "my sister", "and", "I", "like", "drawing", "."],
+          "explanation": "Both my sister and I like drawing. —— both … and …:两个都;I 放在后面。" }
+      ]
+    },
+    {
+      "entryId": 34, "entryTitle": "感叹词 (Interjection)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-interjection.gif", "caption": "动图" },
+          { "type": "plain", "text": "感叹词是表达心情的小词:惊讶、疼、不好意思。\n一般放在句首,后面跟逗号或感叹号。" },
+          { "type": "sentence", "en": "**Wow**, your new bike is so cool!", "zh": "哇,你的新自行车真酷!(惊讶、夸奖)" },
+          { "type": "chips", "title": "常见感叹词", "items": [
+            { "en": "oh" }, { "en": "wow" }, { "en": "oops" }, { "en": "ouch" }, { "en": "hey" }, { "en": "well" }, { "en": "hmm" }, { "en": "yuck" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "**Ouch**! I hurt my finger.", "zh": "哎哟!我弄伤手指了。(疼)" },
+            { "en": "**Oops**, I dropped my pencil box.", "zh": "哎呀,我把铅笔盒弄掉了。(小失误)" },
+            { "en": "**Hey**, Li Ming! Wait for me!", "zh": "喂,李明!等等我!(叫人)" },
+            { "en": "**Well**, let me think.", "zh": "嗯……让我想想。(犹豫)" }
+          ]},
+          { "type": "hint", "text": "感叹词不当主语、也不当宾语,\n去掉它,句子照样完整" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Ouch, what a cute puppy!", "right": "Wow, what a cute puppy!", "why": "ouch 是疼的时候喊的;\n看到可爱的东西又惊又喜,用 wow。" },
+          { "type": "compare", "title": "场景别用错", "items": [
+            { "en": "Ouch!", "zh": "疼" },
+            { "en": "Oops!", "zh": "不小心出了小错" },
+            { "en": "Yuck!", "zh": "觉得恶心、难吃" },
+            { "en": "Wow!", "zh": "惊讶、赞叹" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "— ___! I stepped on a nail. — Are you OK?", "options": ["Wow", "Ouch", "Hooray", "Yeah"], "answer": 1,
+          "explanation": "踩到钉子,疼得喊出来 → Ouch(哎哟)。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "___, I'm sorry. I knocked over your cup.", "options": ["Oops", "Wow", "Hooray", "Yummy"], "answer": 0,
+          "explanation": "不小心碰倒了杯子,小失误 → Oops(哎呀)。" },
+        { "type": "order", "prompt": "连词成句", "context": "哎呀,我忘带作业了。", "options": ["forgot", "my homework", "I", "Oops,", "."], "answer": ["Oops,", "I", "forgot", "my homework", "."],
+          "explanation": "Oops, I forgot my homework. —— 感叹词放句首,后面加逗号。" }
+      ]
+    },
+
+    {
+      "entryId": 25, "entryTitle": "名词 (Noun)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-noun.gif", "caption": "动图" },
+          { "type": "plain", "text": "高考考名词,多半在语法填空:\n看前面有没有 a、数词、many,再看它是不是不可数。" },
+          { "type": "sentence", "en": "The party was **a great success**.", "zh": "聚会非常成功。(抽象名词加 a,表示“一件成功的事”)" },
+          { "type": "chips", "title": "高考名词考点", "items": [
+            { "en": "单数还是复数" }, { "en": "不可数名词" }, { "en": "名词作定语" }, { "en": "抽象名词具体化" }, { "en": "复合名词的复数" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "高考常见用法", "items": [
+            { "en": "My uncle works in a **shoe** factory.", "zh": "我叔叔在一家鞋厂工作。(名词作定语,一般用单数)" },
+            { "en": "There are many **women doctors** in this hospital.", "zh": "这家医院有很多女医生。(man / woman 作定语,两个词都变复数)" },
+            { "en": "It's **a pleasure** to work with you.", "zh": "和你一起工作很愉快。(抽象名词具体化)" },
+            { "en": "Several **passers-by** stopped to help.", "zh": "几个路人停下来帮忙。(复合名词,主体词变复数)" }
+          ]},
+          { "type": "hint", "text": "名词作定语一般用单数:a shoe factory、apple trees\n常见例外:sports meeting、clothes shop" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "It's only a ten-minutes walk to school.", "right": "It's only a ten-minute walk to school.", "why": "数词 + 名词用连字符连成定语,名词用单数;\n也可以说 ten minutes' walk。" },
+          { "type": "compare", "title": "可数不可数,意思不同", "items": [
+            { "en": "There is no room for the piano.", "zh": "room 不可数:空间" },
+            { "en": "This house has five rooms.", "zh": "room 可数:房间" },
+            { "en": "Paper is made from wood.", "zh": "paper 不可数:纸" },
+            { "en": "I have two papers to finish.", "zh": "paper 可数:试卷、论文" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "There are several ___ in our hospital.", "options": ["woman doctors", "women doctors", "women doctor", "woman doctor"], "answer": 1,
+          "explanation": "man / woman 作定语修饰复数名词时,两个词都变复数 → women doctors。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "It's about ___ walk from my home to the school.", "options": ["a ten-minutes", "a ten-minute", "ten-minute", "the ten-minutes"], "answer": 1,
+          "explanation": "ten-minute 是带连字符的定语,里面的名词用单数;walk 是可数名词单数,前面加 a。" },
+        { "type": "fill", "prompt": "用括号里的词的正确形式填空", "stem": "My brother has made great ___ (progress) in English this year.", "answer": ["progress"],
+          "explanation": "progress 是不可数名词,不加 s,前面也不加 a,原样填 progress。" }
+      ]
+    },
+    {
+      "entryId": 26, "entryTitle": "代词 (Pronoun)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-pronoun.gif", "caption": "动图" },
+          { "type": "plain", "text": "高考代词常考“替代”:\n就是那一个用 it,同类中的一个用 one,带修饰的不可数或单数用 that。" },
+          { "type": "sentence", "en": "The weather here is warmer than **that** in Beijing.", "zh": "这里的天气比北京的暖和。(that = the weather)" },
+          { "type": "chips", "title": "替代词", "items": [
+            { "en": "it" }, { "en": "one" }, { "en": "ones" }, { "en": "that" }, { "en": "those" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "回答“都不”", "items": [
+            { "en": "— Who is in the classroom? — **No one**.", "zh": "——教室里有谁?——没人。(问 who,答 no one / nobody)" },
+            { "en": "— How many apples are left? — **None**.", "zh": "——还剩几个苹果?——一个也没有。(问 how many / how much,答 none)" },
+            { "en": "**Neither** of my parents likes coffee.", "zh": "我爸妈都不喜欢咖啡。(两个都不用 neither,三个以上用 none)" }
+          ]},
+          { "type": "compare", "title": "it、one、that、those", "items": [
+            { "en": "I lost my pen, and I can't find it.", "zh": "it:就是丢的那一支(同一个)" },
+            { "en": "I lost my pen, so I bought a new one.", "zh": "one:同一类的另一支" },
+            { "en": "The population of Shanghai is larger than that of Hangzhou.", "zh": "that:后面带 of 等修饰,替代同类的单数或不可数东西" },
+            { "en": "The students in Class 1 work harder than those in Class 2.", "zh": "those:替代同类的复数东西" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "I find hard to get up early in winter.", "right": "I find it hard to get up early in winter.", "why": "find / think / make 后面的宾语是 to do 时,\n要先放 it 作形式宾语,把 to do 挪到后面。" },
+          { "type": "chips", "title": "常带形式宾语 it 的动词", "items": [
+            { "en": "find it + 形容词 + to do" }, { "en": "think it" }, { "en": "consider it" }, { "en": "make it" }, { "en": "feel it" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "The books on the top shelf are newer than ___ on the bottom shelf.", "options": ["that", "those", "it", "ones"], "answer": 1,
+          "explanation": "替代前面的复数名词 the books,后面还有修饰语 → those。ones 前面要加 the 才行。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "I don't have a dictionary. Can you lend me ___?", "options": ["it", "one", "ones", "them"], "answer": 1,
+          "explanation": "要借的是“一本”词典,不是特指哪一本 → one。it 指同一个东西。" },
+        { "type": "fill", "prompt": "填一个词", "stem": "I've made ___ a rule to read English for half an hour every morning.", "answer": ["it"],
+          "explanation": "make it a rule to do:it 作形式宾语,真正的宾语是后面的 to read …。" }
+      ]
+    },
+    {
+      "entryId": 27, "entryTitle": "动词 (Verb)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-verb.gif", "caption": "动图" },
+          { "type": "plain", "text": "高考考动词,先判断它及物不及物、是不是系动词:\n这决定了后面接什么、能不能用被动。" },
+          { "type": "sentence", "en": "These new shoes **sell** well.", "zh": "这款新鞋卖得很好。(sell 用主动形式表示被动意思)" },
+          { "type": "chips", "title": "这些系动词没有被动", "items": [
+            { "en": "look" }, { "en": "sound" }, { "en": "smell" }, { "en": "taste" }, { "en": "feel" }, { "en": "seem" }, { "en": "become" }, { "en": "turn" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "高考常见用法", "items": [
+            { "en": "Let's **discuss** the plan after class.", "zh": "下课后我们讨论一下这个计划吧。(discuss 及物,不加 about)" },
+            { "en": "She **married** a doctor last year.", "zh": "她去年嫁给了一位医生。(marry sb.,不说 marry with)" },
+            { "en": "Please **turn off** the lights when you leave.", "zh": "离开时请关灯。(短语动词,要整体记)" }
+          ]},
+          { "type": "compare", "title": "到达:arrive、reach、get to", "items": [
+            { "en": "We arrived at the station at six.", "zh": "arrive 不及物:arrive at / in + 地点" },
+            { "en": "We reached the station at six.", "zh": "reach 及物:直接接地点" },
+            { "en": "We got to the station at six.", "zh": "get 要加 to" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "The food was tasted delicious.", "right": "The food tasted delicious.", "why": "taste、sound、look 当系动词时没有被动语态,\n后面直接接形容词。" },
+          { "type": "compare", "title": "take 的常考短语", "items": [
+            { "en": "take place", "zh": "发生、举行(不及物,没有被动)" },
+            { "en": "take up", "zh": "占据(时间、空间);开始从事" },
+            { "en": "take off", "zh": "脱下;(飞机)起飞" },
+            { "en": "take over", "zh": "接管" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "The sports meeting will ___ next Friday.", "options": ["take place", "be taken place", "happen to", "take part"], "answer": 0,
+          "explanation": "take place(举行、发生)不及物,没有被动 → take place。take part 后面要接 in。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "We ___ the problem for two hours but didn't reach an agreement.", "options": ["discussed about", "discussed", "talked", "spoke"], "answer": 1,
+          "explanation": "discuss 及物,直接接宾语;talk 要说 talk about。" },
+        { "type": "fill", "prompt": "用括号里的词的正确形式填空", "stem": "This kind of cloth ___ (wash) well, so many people like it.", "answer": ["washes"],
+          "explanation": "wash well(好洗)用主动形式表示被动意思;主语是单数,说的是一般情况 → washes。" }
+      ]
+    },
+    {
+      "entryId": 28, "entryTitle": "形容词 (Adjective)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-adjective.gif", "caption": "动图" },
+          { "type": "plain", "text": "高考考形容词,重点在“比较”:\n修饰比较级的词、越……越……、倍数怎么说。" },
+          { "type": "sentence", "en": "**The harder** you work, **the luckier** you will be.", "zh": "你越努力,就越幸运。" },
+          { "type": "formula", "parts": ["**the + 比较级**", "主语 + 谓语", "**the + 比较级**", "主语 + 谓语"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "高考常见句型", "items": [
+            { "en": "She is **much taller** than her sister.", "zh": "她比她妹妹高得多。(much 修饰比较级)" },
+            { "en": "The weather is getting **warmer and warmer**.", "zh": "天气越来越暖和了。(比较级 and 比较级)" },
+            { "en": "Our new school is **three times as big as** the old one.", "zh": "我们的新学校是老学校的三倍大。(倍数 + as … as)" },
+            { "en": "Our new school is **three times bigger than** the old one.", "zh": "意思同上。(倍数 + 比较级 + than)" }
+          ]},
+          { "type": "hint", "text": "修饰比较级用 much、far、even、a lot、still,\n不能用 very、so、too" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "This bridge is three times as longer as that one.", "right": "This bridge is three times as long as that one.", "why": "as … as 中间用原级;\n用比较级的时候后面接 than。" },
+          { "type": "compare", "title": "否定 + 比较级 = 最高级", "items": [
+            { "en": "I have never seen a better film.", "zh": "我从没看过更好的电影。(这部最好)" },
+            { "en": "Nothing is more important than health.", "zh": "没有什么比健康更重要。(健康最重要)" },
+            { "en": "I couldn't feel happier.", "zh": "我高兴极了。(不可能更高兴了)" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "The more you read, ___ you will know.", "options": ["the much", "the more", "more", "the most"], "answer": 1,
+          "explanation": "the + 比较级 …, the + 比较级 …:越……越……,两边都要 the + 比较级。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Our new classroom is ___ the old one.", "options": ["twice as large as", "as twice large as", "twice larger as", "as large twice as"], "answer": 0,
+          "explanation": "倍数放在 as … as 前面:twice as large as。" },
+        { "type": "fill", "prompt": "用括号里的词的正确形式填空", "stem": "Mary is the ___ (tall) of the two sisters.", "answer": ["taller"],
+          "explanation": "两个人里比,“较高的那个”用 the + 比较级 → the taller。" }
+      ]
+    },
+    {
+      "entryId": 29, "entryTitle": "副词 (Adverb)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-adverb.gif", "caption": "动图" },
+          { "type": "plain", "text": "语法填空看空格修饰谁:\n修饰名词用形容词;修饰动词、形容词、整句话用副词。" },
+          { "type": "sentence", "en": "**Luckily**, nobody was hurt in the accident.", "zh": "幸运的是,事故中没人受伤。(副词修饰整句话)" },
+          { "type": "chips", "title": "加不加 ly 意思不同", "items": [
+            { "en": "high / highly" }, { "en": "deep / deeply" }, { "en": "close / closely" }, { "en": "wide / widely" }, { "en": "free / freely" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "例句", "items": [
+            { "en": "The kite flew **high** in the sky.", "zh": "风筝在天上飞得很高。(high:具体的高)" },
+            { "en": "The teacher spoke **highly** of his work.", "zh": "老师高度评价了他的作品。(highly:抽象的程度)" },
+            { "en": "English is **widely** used around the world.", "zh": "英语在全世界被广泛使用。(widely:广泛地)" }
+          ]},
+          { "type": "hint", "text": "不加 ly 的多表示具体的距离、位置;\n加 ly 的多表示抽象的程度" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "He isn't enough old to drive a car.", "right": "He isn't old enough to drive a car.", "why": "enough 修饰形容词、副词,\n要放在它们后面。" },
+          { "type": "examples", "title": "连接上下文的副词", "items": [
+            { "en": "It rained hard. **However**, the game went on.", "zh": "雨下得很大,然而比赛照常进行。(however:然而)" },
+            { "en": "Hurry up; **otherwise** you'll miss the train.", "zh": "快点,否则你会赶不上火车。(otherwise:否则)" },
+            { "en": "He was ill, and **therefore** he stayed at home.", "zh": "他病了,因此待在家里。(therefore:因此)" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "fill", "prompt": "用括号里的词的正确形式填空", "stem": "___ (fortunate), the firemen arrived in time and saved the old man.", "answer": ["Fortunately", "fortunately"],
+          "explanation": "空格在句首,后面有逗号,修饰整句话,用副词 → Fortunately(幸运的是)。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "The door was ___ open, so the cat ran out.", "options": ["wide", "widely", "width", "wider than"], "answer": 0,
+          "explanation": "wide open:门大开着,说的是具体的“开得宽”,用 wide;widely 是“广泛地”。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "You'd better work hard; ___, you will fall behind.", "options": ["however", "otherwise", "therefore", "besides"], "answer": 1,
+          "explanation": "要努力,“否则”会落后 → otherwise。" }
+      ]
+    },
+    {
+      "entryId": 30, "entryTitle": "数词 (Numeral)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-numeral.gif", "caption": "动图" },
+          { "type": "plain", "text": "高考考数词,考的是固定说法:\n分数、百分数、年代、年龄,还有 a + 序数词。" },
+          { "type": "sentence", "en": "**Two thirds** of the students **are** from the countryside.", "zh": "三分之二的学生来自农村。(分母用序数词,分子大于 1 加 s)" },
+          { "type": "formula", "parts": ["分子用基数词", "**分母用序数词**(分子大于 1 时加 s)"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "高考常见说法", "items": [
+            { "en": "My parents met **in the 1990s**.", "zh": "我爸妈是在 20 世纪 90 年代认识的。(年代:in the + 年份 s)" },
+            { "en": "He started to learn painting **in his twenties**.", "zh": "他二十多岁时开始学画画。(in one's + 整十的复数)" },
+            { "en": "**Thirty percent** of the money **was** spent on books.", "zh": "三成的钱花在了书上。(money 不可数,谓语用单数)" }
+          ]},
+          { "type": "hint", "text": "分数、百分数作主语,谓语看 of 后面的名词:\n不可数或单数用单数,复数用复数" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Two third of the work have been done.", "right": "Two thirds of the work has been done.", "why": "分子大于 1,分母的序数词要加 s;\nwork 不可数,谓语用单数。" },
+          { "type": "compare", "title": "a 还是 the + 序数词", "items": [
+            { "en": "He failed, but he tried a second time.", "zh": "a + 序数词:又一、再一(又试了一次)" },
+            { "en": "This is the second time I have been here.", "zh": "the + 序数词:第几(说顺序)" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "___ of the land in that area ___ covered with trees.", "options": ["Two fifth; is", "Two fifths; is", "Two fifths; are", "Two fifth; are"], "answer": 1,
+          "explanation": "分子 two 大于 1,分母加 s → two fifths;land 不可数,谓语用单数 is。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "My grandfather became a teacher when he was in his ___.", "options": ["thirty", "thirties", "thirtieth", "thirty's"], "answer": 1,
+          "explanation": "in one's thirties:在某人三十多岁时,整十的数词用复数。" },
+        { "type": "fill", "prompt": "填一个词", "stem": "If you fail, don't give up. You can try ___ second time.", "answer": ["a"],
+          "explanation": "a + 序数词表示“又一、再一”:a second time 再试一次。" }
+      ]
+    },
+    {
+      "entryId": 31, "entryTitle": "冠词 (Article)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-article.gif", "caption": "动图" },
+          { "type": "plain", "text": "高考冠词看三件事:泛指还是特指、\n固定短语加不加冠词、加了冠词意思变不变。" },
+          { "type": "sentence", "en": "**The rich** should help **the poor**.", "zh": "富人应该帮助穷人。(the + 形容词 = 一类人,谓语用复数)" },
+          { "type": "chips", "title": "the + 形容词 = 一类人", "items": [
+            { "en": "the rich" }, { "en": "the poor" }, { "en": "the old" }, { "en": "the young" }, { "en": "the disabled" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "高考常见用法", "items": [
+            { "en": "**The** computer has changed our lives.", "zh": "电脑改变了我们的生活。(the + 单数名词 = 这一类东西)" },
+            { "en": "There's **a** Mr. Wang on the phone for you.", "zh": "有位王先生找你接电话。(a + 人名:一个叫……的人)" },
+            { "en": "**The** Greens are coming to dinner tonight.", "zh": "格林一家今晚来吃饭。(the + 姓的复数:……一家)" }
+          ]},
+          { "type": "compare", "title": "有没有 the,意思不一样", "items": [
+            { "en": "in front of the car / in the front of the car", "zh": "在车的前面(车外)/ 在车里的前部" },
+            { "en": "out of question / out of the question", "zh": "毫无疑问 / 不可能" },
+            { "en": "take place / take the place of", "zh": "发生 / 代替" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "She was made the monitor of our class.", "right": "She was made monitor of our class.", "why": "独一无二的职位、头衔作补语或表语时,\n前面不加冠词。" },
+          { "type": "chips", "title": "固定不加冠词", "items": [
+            { "en": "at night" }, { "en": "by chance" }, { "en": "on foot" }, { "en": "in time" }, { "en": "on purpose" }, { "en": "at first" }, { "en": "in danger" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "There's ___ Mr. Wang at the door. He says he knows you.", "options": ["a", "an", "the"], "answer": 0,
+          "explanation": "说话人不认识这个人,“一位叫王先生的人”→ a + 人名。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "We should do something to help ___ old in our town.", "options": ["an", "a", "the", "/"], "answer": 2,
+          "explanation": "the + 形容词表示一类人:the old 老人们。" },
+        { "type": "fill", "prompt": "填一个词", "stem": "Going out in such bad weather is out of ___ question.", "answer": ["the"],
+          "explanation": "天气这么坏,出去是“不可能”的 → out of the question;out of question 是“毫无疑问”。" }
+      ]
+    },
+    {
+      "entryId": 32, "entryTitle": "介词 (Preposition)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-preposition.gif", "caption": "动图" },
+          { "type": "plain", "text": "高考考介词有两类:固定搭配要成组记;\n定语从句里的介词,看它和哪个词搭配。" },
+          { "type": "sentence", "en": "This is the house **in which** Lu Xun once lived.", "zh": "这是鲁迅曾经住过的房子。(live in the house,= where)" },
+          { "type": "formula", "parts": ["先行词", "**介词 + which / whom**", "从句"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "高考常见用法", "items": [
+            { "en": "The man **to whom** I spoke is our new head teacher.", "zh": "和我说话的那个人是我们的新校长。(speak to sb.)" },
+            { "en": "I'll never forget the day **on which** we first met.", "zh": "我永远忘不了我们初次见面的那天。(on the day)" },
+            { "en": "He has devoted his life **to helping** others.", "zh": "他一生都在帮助别人。(devote … to doing,to 是介词)" }
+          ]},
+          { "type": "hint", "text": "介词 + which / whom 的介词怎么定:\n把先行词放回从句,看它和谁搭配" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "The girl with who I went to the cinema is my cousin.", "right": "The girl with whom I went to the cinema is my cousin.", "why": "介词后面的关系代词:指人用 whom,指物用 which,\n不能用 who 和 that。" },
+          { "type": "compare", "title": "by、with、in 表示方式", "items": [
+            { "en": "Many people go to work by subway.", "zh": "by + 交通方式(不加冠词)" },
+            { "en": "Please write with a pen.", "zh": "with + 工具" },
+            { "en": "Please fill in the form in ink.", "zh": "in + 材料、语言:in ink、in English" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "The pen ___ he wrote the letter was a gift from his father.", "options": ["which", "with which", "in which", "by that"], "answer": 1,
+          "explanation": "write the letter with the pen(用笔写)→ with which。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Regular exercise contributes ___ good health.", "options": ["to", "for", "on", "with"], "answer": 0,
+          "explanation": "contribute to:有助于、促成,固定搭配。" },
+        { "type": "fill", "prompt": "填一个介词", "stem": "This is the classroom ___ which we have English lessons.", "answer": ["in"],
+          "explanation": "have lessons in the classroom → in which(= where)。" }
+      ]
+    },
+    {
+      "entryId": 33, "entryTitle": "连词 (Conjunction)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-conjunction.gif", "caption": "动图" },
+          { "type": "plain", "text": "选连词先看前后两部分是什么关系:\n并列、转折、对比、目的还是结果。" },
+          { "type": "sentence", "en": "Some students like reading, **while** others prefer sports.", "zh": "有些学生喜欢读书,而另一些更喜欢运动。(while 表对比:而)" },
+          { "type": "chips", "title": "高考常考连词", "items": [
+            { "en": "while" }, { "en": "whereas" }, { "en": "so that" }, { "en": "so … that" }, { "en": "such … that" }, { "en": "not only … but also" }, { "en": "neither … nor" }, { "en": "either … or" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "就近原则", "items": [
+            { "en": "**Not only** the students **but also** the teacher **is** excited.", "zh": "不仅学生们,老师也很激动。(谓语看离它最近的 the teacher)" },
+            { "en": "**Either** you **or** Tom **has** to clean the room.", "zh": "不是你就是汤姆得打扫房间。(谓语看 Tom)" }
+          ]},
+          { "type": "compare", "title": "so that 和 so … that", "items": [
+            { "en": "He got up early so that he could catch the first bus.", "zh": "so that:为了(目的),后面常有 can / could" },
+            { "en": "He got up so early that he caught the first bus.", "zh": "so … that:太……以至于(结果)" },
+            { "en": "It was such a cold day that we stayed in.", "zh": "such + 名词 + that:名词前用 such" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Not only he plays the piano, but also he sings.", "right": "Not only does he play the piano, but he also sings.", "why": "not only 放句首,前半句要部分倒装;\nbut also 后面不倒装。" },
+          { "type": "examples", "title": "while 的三个意思", "items": [
+            { "en": "**While** I was doing my homework, my mom came in.", "zh": "我写作业的时候,妈妈进来了。(当……时)" },
+            { "en": "My brother is tall, **whereas** I am short.", "zh": "我哥哥个子高,而我个子矮。(对比,和 whereas 一样)" },
+            { "en": "**While** I understand your idea, I can't agree with you.", "zh": "虽然我理解你的想法,但我不能同意。(虽然,放句首)" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Neither the students nor the teacher ___ that the test was easy.", "options": ["think", "thinks", "are thinking", "have thought"], "answer": 1,
+          "explanation": "neither … nor 就近原则,谓语看 the teacher(单数)→ thinks。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Speak louder ___ everyone can hear you.", "options": ["so that", "such that", "even if", "as if"], "answer": 0,
+          "explanation": "大声说“为了”让大家听见,表目的 → so that。" },
+        { "type": "fill", "prompt": "填一个词", "stem": "Not only ___ he finish his own work, but he also helped me with mine.", "answer": ["did"],
+          "explanation": "not only 放句首,前半句部分倒装;后面 helped 是过去时,助动词用 did。" }
+      ]
+    },
+    {
+      "entryId": 34, "entryTitle": "感叹词 (Interjection)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "wc-interjection.gif", "caption": "动图" },
+          { "type": "plain", "text": "感叹词是一个词(Wow!),感叹句是一整句话。\n高考常考 What 和 How 开头的感叹句。" },
+          { "type": "sentence", "en": "**What a** beautiful campus it is!", "zh": "多美的校园啊!" },
+          { "type": "formula", "parts": ["**What**", "(a / an) + 形容词 + 名词", "主语 + 谓语"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "What 还是 How", "items": [
+            { "en": "**What** fine weather it is!", "zh": "天气真好啊!(weather 不可数,不加 a)" },
+            { "en": "**What** interesting stories they are!", "zh": "这些故事真有趣!(复数名词,不加 a)" },
+            { "en": "**How** fast he runs!", "zh": "他跑得真快!(How + 副词 + 主语 + 谓语)" },
+            { "en": "**How** clever the boy is!", "zh": "这男孩真聪明!(How + 形容词 + 主语 + 谓语)" }
+          ]},
+          { "type": "hint", "text": "后面紧跟名词用 What,紧跟形容词或副词用 How;\n不可数名词、复数名词前不加 a" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "How a clever boy he is!", "right": "What a clever boy he is!", "why": "后面有名词 boy,\n用 What a + 形容词 + 名词。" },
+          { "type": "compare", "title": "口语里的语气", "items": [
+            { "en": "Oh, really?", "zh": "真的吗?(吃惊、半信半疑)" },
+            { "en": "Well, I'm not sure.", "zh": "嗯……(犹豫,说话委婉)" },
+            { "en": "Ah, I see.", "zh": "啊,明白了(恍然大悟)" },
+            { "en": "Alas, he never came back.", "zh": "唉(书面语,表示悲伤)" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "___ useful advice the teacher gave us!", "options": ["What a", "What", "How", "How a"], "answer": 1,
+          "explanation": "后面是名词 advice,用 What;advice 不可数,不加 a。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "___ hard the students are working!", "options": ["What", "What a", "How", "How a"], "answer": 2,
+          "explanation": "后面紧跟副词 hard,没有名词 → How。" },
+        { "type": "fill", "prompt": "填一个词", "stem": "___ an exciting match it was!", "answer": ["What", "what"],
+          "explanation": "后面是 an + 形容词 + 名词(an exciting match)→ What。" }
+      ]
+    }
+  ]
+}
