@@ -27,6 +27,7 @@ english_wiki/
 - `wiki_card` 讲解卡(models/learn.go):知识点 × 学段唯一一张,`screens` 存"屏 → 内容块"JSON(块类型见 `service/card.go`);没卡的学段 App 回落到 Markdown 正文。"没看懂 → 换个更简单的讲法"= 取更低学段里最近的一张卡,不单独存简单版
 - `wiki_question` 练习题:choice / fill / order 三种,`stage` 为空 = 通用;选项和答案按题型存 JSON(`service/question.go`)
 - `wiki_media` 媒体:文件在 `server/static/uploads/年月/`,DB 存相对路径,对外 `/api/v1/media/<path>`(不用登录)。**uploads 目录随仓库提交**(和 go-admin-db.db 一样是内容的一部分)
+- 学员(阶段 3,models/member.go):`wiki_member`(手机号只存哈希 + 打码,小程序存 openid)、`wiki_sms_code`、`wiki_progress`(学完 / 看懂了吗)、`wiki_quiz_attempt`(错题本 = 每题最近一次答错)、`wiki_ask`(AI 提问,按它数每日次数)。**这些是用户数据,不能跟着 go-admin-db.db 提交**:提交数据库前跑 `make db-clean-members`
 - seed 数据在 `app/wiki/service/seed_levels.go`、`seed_content.go`(仅空库兜底样例);**内容主库是仓库自带的 go-admin-db.db**(16 时态 + 从句三类等全量内容,经管理后台/API 维护)
 
 ## 启动(根目录 Makefile)
@@ -35,7 +36,8 @@ english_wiki/
 make dev        # 一键:后端(:739)+ Web(:1798)+ App H5(:1799),Ctrl+C 一起退出
 make backend    # 仅后端(先构建再运行);make frontend 仅 Web;make app 仅 App 的 H5
 make app-weapp  # 小程序开发版,用微信开发者工具打开 app/ 目录
-make test       # 后端测试(内容拆块对仓库数据库里全部条目做回归)
+make test       # 后端测试(内容拆块、登录/进度合并/AI 假回答,都对仓库数据库的拷贝跑)
+make db-clean-members  # 清空库里的学员数据;提交 go-admin-db.db 前必须跑
 make stop       # 停掉占用 739/1798/1799 的进程
 make deps       # go mod download + Web 的 pnpm install + App 的 npm install(首次)
 ```
@@ -53,16 +55,19 @@ make deps       # go mod download + Web 的 pnpm install + App 的 npm install(�
 
 ## App / 小程序(app/)
 
-- 页面:`pages/index`(四个标签常驻一页:首页 / 知识地图 / 复习 / 我的,加悬浮底栏和右侧 AI 按钮)、`pages/welcome`(选学段)、`pages/lesson`(讲解页:有讲解卡就分屏 + "看懂了吗",没有就是 Markdown 拆块)、`pages/quiz`(练习 → 反馈 → 小结)。
+- 页面:`pages/index`(四个标签常驻一页:首页 / 知识地图 / 复习 / 我的,加悬浮底栏和右侧 AI 按钮)、`pages/welcome`(选学段)、`pages/lesson`(讲解页:有讲解卡就分屏 + "看懂了吗",没有就是 Markdown 拆块)、`pages/quiz`(练习 → 反馈 → 小结)、`pages/login`(手机号验证码 / 小程序微信登录)、`pages/ai`(AI 老师对话,从讲解页进来带知识点)、`pages/agreement`(用户协议 / 隐私政策,开发版草稿)。首次打开或协议改版要先同意(`components/Consent.vue`,版本号 `AGREE_VERSION` 在 store)。
 - 学段决定主题:小学 kids 橙、初中/高中 teen 蓝、大学/研究生 pro 青绿。色板在 `src/app.scss` 的 `.theme-*`,JS 里用的在 `src/theme/index.ts`,两边一起改。
-- 第一版没有账号:学段、学完的知识点、最近在学、错题本(`wiki.wrong`)、"看懂了吗"(`wiki.feedback`)都存在本机(`src/store/index.ts`,键 `wiki.*`)。
-- 数据接口是后端 `/api/v1/app/*`,**不需要登录**(`server/app/wiki/router/app.go` 挂在 routerNoCheckRole):
+- 不登录也能学:学段、学完的知识点、最近在学、错题本(`wiki.wrong`)、"看懂了吗"(`wiki.feedback`)先存在本机(`src/store/index.ts`,键 `wiki.*`)。登录后每次记录顺手上报;启动和登录时调 `POST /app/progress/merge` 把本机整体合并进账号再拉回(合并可重复:学完取早、看懂了吗取晚、学段和最近在学以本机为准)。退出登录清本机;令牌过期只丢令牌、跳登录页。
+- 讲解和知识地图有本机缓存(`utils/cache.ts`):先显示缓存再刷新,没网时缓存兜底。
+- 数据接口是后端 `/api/v1/app/*`(`server/app/wiki/router/app.go` 挂在 routerNoCheckRole)。读内容不用登录;学员接口(`/me`、`/progress*`、`/quiz/attempt`、`/ask*`)挂 `apis.MemberAuth`,用**学员令牌**(HS256,密钥 `WIKI_MEMBER_SECRET`,和后台管理员的 jwt 分开,互不通用),失败返回 code 401:
   - `GET /app/stages` 五个学段及 CEFR 区间(年级来自 `wiki_level` 的 grade 体系,启动时补了"研究生"档 GRAD)
   - `GET /app/map?stage=` 知识地图:章 → 知识点;直接挂在章上的条目是该章总览(intro)
   - `GET /app/lesson/:id?stage=&card=` 正文拆成内容块(`service/blocks.go`,goldmark 解析),按 `##` 分段;另带该学段的讲解卡 `card`(`card=` 可指定别的学段)、`simpler`、`quizCount`
   - `GET /app/quiz/:id?stage=` 该学段的题 + 通用题,答案一起下发(第一版没账号,App 里判分)
   - 知识地图里,某学段写了已发布讲解卡的知识点不看 CEFR 也会出现(如小学的"现在完成时"),带"讲解卡"标签
   - `GET /app/figure/:id/:idx` 正文里第 idx 张内嵌 SVG,颜色变量换成兜底色后单独输出
+  - 登录:`POST /app/login/sms` → `POST /app/login/code`;`POST /app/login/weapp`。账号相关配置全走环境变量(`service/member.go` 顶部):开发期验证码固定 `1234`(`WIKI_SMS_FIXED_CODE`),没配 `WIKI_WEAPP_APPID/SECRET` 时小程序是模拟登录(openid = 本机随机 mockId);**application.mode=prod 时固定验证码和模拟登录都会拒绝**
+  - AI 老师 `POST /app/ask {entryId, stage, intent, question}`,intent = example / simpler / quiz / 空(自由提问);每人每天 `WIKI_ASK_DAILY_LIMIT` 次(默认 20)。`service/teacher.go`:先把知识点整理成 `Grounding`(讲义分段、例句、各学段大白话、题),再交给 `Teacher` 接口回答;现在只有 `MockTeacher`(从讲义里摘,开发期假回答),接大模型 = 新写一个 Teacher 把 Grounding 放进提示词,`NewTeacher` 按 `WIKI_TEACHER` 选
 - 请求层(`src/api/request.ts`):go-admin 永远返回 HTTP 200,要看返回体 `code`,不是 200 就是出错、`msg` 给用户看。这点和 love 不一样。
 - 正文里的图是按网页宽度(约 860)画的,手机上按 3/4 显示、可横滑、点开放大;阶段 2 的讲解卡图要按手机尺寸画。
 
@@ -79,4 +84,5 @@ make deps       # go mod download + Web 的 pnpm install + App 的 npm install(�
 
 ## 下一步(未做)
 
-- 按 docs/02-执行计划.md 推进;阶段 1 已完成,阶段 2 的功能和"现在完成时"五张卡已做完(状态见 02 文档),剩:找真人试看、量真人制作成本、在微信开发者工具里跑小程序。
+- 按 docs/02-执行计划.md 推进;阶段 1、2 完成(阶段 2 剩真人试看、量真人制作成本)。阶段 3 的功能部分已做(账号、进度同步、AI 老师假回答、协议、缓存),等外部服务:短信服务商、小程序 AppID、大模型选型;内容批量制作和安卓打包另排。
+- 在微信开发者工具里跑小程序(GIF、m4a 点读、进度环、登录)还没验证。

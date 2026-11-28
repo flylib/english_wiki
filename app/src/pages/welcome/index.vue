@@ -41,6 +41,7 @@
       <view class="welcome__cta cta press" :class="{ 'welcome__cta--off': !picked }" @tap="start">开始学习</view>
       <text class="welcome__note">不用登录也能学</text>
     </view>
+    <Consent />
   </view>
 </template>
 
@@ -49,6 +50,7 @@ import { computed, onMounted, ref, watch } from 'vue'
 import Taro from '@tarojs/taro'
 import AppIcon from '../../components/AppIcon.vue'
 import Skel from '../../components/Skel.vue'
+import Consent from '../../components/Consent.vue'
 import { fetchStages, type Stage } from '../../api/app'
 import { errorText } from '../../api/request'
 import { store, setStage, loadMap } from '../../store'

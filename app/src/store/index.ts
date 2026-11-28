@@ -2,15 +2,29 @@ import { reactive, computed } from 'vue'
 import Taro from '@tarojs/taro'
 import type { Stage, MapChapter, MapItem } from '../api/app'
 import { fetchMap } from '../api/app'
+import { cacheGet, cacheSet } from '../utils/cache'
+import { setAuth } from '../api/request'
+import {
+  mergeLocal, postProgress, postAttempt, clearProgress, updateMe,
+  type Member, type Snapshot, type LocalState, type LoginResp
+} from '../api/member'
 
 /**
- * 全局状态。第一版还没有账号,学段和学习记录都存在本机;阶段 3 有了账号之后登录时合并到服务器。
+ * 全局状态。学段和学习记录先存在本机,不登录也能学;
+ * 登录后每次记录都顺手上报,启动和登录时再把本机记录整体合并到账号(合并可重复,上报失败也能补上)。
  */
 const STAGE_KEY = 'wiki.stage'
 const LEARNED_KEY = 'wiki.learned'
 const LAST_KEY = 'wiki.last'
 const WRONG_KEY = 'wiki.wrong'
 const FEEDBACK_KEY = 'wiki.feedback'
+const TOKEN_KEY = 'wiki.token'
+const MEMBER_KEY = 'wiki.member'
+const MOCK_KEY = 'wiki.mockId'
+const AGREE_KEY = 'wiki.agree'
+
+/** 用户协议和隐私政策的版本;改了内容就换版本号,用户要重新同意 */
+export const AGREE_VERSION = '2026-11-28'
 
 function read<T> (key: string, fallback: T): T {
   try {
@@ -44,6 +58,13 @@ export const store = reactive({
   /** 讲解卡底部"看懂了吗":entryId → got / not,和看的是哪个学段的卡 */
   feedback: read<Record<string, { v: 'got' | 'not'; card: string; at: number }>>(FEEDBACK_KEY, {}),
 
+  /** 学员登录令牌和账号信息;没登录是空 */
+  token: read<string>(TOKEN_KEY, ''),
+  member: read<Member | null>(MEMBER_KEY, null),
+  syncing: false,
+  /** 同意过的协议版本 */
+  agreed: read<string>(AGREE_KEY, ''),
+
   /** 知识地图(按当前学段) */
   map: [] as MapChapter[],
   mapStage: '',
@@ -51,18 +72,25 @@ export const store = reactive({
   mapError: ''
 })
 
+/** 登录了就上报;失败不提示,下次启动合并时会补上 */
+function remote (fn: () => Promise<unknown>) {
+  if (store.token) fn().catch(() => {})
+}
+
 export function setStage (s: Stage) {
   store.stage = s
   write(STAGE_KEY, s)
+  remote(() => updateMe({ stage: s.code }))
 }
 
 export function markLearned (entryId: number) {
   if (store.learned[entryId]) return
   store.learned = { ...store.learned, [entryId]: Date.now() }
   write(LEARNED_KEY, store.learned)
+  remote(() => postProgress({ entryId, learned: true }))
 }
 
-export function clearLearned () {
+function clearLocal () {
   store.learned = {}
   store.last = null
   store.wrong = {}
@@ -73,15 +101,24 @@ export function clearLearned () {
   write(FEEDBACK_KEY, {})
 }
 
+/** 清空学习记录;登录了连账号里的一起清 */
+export async function clearLearned () {
+  if (store.token) await clearProgress()
+  clearLocal()
+}
+
 export function setLast (entryId: number, name: string) {
+  const same = store.last?.entryId === entryId
   store.last = { entryId, name }
   write(LAST_KEY, store.last)
+  if (!same) remote(() => postProgress({ entryId, name }))
 }
 
 export const isLearned = (entryId: number) => !!store.learned[entryId]
 
 /** 记一道题的对错:错了进错题本,后来做对了就移出 */
 export function recordAnswer (questionId: number, entryId: number, right: boolean) {
+  remote(() => postAttempt(questionId, entryId, right))
   const has = !!store.wrong[questionId]
   if (right === !has) return
   const next = { ...store.wrong }
@@ -96,18 +133,111 @@ export const wrongCount = computed(() => Object.keys(store.wrong).length)
 export function setFeedback (entryId: number, v: 'got' | 'not', card: string) {
   store.feedback = { ...store.feedback, [entryId]: { v, card, at: Date.now() } }
   write(FEEDBACK_KEY, store.feedback)
+  remote(() => postProgress({ entryId, feedback: v, card }))
 }
 
-/** 加载当前学段的知识地图;学段没变且已经加载过就不重复请求 */
+// ---------- 账号 ----------
+
+function localState (): LocalState {
+  return {
+    stage: store.stage?.code || '',
+    learned: store.learned,
+    feedback: store.feedback,
+    wrong: store.wrong,
+    last: store.last
+  }
+}
+
+/** 用账号里的记录覆盖本机(服务器那边已经合并过本机的了) */
+function applySnapshot (s: Snapshot) {
+  store.member = s.member
+  write(MEMBER_KEY, s.member)
+  store.learned = s.learned || {}
+  store.feedback = s.feedback || {}
+  store.wrong = s.wrong || {}
+  store.last = s.last
+  write(LEARNED_KEY, store.learned)
+  write(FEEDBACK_KEY, store.feedback)
+  write(WRONG_KEY, store.wrong)
+  write(LAST_KEY, store.last)
+}
+
+/** 把本机记录合并到账号,再拉回合并后的结果。启动、登录后各调一次 */
+export async function syncAccount () {
+  if (!store.token || store.syncing) return
+  store.syncing = true
+  try {
+    applySnapshot(await mergeLocal(localState()))
+  } catch (e) {
+    /* 网络不好下次再同步;401 由 onExpired 处理 */
+  } finally {
+    store.syncing = false
+  }
+}
+
+export async function loginWith (res: LoginResp) {
+  store.token = res.token
+  store.member = res.member
+  write(TOKEN_KEY, res.token)
+  write(MEMBER_KEY, res.member)
+  await syncAccount()
+}
+
+/** 退出登录:学习记录已经在账号里了,本机的一起清掉,换人登录不会串 */
+export function logout () {
+  store.token = ''
+  store.member = null
+  write(TOKEN_KEY, '')
+  write(MEMBER_KEY, null)
+  clearLocal()
+}
+
+/** 小程序没配 AppID 时模拟登录用的设备标识 */
+export function mockId () {
+  let id = read<string>(MOCK_KEY, '')
+  if (!id) {
+    id = 'dev' + Date.now().toString(36) + Math.random().toString(36).slice(2, 10)
+    write(MOCK_KEY, id)
+  }
+  return id
+}
+
+export function agree () {
+  store.agreed = AGREE_VERSION
+  write(AGREE_KEY, AGREE_VERSION)
+}
+export const needAgree = computed(() => store.agreed !== AGREE_VERSION)
+
+// 令牌过期:只丢令牌,本机记录留着(重新登录时还会合并上去),然后去登录页
+let expiring = false
+setAuth(() => store.token, (msg) => {
+  if (!store.token || expiring) return
+  expiring = true
+  store.token = ''
+  write(TOKEN_KEY, '')
+  Taro.showToast({ title: msg || '登录已过期', icon: 'none' })
+  setTimeout(() => {
+    expiring = false
+    Taro.navigateTo({ url: '/pages/login/index?expired=1' }).catch(() => {})
+  }, 600)
+})
+
+/** 加载当前学段的知识地图;学段没变且已经加载过就不重复请求。先用缓存秒开,再拉新的;没网时用缓存 */
 export async function loadMap (force = false) {
   const code = store.stage?.code || ''
   if (!force && store.mapStage === code && store.map.length) return
+  if (store.mapStage !== code) {
+    const cached = cacheGet<MapChapter[]>('map:' + code)
+    store.map = cached || []
+    store.mapStage = cached ? code : ''
+  }
   store.mapLoading = true
   store.mapError = ''
   try {
     const res = await fetchMap(code)
     store.map = res.chapters
     store.mapStage = code
+    cacheSet('map:' + code, res.chapters, 5)
   } catch (e: any) {
     store.mapError = e?.msg || '加载失败'
   } finally {

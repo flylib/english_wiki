@@ -41,7 +41,10 @@ const ICONS: Record<string, Icon> = {
   refresh: { body: '<path d="M19.5 12 a7.5 7.5 0 1 1 -2.2 -5.3 M19.5 4.5 v4 h-4"/>' },
   info: { body: '<circle cx="12" cy="12" r="8.4"/><path d="M12 11 v5 M12 8 v.1"/>' },
   speaker: { body: '<path d="M4 9.5 h3.5 L12 5.5 v13 L7.5 14.5 H4z M15.5 9 a4 4 0 0 1 0 6 M18 6.5 a7.5 7.5 0 0 1 0 11"/>' },
-  trash: { body: '<path d="M5 7 h14 M10 4 h4 M7 7 l1 12.5 a1.5 1.5 0 0 0 1.5 1.5 h5 a1.5 1.5 0 0 0 1.5 -1.5 L17 7"/>' }
+  trash: { body: '<path d="M5 7 h14 M10 4 h4 M7 7 l1 12.5 a1.5 1.5 0 0 0 1.5 1.5 h5 a1.5 1.5 0 0 0 1.5 -1.5 L17 7"/>' },
+  send: { mode: 'fill', body: '<path d="M3.4 20.4 21 12.8a.9.9 0 0 0 0-1.6L3.4 3.6a.9.9 0 0 0-1.2 1.1L4.5 11h8a1 1 0 0 1 0 2h-8l-2.3 6.3a.9.9 0 0 0 1.2 1.1z"/>' },
+  logout: { body: '<path d="M14 4 h4 a2 2 0 0 1 2 2 v12 a2 2 0 0 1 -2 2 h-4 M10 16 l-4 -4 4 -4 M6 12 h10"/>' },
+  doc: { body: '<path d="M7 3 h7 l5 5 v12 a1 1 0 0 1 -1 1 H7 a2 2 0 0 1 -2 -2 V5 a2 2 0 0 1 2 -2z M14 3 v5 h5 M9 13 h6 M9 17 h6"/>' }
 }
 
 const svg = computed(() => {

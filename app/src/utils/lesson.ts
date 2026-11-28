@@ -1,7 +1,7 @@
 import { computed } from 'vue'
 import type { MapItem } from '../api/app'
 import { store, setLast, orderedItems, isLearned } from '../store'
-import { go, toast } from './nav'
+import { go } from './nav'
 
 /** 打开一个知识点,并记成"最近在学" */
 export function openLesson (item: Pick<MapItem, 'entryId' | 'name'>) {
@@ -9,9 +9,9 @@ export function openLesson (item: Pick<MapItem, 'entryId' | 'name'>) {
   go(`/pages/lesson/index?id=${item.entryId}`)
 }
 
-/** AI 老师是第一版要做的功能,但还没接上大模型 */
-export function openAI () {
-  toast('AI 老师正在开发,很快上线')
+/** 打开 AI 老师;从讲解页进来带上当前知识点 */
+export function openAI (item?: Pick<MapItem, 'entryId' | 'name'>) {
+  go(item ? `/pages/ai/index?entryId=${item.entryId}&name=${encodeURIComponent(item.name)}` : '/pages/ai/index')
 }
 
 /** entryId → 它所在的章是第几章(从 1 开始) */

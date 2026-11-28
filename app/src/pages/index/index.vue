@@ -6,7 +6,8 @@
       <view class="pane" :class="paneClass(2)"><ReviewTab /></view>
       <view class="pane" :class="paneClass(3)"><MineTab /></view>
     </view>
-    <TabBar v-if="ready" @change="switchTab" @ai="openAI" />
+    <TabBar v-if="ready" @change="switchTab" @ai="openAI()" />
+    <Consent />
   </view>
 </template>
 
@@ -18,7 +19,8 @@ import HomeTab from './tabs/HomeTab.vue'
 import MapTab from './tabs/MapTab.vue'
 import ReviewTab from './tabs/ReviewTab.vue'
 import MineTab from './tabs/MineTab.vue'
-import { store, loadMap } from '../../store'
+import Consent from '../../components/Consent.vue'
+import { store, loadMap, syncAccount } from '../../store'
 import { usePageTheme } from '../../theme'
 import { tap } from '../../utils/nav'
 import { openAI } from '../../utils/lesson'
@@ -32,6 +34,8 @@ onMounted(() => {
     return
   }
   ready.value = true
+  // 登录了:把本机记录合并到账号,再拉回来(换了设备、上次上报失败都能补上)
+  syncAccount()
 })
 // 从讲解页回来、改了学段回来,都按当前学段刷新知识地图(学段没变不会重复请求)
 useDidShow(() => { if (store.stage) loadMap() })

@@ -8,7 +8,7 @@
   <view class="lesson" :class="themeClass">
     <NavBar :title="navTitle">
       <template #right>
-        <view class="lesson__ai press" @tap="openAI"><text>AI</text></view>
+        <view class="lesson__ai press" @tap="openAI({ entryId: id, name: mapItem?.name || lesson?.title || '' })"><text>AI</text></view>
       </template>
     </NavBar>
 
@@ -125,6 +125,7 @@ import { usePageTheme } from '../../theme'
 import { back, toast, tap, go } from '../../utils/nav'
 import { openAI } from '../../utils/lesson'
 import { stopAudio } from '../../utils/audio'
+import { cacheGet, cacheSet } from '../../utils/cache'
 
 const router = useRouter()
 const id = Number(router.params.id)
@@ -141,22 +142,40 @@ const showFull = ref(false)
 const STAGE_NAMES: Record<string, string> = { primary: '小学', junior: '初中', senior: '高中', college: '大学', graduate: '研究生' }
 const stageName = (code: string) => STAGE_NAMES[code] || code
 
-/** cardStage:不传 = 按自己的学段取;"换个更简单的讲法"时传更低的学段 */
+/**
+ * cardStage:不传 = 按自己的学段取;"换个更简单的讲法"时传更低的学段。
+ * 有缓存先显示缓存(秒开),后台再拉新的;没网时缓存兜底,连缓存都没有才显示"重试"。
+ */
 async function load (cardStage?: string) {
-  loading.value = true
+  const key = `lesson:${id}:${myStage}:${cardStage || ''}`
+  const cached = cacheGet<Lesson>(key)
   error.value = ''
+  if (cached) {
+    show(cached)
+    loading.value = false
+  } else {
+    loading.value = true
+  }
   try {
     // 知识地图用来算上一篇 / 下一篇;直接打开(刷新、分享)时这里补加载
     const [l] = await Promise.all([fetchLesson(id, myStage, cardStage), loadMap()])
-    lesson.value = l
-    cur.value = 0
-    toTop()
-    setLast(id, mapItem.value?.name || l.title)
+    cacheSet(key, l)
+    // 正在看缓存的那一版就不打断(不跳回第一屏),内容有变化下次打开生效
+    if (!cached) show(l)
+    else lesson.value = { ...l, card: cached.card }
   } catch (e) {
-    error.value = errorText(e)
+    if (cached) toast('网络不太好,先看上次缓存的内容')
+    else error.value = errorText(e)
   } finally {
     loading.value = false
   }
+}
+
+function show (l: Lesson) {
+  lesson.value = l
+  cur.value = 0
+  toTop()
+  setLast(id, mapItem.value?.name || l.title)
 }
 onMounted(() => load())
 onUnmounted(stopAudio)

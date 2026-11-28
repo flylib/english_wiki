@@ -3,7 +3,10 @@ export default defineAppConfig({
     'pages/index/index',
     'pages/welcome/index',
     'pages/lesson/index',
-    'pages/quiz/index'
+    'pages/quiz/index',
+    'pages/login/index',
+    'pages/ai/index',
+    'pages/agreement/index'
   ],
   window: {
     backgroundTextStyle: 'light',
