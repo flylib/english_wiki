@@ -31,6 +31,37 @@ COLORS = {
 ROLE = {'主语': 'cyan', '谓语': 'green', '宾语': 'pink', '表语': 'purple', '定语': 'gold', '状语': 'orange', '补语': 'teal'}
 
 
+def _is_cjk(ch):
+    o = ord(ch)
+    return 0x2E80 <= o <= 0x9FFF or 0xFF00 <= o <= 0xFFEF or 0x3000 <= o <= 0x303F or ch in '“”‘’…、'
+
+
+def _runs(s):
+    """按字体切段:中文用苹方,其余(英文、音标)用 Helvetica——苹方缺一部分音标字符"""
+    out = []
+    for ch in s:
+        cjk = _is_cjk(ch) or (ch == ' ' and out and out[-1][0])
+        if out and out[-1][0] == cjk:
+            out[-1][1] += ch
+        else:
+            out.append([cjk, ch])
+    return out
+
+
+def label_width(s, size=17):
+    zf, ef = zh(size, 'medium'), en(size)
+    return sum((zf if cjk else ef).getlength(t) for cjk, t in _runs(s))
+
+
+def draw_label(d, center, s, color, size=17):
+    zf, ef = zh(size, 'medium'), en(size)
+    x = center[0] - label_width(s, size) / 2
+    for cjk, t in _runs(s):
+        f = zf if cjk else ef
+        d.text((x, center[1]), t, font=f, fill=color, anchor='lm')
+        x += f.getlength(t)
+
+
 def _fit(tiles):
     for size in (26, 24, 22, 20, 18, 16):
         font = en(size)
@@ -74,13 +105,12 @@ def frames_of(spec, n=48):
     layouts = [_fit(r['tiles']) for r in rows]
     # 标签位置:同一行相邻两个标签会撞上时,后一个往下错开一行
     lab_y = {}
-    lab_font = zh(17, 'medium')
     for ri, row in enumerate(rows):
         boxes, _ = layouts[ri]
         placed = []   # (左, 右, 行号)
         for m in sorted(row['marks'], key=lambda m: boxes[m[0]][0]):
             x, w = boxes[m[0]]
-            half = lab_font.getlength(m[1]) / 2
+            half = label_width(m[1]) / 2
             l, r = x + w / 2 - half, x + w / 2 + half
             level = 0
             while any(pl < r + 6 and l < pr + 6 and lv == level for pl, pr, lv in placed):
@@ -107,7 +137,7 @@ def frames_of(spec, n=48):
                 txt = INK if k > .5 else WHITE
                 ctext(d, (x + w / 2, y + TILE_H / 2), row['tiles'][ti], font, txt)
                 if m and k > 0:
-                    ctext(d, (x + w / 2, lab_y[(ri, ti)]), m[1], lab_font, alpha(col, k))
+                    draw_label(d, (x + w / 2, lab_y[(ri, ti)]), m[1], alpha(col, k))
                     if len(m) > 3 and m[3] is not None:
                         tx, tw = boxes[m[3]]
                         _arc(d, x + w / 2, tx + tw / 2, y - 4, seg(t, start[(ri, ti)] + step * .5, start[(ri, ti)] + step * 1.2), col)

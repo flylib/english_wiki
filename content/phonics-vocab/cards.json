@@ -1,0 +1,616 @@
+{
+  "note": "预备篇 语音入门 + 附录 词汇积累:初中 10 张 + 高中 8 张讲解卡。动图文件名见 media.json;例句朗读按句子自动生成,不用写 audio。语音卡的 sentence / examples 英文只写单词和句子,音标都放在 zh 里。",
+  "cards": [
+    {
+      "entryId": 60, "entryTitle": "英语音标总览", "stage": "junior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "ph-phonetics.gif", "caption": "动图"},
+          {"type": "plain", "text": "音标是单词的“读音说明书”,写在两条斜线中间。\n一共 48 个:20 个元音 + 28 个辅音,先听、先模仿,再认符号。"},
+          {"type": "sentence", "en": "**cat**, **cake**, **car**", "zh": "同一个字母 a,三种读法:cat /kæt/、cake /keɪk/、car /kɑː/(光看字母读不准,看音标才准)"},
+          {"type": "formula", "parts": ["/k/ 辅音", "**/æ/ 元音**", "/t/ 辅音"]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "看音标读单词", "items": [
+            {"en": "bus", "zh": "/bʌs/ 一个元音,一个音节"},
+            {"en": "key", "zh": "/kiː/ ː 表示拖长"},
+            {"en": "tiger", "zh": "/ˈtaɪɡə/ 两个音节 TI-ger,ˈ 标在重读音节前面"},
+            {"en": "potato", "zh": "/pəˈteɪtəʊ/ 三个音节,重音在中间 po-TA-to"}
+          ]},
+          {"type": "hint", "text": "音标里三个小符号:\nː 拖长、ˈ 主重音(标在重读音节前面)、ˌ 次重音"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "thank you 用汉字注成“三克油”来记", "right": "thank you 跟着示范音读,th 要咬舌 /θ/", "why": "汉字注音会把错的音刻进脑子,\n以后很难改。"},
+          {"type": "compare", "title": "音标不是拼音", "items": [
+            {"en": "sit", "zh": "/sɪt/ 的 ɪ 又短又松,不是拼音 i"},
+            {"en": "bed", "zh": "/bed/ 的 e 嘴张开一点,不是拼音 e"},
+            {"en": "go", "zh": "/ɡəʊ/ 要从 ə 滑到 ʊ,不是拼音 ou"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "国内课本用的英语音标一共有 ___ 个。", "options": ["26", "48", "20", "28"], "answer": 1, "explanation": "20 个元音 + 28 个辅音 = 48 个;26 是字母的个数。"},
+        {"type": "fill", "prompt": "填一个数字", "stem": "computer /kəmˈpjuːtə/ 有 ___ 个音节。", "answer": ["3", "三", "three"], "explanation": "数元音:ə、uː、ə 三个元音 → 三个音节 com-pu-ter。"},
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "table /ˈteɪbl/ 的重音在 ___。", "options": ["第一个音节", "第二个音节"], "answer": 0, "explanation": "ˈ 标在重读音节前面,它在最前面,所以重音在第一个音节 TA。"}
+      ]
+    },
+    {
+      "entryId": 61, "entryTitle": "元音 (Vowels)", "stage": "junior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "ph-vowels.gif", "caption": "动图"},
+          {"type": "plain", "text": "元音是每个音节的“心脏”。\n分清长短、嘴张多大,sheep 和 ship 就不会读混。"},
+          {"type": "sentence", "en": "**Please leave** the **green tea**.", "zh": "请把绿茶留下。(四个词里的 ea、ee 都读长音 /iː/,都要拖长)"},
+          {"type": "chips", "title": "5 个长元音(带 ː)", "items": [
+            {"en": "iː sea"}, {"en": "ɑː car"}, {"en": "ɔː door"}, {"en": "uː food"}, {"en": "ɜː bird"}
+          ]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "只差一个元音", "items": [
+            {"en": "sheep, ship", "zh": "/ʃiːp/ 长音 · /ʃɪp/ 短音"},
+            {"en": "bed, bad", "zh": "/e/ 嘴张开一点 · /æ/ 嘴张得很大"},
+            {"en": "full, fool", "zh": "/ʊ/ 短、放松 · /uː/ 长、嘴唇撅圆"},
+            {"en": "pen, pain", "zh": "/e/ 一个音 · /eɪ/ 要滑到 /ɪ/"}
+          ]},
+          {"type": "hint", "text": "长音不只是拖长,嘴型也不同:\n/iː/ 嘴角咧开像微笑,/ɪ/ 嘴巴放松、短促有力"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "bad 里的 a 读成拼音 ai", "right": "bad:/æ/ 是一个音,嘴张大、嘴角往两边拉", "why": "/æ/ 从头到尾不滑动,\n读成 ai 就变成另一个音了。"},
+          {"type": "compare", "title": "字母 o 的几种读法", "items": [
+            {"en": "hot", "zh": "/ɒ/ 短、圆唇"},
+            {"en": "home", "zh": "/əʊ/ 双元音"},
+            {"en": "do", "zh": "/uː/ 长音"},
+            {"en": "mother", "zh": "/ʌ/ 短而有力"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "fill", "prompt": "填一个词", "stem": "full 和 fool 里,元音读长音 /uː/ 的是 ___。", "answer": ["fool"], "explanation": "fool 的 oo 读长音 /uː/,嘴唇撅圆;full 的 u 读短音 /ʊ/。"},
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "下面哪个词里的元音读 /æ/? ___", "options": ["bed", "bad", "bird", "bike"], "answer": 1, "explanation": "bad /bæd/;bed 是 /e/,bird 是 /ɜː/,bike 是 /aɪ/。"},
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "下面哪个词里有双元音? ___", "options": ["ship", "cup", "boy", "book"], "answer": 2, "explanation": "boy /bɔɪ/ 从 ɔ 滑到 ɪ,是双元音;ship /ɪ/、cup /ʌ/、book /ʊ/ 都是单元音。"}
+      ]
+    },
+    {
+      "entryId": 62, "entryTitle": "辅音 (Consonants)", "stage": "junior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "ph-consonants.gif", "caption": "动图"},
+          {"type": "plain", "text": "辅音是气流被嘴唇、牙齿或舌头挡一下发出的音。\n重点练中文里没有的 th、v,词尾别多加一个“额”。"},
+          {"type": "sentence", "en": "I **think** it's **Thursday** today.", "zh": "我觉得今天是星期四。(th 读 /θ/:舌尖轻轻放在上下牙之间送气)"},
+          {"type": "chips", "title": "清浊成对(左清右浊)", "items": [
+            {"en": "p · b"}, {"en": "t · d"}, {"en": "k · g"}, {"en": "f · v"}, {"en": "s · z"}
+          ]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "只差一个辅音", "items": [
+            {"en": "think, sink", "zh": "/θ/ 咬舌 · /s/ 不咬舌"},
+            {"en": "vest, west", "zh": "/v/ 上牙碰下嘴唇 · /w/ 嘴唇撅圆"},
+            {"en": "light, night", "zh": "/l/ 舌尖顶上齿龈 · /n/ 带鼻音"},
+            {"en": "bag, back", "zh": "/ɡ/ 浊音,喉咙振动 · /k/ 清音"}
+          ]},
+          {"type": "hint", "text": "分清清浊:手放在喉咙上,\n读 /s/ 不振动,读 /z/ 有振动"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "book 读成 book-e,good 读成 goo-de", "right": "book、good 读完词尾辅音就停", "why": "词尾辅音轻轻收住,\n后面不能再加元音。"},
+          {"type": "compare", "title": "th 的两种读法", "items": [
+            {"en": "three, month", "zh": "/θ/ 只送气,声带不振动(实词多读这个)"},
+            {"en": "this, mother", "zh": "/ð/ 声带振动(the、they、with 这些小词都读它)"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "think 开头的 th,发音时舌尖要 ___。", "options": ["轻轻放在上下牙之间", "卷起来不碰上颚", "顶住上颚后部"], "answer": 0, "explanation": "/θ/ 是咬舌音:舌尖放在上下牙之间往外送气,不能读成 s。"},
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "下面哪个词里的 th 读 /ð/? ___", "options": ["three", "month", "they", "birthday"], "answer": 2, "explanation": "they /ðeɪ/ 是小词,读浊音 /ð/;three、month、birthday 里都是 /θ/。"},
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "very 开头的 v 怎么发? ___", "options": ["上牙轻碰下嘴唇", "两片嘴唇撅圆", "舌尖放在上下牙之间"], "answer": 0, "explanation": "/v/ 是唇齿音:上牙碰下唇再出声;两片嘴唇撅圆是 /w/。"}
+      ]
+    },
+    {
+      "entryId": 63, "entryTitle": "重音、节奏与连读", "stage": "junior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "ph-stress.gif", "caption": "动图"},
+          {"type": "plain", "text": "英语说话有轻有重:\n带意思的词读重,小词读轻,词和词还会连起来。"},
+          {"type": "sentence", "en": "I'd **like** a **cup** of **tea**.", "zh": "我想要一杯茶。(a、of 弱读成 /ə/,一带而过)"},
+          {"type": "chips", "title": "辅音 + 元音,连成一体", "items": [
+            {"en": "an apple"}, {"en": "pick it up"}, {"en": "look at it"}, {"en": "stand up"}
+          ]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "听重音、听连读", "items": [
+            {"en": "**tea**cher", "zh": "TEA-cher,重音在第一个音节"},
+            {"en": "to**mor**row", "zh": "to-MOR-row,重音在中间"},
+            {"en": "Get it out.", "zh": "把它拿出来。(连成 ge-ti-tout)"},
+            {"en": "Not at all.", "zh": "不客气。(连成 no-ta-tall)"}
+          ]},
+          {"type": "hint", "text": "一般疑问句句尾上扬 ↗:Are you ready?\n陈述句、特殊疑问句句尾下降 ↘:Where are you going?"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "I WANT TO BUY A NEW BIKE.(每个词都读得一样重)", "right": "I WANT to BUY a NEW BIKE.(to、a 读轻读快)", "why": "一字一顿是典型的中式节奏,\n小词要弱读,句子才像英语。"},
+          {"type": "compare", "title": "can 和 can't 靠重音分", "items": [
+            {"en": "I can swim.", "zh": "can 弱读 /kən/,重音落在 swim"},
+            {"en": "I can't swim.", "zh": "can't 重读 /kɑːnt/,读得清楚"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "September 的重音在 ___。", "options": ["第一个音节 Sep", "第二个音节 tem", "第三个音节 ber"], "answer": 1, "explanation": "September /sepˈtembə/,ˈ 在 tem 前面,读 Sep-TEM-ber。"},
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "Are you ready? 句尾的语调是 ___。", "options": ["升调 ↗", "降调 ↘"], "answer": 0, "explanation": "能用 Yes / No 回答的一般疑问句,句尾用升调。"},
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "I like apples and bananas. 这句话里一般要弱读的词是 ___。", "options": ["like", "apples", "and", "bananas"], "answer": 2, "explanation": "and 是连词(小词),弱读成 /ən/;like、apples、bananas 带意思,要重读。"}
+      ]
+    },
+    {
+      "entryId": 64, "entryTitle": "字母与拼读 (Phonics)", "stage": "junior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "ph-phonics.gif", "caption": "动图"},
+          {"type": "plain", "text": "记住字母和字母组合发什么音,再把音拼起来。\n结尾不发音的 e 是“魔法 e”,让前面的元音读字母名。"},
+          {"type": "sentence", "en": "The **kite** is over the **lake**.", "zh": "风筝在湖面上方。(魔法 e:kite 的 i 读 /aɪ/,lake 的 a 读 /eɪ/)"},
+          {"type": "formula", "parts": ["元音字母", "辅音字母", "**不发音的 e**"]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "加上魔法 e", "items": [
+            {"en": "cap, cape", "zh": "a 读短音 /æ/ · 加 e 读 /eɪ/"},
+            {"en": "pin, pine", "zh": "i 读短音 /ɪ/ · 加 e 读 /aɪ/"},
+            {"en": "hop, hope", "zh": "o 读短音 /ɒ/ · 加 e 读 /əʊ/"},
+            {"en": "cut, cute", "zh": "u 读短音 /ʌ/ · 加 e 读 /juː/"}
+          ]},
+          {"type": "hint", "text": "两个字母读一个音:\nsh /ʃ/、ch /tʃ/、ck /k/、ee /iː/、ai /eɪ/、ar /ɑː/"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "拼 bed 念成 bi-i-di(念的是字母名)", "right": "bed:/b/ + /e/ + /d/,拼的是字母音", "why": "字母名是字母自己的名字,\n拼读用的是它在单词里发的音。"},
+          {"type": "compare", "title": "c 和 g 的软硬音", "items": [
+            {"en": "cat, city", "zh": "c 一般读硬音 /k/;在 e、i、y 前读软音 /s/"},
+            {"en": "go, giraffe", "zh": "g 一般读硬音 /ɡ/;在 e、i、y 前常读 /dʒ/"},
+            {"en": "have, give", "zh": "有 e 结尾却读短音,是例外,要整体记"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "下面哪个词里的 a 读 /eɪ/? ___", "options": ["cat", "name", "bag", "car"], "answer": 1, "explanation": "name 是“元音 + 辅音 + e”,魔法 e 让 a 读字母名 /eɪ/;cat、bag 读 /æ/,car 读 /ɑː/。"},
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "按魔法 e 的规律,note 里的 o 读 ___。", "options": ["/ɒ/", "/əʊ/", "/uː/"], "answer": 1, "explanation": "note 结尾的 e 不发音,让 o 读字母名 /əʊ/。"},
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "下面哪个词里的 c 读 /s/? ___", "options": ["cake", "cup", "nice", "clock"], "answer": 2, "explanation": "nice 里的 c 在 e 前面,读软音 /s/;其他几个 c 都读 /k/。"}
+      ]
+    },
+    {
+      "entryId": 68, "entryTitle": "高频小词", "stage": "junior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "vo-high-frequency.gif", "caption": "动图"},
+          {"type": "plain", "text": "最常用的 100 个词,差不多占了日常英语的一半。\nbe、have、代词这些小词用熟,就能说出完整的句子。"},
+          {"type": "sentence", "en": "My sister **is** ten. She **has** a cat.", "zh": "我妹妹十岁,她有一只猫。(说年龄用 be,说“有”用 have)"},
+          {"type": "formula", "parts": ["he / she / it", "**likes / has / does**"]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "小词搭句子", "items": [
+            {"en": "**Tom and I** are good friends.", "zh": "汤姆和我是好朋友。(I 永远大写,放在后面)"},
+            {"en": "Do you like apples? Yes, I **do**.", "zh": "你喜欢苹果吗?喜欢。(用 do 来回答)"},
+            {"en": "I have **an** egg and **a** banana for breakfast.", "zh": "我早饭吃一个鸡蛋和一根香蕉。(元音音开头用 an)"},
+            {"en": "I want to go, **but** it's late.", "zh": "我想去,可是太晚了。(but 表示转折)"}
+          ]},
+          {"type": "hint", "text": "口语里小词常缩写:\nI am → I'm、he is → he's、do not → don't"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "I have hungry.", "right": "I am hungry.", "why": "说状态(饿、累、几岁)用 be,\n不能用 have。"},
+          {"type": "chips", "title": "第一批要会的小词", "items": [
+            {"en": "I"}, {"en": "you"}, {"en": "he"}, {"en": "she"}, {"en": "it"}, {"en": "we"}, {"en": "they"},
+            {"en": "am"}, {"en": "is"}, {"en": "are"}, {"en": "have"}, {"en": "has"}, {"en": "and"}, {"en": "but"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "choice", "prompt": "选出最合适的一项", "stem": "My brother ___ a new bike.", "options": ["have", "has", "is", "am"], "answer": 1, "explanation": "“有”用 have;主语 my brother 是 he,要用 has。"},
+        {"type": "fill", "prompt": "填一个词", "stem": "I ___ twelve years old.", "answer": ["am"], "explanation": "说年龄用 be 动词,主语是 I 用 am。"},
+        {"type": "order", "prompt": "连词成句", "context": "你喜欢音乐吗?", "options": ["like", "you", "music", "Do", "?"], "answer": ["Do", "you", "like", "music", "?"], "explanation": "Do you like music? —— 一般疑问句把 Do 放在最前面。"}
+      ]
+    },
+    {
+      "entryId": 69, "entryTitle": "主题词汇", "stage": "junior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "vo-themes.gif", "caption": "动图"},
+          {"type": "plain", "text": "把同一个话题的词放在一起学:\n说到天气,就把 sunny、rainy、take an umbrella 一起带上。"},
+          {"type": "sentence", "en": "What's the **weather** like today? It's **sunny**.", "zh": "今天天气怎么样?晴天。(天气主题的必会句型)"},
+          {"type": "formula", "parts": ["单词", "**句型**", "词块"]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "一个主题一句话", "items": [
+            {"en": "There are **four people** in my family.", "zh": "我家有四口人。(家庭)"},
+            {"en": "My **favourite subject** is English.", "zh": "我最喜欢的科目是英语。(学校)"},
+            {"en": "It's **rainy**, so take an **umbrella**.", "zh": "下雨了,带把伞。(天气)"},
+            {"en": "I'd like some **noodles**, please.", "zh": "我想要点面条。(食物,点餐)"}
+          ]},
+          {"type": "hint", "text": "每个主题至少配齐:\n几个名词、几个形容词、一个能直接开口的句型"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "It's rain today.", "right": "It's rainy today.", "why": "说天气状态要用形容词:\nrain 是名词或动词,rainy 才是形容词。"},
+          {"type": "compare", "title": "英式 · 美式说法", "items": [
+            {"en": "autumn, fall", "zh": "秋天"},
+            {"en": "football, soccer", "zh": "足球"},
+            {"en": "lift, elevator", "zh": "电梯"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "下面哪个词不属于“天气”这个主题? ___", "options": ["windy", "cloudy", "library", "snow"], "answer": 2, "explanation": "library 是图书馆,属于“学校”主题;其他三个都和天气有关。"},
+        {"type": "choice", "prompt": "选出最合适的一项", "stem": "It's very ___ today. Let's fly a kite.", "options": ["wind", "windy", "winds"], "answer": 1, "explanation": "be 动词 + very 后面要形容词;wind 是名词,windy 才是“有风的”。"},
+        {"type": "order", "prompt": "连词成句", "context": "我最喜欢的科目是数学。", "options": ["is", "My", "maths", "subject", "favourite", "."], "answer": ["My", "favourite", "subject", "is", "maths", "."], "explanation": "My favourite subject is maths. —— 学校主题的常用句型。"}
+      ]
+    },
+    {
+      "entryId": 70, "entryTitle": "构词法 (Word Formation)", "stage": "junior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "vo-word-formation.gif", "caption": "动图"},
+          {"type": "plain", "text": "单词像搭积木:前缀改意思,后缀改词性。\n认识 help,就能猜出 helpful、helpless、unhelpful。"},
+          {"type": "sentence", "en": "I was **unhappy** because I was **careless** in the exam.", "zh": "我不开心,因为考试时粗心了。(un- 不;-less 没有)"},
+          {"type": "formula", "parts": ["**un-**", "friend", "**-ly**"]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "加个前缀或后缀", "items": [
+            {"en": "My uncle is a **farmer**.", "zh": "我叔叔是农民。(farm + -er = 干这一行的人)"},
+            {"en": "Please **rewrite** this sentence.", "zh": "请重写这个句子。(re- = 再、重新)"},
+            {"en": "It's **dangerous** to swim here.", "zh": "在这里游泳很危险。(danger + -ous = 形容词)"},
+            {"en": "Please walk **quickly**.", "zh": "请走快点。(quick + -ly = 副词)"}
+          ]},
+          {"type": "hint", "text": "两个词合成一个词:\nclass + room → classroom、basket + ball → basketball、birth + day → birthday"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "happy 加 -ness 写成 happyness", "right": "happiness:y 变 i 再加 -ness", "why": "辅音字母 + y 结尾,加后缀时 y 常变 i:\nhappy → happily、easy → easily。"},
+          {"type": "chips", "title": "常用前缀和后缀", "items": [
+            {"en": "un-"}, {"en": "re-"}, {"en": "dis-"}, {"en": "-er"}, {"en": "-ful"}, {"en": "-less"}, {"en": "-ly"}, {"en": "-ness"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "fill", "prompt": "用括号里的词的适当形式填空", "stem": "Be ___ (care) when you cross the road.", "answer": ["careful"], "explanation": "be 后面要形容词:care + -ful → careful(小心的)。"},
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "dislike 的意思是 ___。", "options": ["非常喜欢", "不喜欢", "再次喜欢"], "answer": 1, "explanation": "dis- 表示“不”,dislike = 不喜欢。"},
+        {"type": "fill", "prompt": "用括号里的词的适当形式填空", "stem": "It's ___ (luck) that we didn't miss the bus.", "answer": ["lucky"], "explanation": "be 后面要形容词:luck + -y → lucky(幸运的)。"}
+      ]
+    },
+    {
+      "entryId": 71, "entryTitle": "词块与搭配 (Collocations)", "stage": "junior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "vo-collocations.gif", "caption": "动图"},
+          {"type": "plain", "text": "有些词总是搭在一起用,没有道理可讲:\n大雨是 heavy rain,犯错是 make a mistake。"},
+          {"type": "sentence", "en": "Don't worry. Everyone **makes mistakes**.", "zh": "别担心,每个人都会犯错。(犯错用 make,不用 do)"},
+          {"type": "formula", "parts": ["**make**", "a cake / a plan / friends"]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "整块记住", "items": [
+            {"en": "I **do my homework** after dinner.", "zh": "我晚饭后写作业。(写作业用 do)"},
+            {"en": "Let's **take a photo** here.", "zh": "我们在这儿拍张照吧。(拍照用 take)"},
+            {"en": "There was **heavy rain** last night.", "zh": "昨晚下了大雨。(不说 big rain)"},
+            {"en": "We **had a good time** at the party.", "zh": "我们在聚会上玩得很开心。"}
+          ]},
+          {"type": "hint", "text": "make 偏“做出、制造”:make a cake、make friends\ndo 偏“做事、完成”:do homework、do the dishes"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "Please open the light.", "right": "Please turn on the light.", "why": "开灯、开电视用 turn on,\n不能照着中文说 open。"},
+          {"type": "compare", "title": "别照中文搭", "items": [
+            {"en": "take medicine", "zh": "吃药(不说 eat medicine)"},
+            {"en": "strong tea", "zh": "浓茶(不说 thick tea)"},
+            {"en": "read a book", "zh": "看书(不说 see a book)"},
+            {"en": "tell a lie", "zh": "撒谎(不说 say a lie)"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "choice", "prompt": "选出最合适的一项", "stem": "Don't forget to ___ your homework.", "options": ["make", "do", "take", "have"], "answer": 1, "explanation": "写作业是固定搭配 do homework。"},
+        {"type": "choice", "prompt": "选出最合适的一项", "stem": "There was ___ rain yesterday, so we stayed at home.", "options": ["big", "heavy", "large"], "answer": 1, "explanation": "“大雨”是 heavy rain,不说 big rain 或 large rain。"},
+        {"type": "fill", "prompt": "填一个词", "stem": "You look tired. Why not ___ a rest?", "answer": ["have", "take"], "explanation": "“休息一下”说 have a rest 或 take a rest;why not 后面用动词原形。"}
+      ]
+    },
+    {
+      "entryId": 72, "entryTitle": "短语动词 (Phrasal Verbs)", "stage": "junior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "vo-phrasal-verbs.gif", "caption": "动图"},
+          {"type": "plain", "text": "短语动词 = 动词 + 小词,要当一个新词整体记:\ngive up 是放弃,look after 是照顾。"},
+          {"type": "sentence", "en": "My grandma **looks after** me when my parents are at work.", "zh": "爸妈上班时,奶奶照顾我。(look after 照顾)"},
+          {"type": "formula", "parts": ["turn / put / pick", "**it / them**", "on / off / up"]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "天天用的短语动词", "items": [
+            {"en": "I **get up** at seven every day.", "zh": "我每天七点起床。"},
+            {"en": "I'm **looking for** my keys.", "zh": "我在找钥匙。(look for 寻找)"},
+            {"en": "**Put on** your coat. It's cold.", "zh": "穿上外套,天冷。(put on 穿上)"},
+            {"en": "Never **give up**!", "zh": "永不放弃!"}
+          ]},
+          {"type": "hint", "text": "小词透露方向:\nup 向上、down 向下、on 接通、off 关掉或离开"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "Please turn off it.", "right": "Please turn it off.", "why": "代词 it、them 要夹在中间;\n名词放中间、放后面都行。"},
+          {"type": "compare", "title": "意思相反的一对", "items": [
+            {"en": "put on, take off", "zh": "穿上 · 脱下"},
+            {"en": "turn on, turn off", "zh": "打开 · 关掉"},
+            {"en": "get on, get off", "zh": "上车 · 下车"},
+            {"en": "stand up, sit down", "zh": "起立 · 坐下"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "choice", "prompt": "选出最合适的一项", "stem": "It's cold outside. ___ your coat.", "options": ["Put on", "Take off", "Turn on", "Look for"], "answer": 0, "explanation": "外面冷,要“穿上”外套:put on。"},
+        {"type": "choice", "prompt": "选出最合适的一项", "stem": "These are your toys. Please ___.", "options": ["pick up them", "pick them up", "pick up they", "pick they up"], "answer": 1, "explanation": "代词宾语要夹在中间,而且用宾格 them:pick them up。"},
+        {"type": "order", "prompt": "连词成句", "context": "我在找我的钢笔。", "options": ["for", "I'm", "pen", "looking", "my", "."], "answer": ["I'm", "looking", "for", "my", "pen", "."], "explanation": "I'm looking for my pen. —— look for 寻找,正在找用 be doing。"}
+      ]
+    },
+    {
+      "entryId": 60, "entryTitle": "英语音标总览", "stage": "senior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "ph-phonetics.gif", "caption": "动图"},
+          {"type": "plain", "text": "高中要能自己查词典读生词:\n拆音节、找重音符号,还要认得出英音和美音两种写法。"},
+          {"type": "sentence", "en": "She wants to go to a good **university**.", "zh": "她想上一所好大学。(/ˌjuːnɪˈvɜːsəti/:ˌ 次重音在 u,ˈ 主重音在 ver)"},
+          {"type": "formula", "parts": ["u", "ni", "**ver**", "si", "ty"]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "英音 · 美音", "items": [
+            {"en": "car", "zh": "英 /kɑː/ · 美 /kɑːr/(美音词尾卷舌)"},
+            {"en": "hot", "zh": "英 /hɒt/ · 美 /hɑːt/(英音是短的圆唇音)"},
+            {"en": "can't", "zh": "英 /kɑːnt/ · 美 /kænt/"},
+            {"en": "go", "zh": "英 /ɡəʊ/ · 美 /ɡoʊ/"}
+          ]},
+          {"type": "hint", "text": "国内课本以英音为主;\n词典给出两种写法时两种都要认得,自己读按课本来"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "island 按拼写读出 s", "right": "island /ˈaɪlənd/:s 不发音", "why": "拼写和读音不一一对应,\n生词的读音以词典音标为准。"},
+          {"type": "compare", "title": "不发音的字母", "items": [
+            {"en": "listen", "zh": "/ˈlɪsn/ t 不发音"},
+            {"en": "knife", "zh": "/naɪf/ k 不发音"},
+            {"en": "climb", "zh": "/klaɪm/ b 不发音"},
+            {"en": "hour", "zh": "/ˈaʊə/ h 不发音,所以说 an hour"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "education /ˌedʒuˈkeɪʃn/ 里读得最重的音节是 ___。", "options": ["e", "du", "ca", "tion"], "answer": 2, "explanation": "ˈ(主重音)标在 ca 前面;e 前面的 ˌ 只是次重音。"},
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "词典里 car 写成 /kɑːr/,这是 ___ 的写法。", "options": ["英音", "美音"], "answer": 1, "explanation": "美音词尾的 r 要卷舌,所以写出 r;英音写 /kɑː/。"},
+        {"type": "fill", "prompt": "填一个词", "stem": "The h in honest is silent, so we say ___ honest boy.", "answer": ["an"], "explanation": "honest /ˈɒnɪst/ 的 h 不发音,以元音音开头,用 an。"}
+      ]
+    },
+    {
+      "entryId": 61, "entryTitle": "元音 (Vowels)", "stage": "senior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "ph-vowels.gif", "caption": "动图"},
+          {"type": "plain", "text": "高中的元音难点在“看不见”的地方:\n不重读的音节常弱成 /ə/;同一家族的词,元音还会变。"},
+          {"type": "sentence", "en": "The **nation** is proud of its **national** team.", "zh": "这个国家为国家队骄傲。(nation 的 a 读 /eɪ/,national 的 a 读 /æ/)"},
+          {"type": "chips", "title": "家族词,元音会变", "items": [
+            {"en": "please → pleasure"}, {"en": "nature → natural"}, {"en": "child → children"}, {"en": "wise → wisdom"}, {"en": "south → southern"}
+          ]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "更难分的几对", "items": [
+            {"en": "cut, cart", "zh": "/ʌ/ 短而有力 · /ɑː/ 长、口张大"},
+            {"en": "pot, port", "zh": "/ɒ/ 短、圆唇 · /ɔː/ 长、圆唇更紧"},
+            {"en": "pull, pool", "zh": "/ʊ/ 短、放松 · /uː/ 长、嘴唇撅圆"},
+            {"en": "let, late", "zh": "/e/ 单音 · /eɪ/ 要滑到底"}
+          ]},
+          {"type": "hint", "text": "短音短促有力,长音要拖长,嘴型也更开或更圆;\n/ə/ 只出现在不重读的音节,嘴巴完全放松、轻轻带过"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "know 读 /nəʊ/,就把 knowledge 也读成 /ˈnəʊlɪdʒ/", "right": "knowledge /ˈnɒlɪdʒ/:o 读短音 /ɒ/", "why": "同一家族的词元音不一定一样,\n加了后缀要重新看音标。"},
+          {"type": "compare", "title": "弱读 /ə/ 藏在哪", "items": [
+            {"en": "about", "zh": "/əˈbaʊt/ 开头的 a 弱读"},
+            {"en": "teacher", "zh": "/ˈtiːtʃə/ 结尾的 er 弱读"},
+            {"en": "famous", "zh": "/ˈfeɪməs/ ou 弱读"},
+            {"en": "China", "zh": "/ˈtʃaɪnə/ 结尾的 a 弱读"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "breakfast 里的 ea 读 ___。", "options": ["/iː/", "/e/", "/eɪ/"], "answer": 1, "explanation": "breakfast /ˈbrekfəst/,ea 读短音 /e/;break 单独读 /eɪ/,别弄混。"},
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "下面哪个词里的 o 读 /ʌ/? ___", "options": ["hot", "son", "go", "do"], "answer": 1, "explanation": "son /sʌn/;hot 读 /ɒ/,go 读 /əʊ/,do 读 /uː/。"},
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "doctor 里弱读成 /ə/ 的是 ___。", "options": ["doc", "tor"], "answer": 1, "explanation": "doctor /ˈdɒktə/,重音在 doc,不重读的 tor 弱读成 /ə/。"}
+      ]
+    },
+    {
+      "entryId": 62, "entryTitle": "辅音 (Consonants)", "stage": "senior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "ph-consonants.gif", "caption": "动图"},
+          {"type": "plain", "text": "高中重点看词尾:\n-s 和 -ed 怎么读,由前面那个音是清音还是浊音决定。"},
+          {"type": "sentence", "en": "She **watched** TV, **played** games, and then **wanted** a snack.", "zh": "她看了电视、玩了游戏,然后想吃点零食。(-ed 分别读 /t/、/d/、/ɪd/)"},
+          {"type": "chips", "title": "-ed 的三种读音", "items": [
+            {"en": "worked /t/"}, {"en": "played /d/"}, {"en": "needed /ɪd/"}
+          ]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "-s 的三种读音", "items": [
+            {"en": "books, cats", "zh": "清辅音后读 /s/;cats 的 ts 读 /ts/"},
+            {"en": "bags, beds", "zh": "浊辅音后读 /z/;beds 的 ds 读 /dz/"},
+            {"en": "boxes, buses", "zh": "在 /s/ /z/ /ʃ/ /tʃ/ /dʒ/ 后读 /ɪz/,多一个音节"},
+            {"en": "trees, plays", "zh": "元音结尾的词后面也读 /z/"}
+          ]},
+          {"type": "hint", "text": "规律:清跟清、浊跟浊;\nt、d 后的 -ed 读 /ɪd/,s、x、sh、ch 后的 -es 读 /ɪz/"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "worked 读成 work-ed,两个音节", "right": "worked /wɜːkt/:一个音节,ed 只读 /t/", "why": "只有 t、d 结尾的词,\n-ed 才多出一个音节 /ɪd/。"},
+          {"type": "compare", "title": "英音里的 r", "items": [
+            {"en": "red, very", "zh": "/r/ 在元音前,要读出来"},
+            {"en": "car, teacher", "zh": "词尾的 r 英音不读(美音卷舌)"},
+            {"en": "far away", "zh": "后面接元音时 r 又读出来,和下个词连读"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "下面哪个词的 -ed 读 /ɪd/? ___", "options": ["helped", "decided", "cleaned", "laughed"], "answer": 1, "explanation": "decide 以 d 结尾,-ed 读 /ɪd/;helped、laughed 读 /t/,cleaned 读 /d/。"},
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "下面哪个词的 -s 读 /z/? ___", "options": ["maps", "desks", "pens", "roofs"], "answer": 2, "explanation": "pen 以浊音 /n/ 结尾,-s 读 /z/;maps、desks、roofs 前面是清辅音,读 /s/。"},
+        {"type": "fill", "prompt": "填一个数字", "stem": "visited 有 ___ 个音节。", "answer": ["3", "三", "three"], "explanation": "visit 以 t 结尾,-ed 读 /ɪd/,多出一个音节:vi-si-ted。"}
+      ]
+    },
+    {
+      "entryId": 63, "entryTitle": "重音、节奏与连读", "stage": "senior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "ph-stress.gif", "caption": "动图"},
+          {"type": "plain", "text": "高中要会三件事:名词动词重音不同、加后缀重音会挪、\n两个爆破音挨着,前一个只做口型不出声。"},
+          {"type": "sentence", "en": "**pho**tograph, pho**to**grapher, photo**gra**phic", "zh": "照片、摄影师、摄影的(加了后缀,重音就往后挪)"},
+          {"type": "chips", "title": "名前动后", "items": [
+            {"en": "REcord · reCORD"}, {"en": "PREsent · preSENT"}, {"en": "OBject · obJECT"}, {"en": "INcrease · inCREASE"}
+          ]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "加后缀,重音挪位", "items": [
+            {"en": "**pho**tograph, pho**to**graphy", "zh": "PHO-to-graph → pho-TO-gra-phy"},
+            {"en": "e**co**nomy, eco**no**mic", "zh": "e-CO-no-my → e-co-NO-mic"},
+            {"en": "**ac**tive, ac**tiv**ity", "zh": "AC-tive → ac-TI-vi-ty"}
+          ]},
+          {"type": "hint", "text": "-ic、-ion、-ity 结尾:重音一般落在它前面那个音节\n(ecoNOmic、eduCAtion、acTIvity)"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "next door 读成 nex-te door", "right": "next door:t 只做口型,停一下马上接 door", "why": "两个爆破音挨着,前一个失去爆破,\n不出声、只留一个停顿。"},
+          {"type": "compare", "title": "连读、同化、失去爆破", "items": [
+            {"en": "Put it on.", "zh": "辅音 + 元音连读:pu-ti-ton"},
+            {"en": "Did you see it?", "zh": "did you 同化成 /dɪdʒuː/"},
+            {"en": "Would you like some?", "zh": "would you 同化成 /wʊdʒuː/"},
+            {"en": "Sit down, please.", "zh": "t 碰上 d,失去爆破"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "China exports tea to many countries. 句中 exports 的重音在 ___。", "options": ["第一个音节 ex", "第二个音节 ports"], "answer": 1, "explanation": "这里 export 是动词,名前动后:动词 exPORT 重音在后。"},
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "history 加 -ic 变成 historic 后,重音在 ___。", "options": ["his", "to", "ric"], "answer": 1, "explanation": "-ic 结尾,重音落在它前面那个音节:his-TO-ric。"},
+        {"type": "choice", "prompt": "选出正确的一项", "stem": "下面哪个短语里有失去爆破? ___", "options": ["an apple", "sit down", "look at", "pick it up"], "answer": 1, "explanation": "sit down 里 t 和 d 两个爆破音挨着,t 只做口型;其他三个是辅音 + 元音的连读。"}
+      ]
+    },
+    {
+      "entryId": 69, "entryTitle": "主题词汇", "stage": "senior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "vo-themes.gif", "caption": "动图"},
+          {"type": "plain", "text": "高考阅读和作文反复出现几个大话题:环保、科技、文化、健康。\n每个话题攒一包词块,写作时直接用。"},
+          {"type": "sentence", "en": "We should **reduce plastic waste** to **protect the environment**.", "zh": "我们应该减少塑料垃圾,保护环境。(环保话题)"},
+          {"type": "chips", "title": "环保话题词块", "items": [
+            {"en": "protect the environment"}, {"en": "reduce waste"}, {"en": "recycle"}, {"en": "save energy"}, {"en": "low-carbon life"}
+          ]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "科技 · 文化 · 健康", "items": [
+            {"en": "**Artificial intelligence** has changed the way we learn.", "zh": "人工智能改变了我们学习的方式。(科技)"},
+            {"en": "The Spring Festival is a good chance to **experience Chinese culture**.", "zh": "春节是体验中国文化的好机会。(文化)"},
+            {"en": "Paper-cutting is part of our **cultural heritage**.", "zh": "剪纸是我们文化遗产的一部分。(文化)"},
+            {"en": "**Regular exercise** helps us **stay healthy**.", "zh": "经常锻炼帮我们保持健康。(健康)"}
+          ]},
+          {"type": "hint", "text": "一个话题攒三样:关键名词、常用动词词组、\n一两句能直接写进作文的句子"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "We should protect environment.", "right": "We should protect the environment.", "why": "environment 指“我们周围的自然环境”时,\n前面要加 the。"},
+          {"type": "compare", "title": "作文里换个更好的说法", "items": [
+            {"en": "a lot of people → an increasing number of people", "zh": "越来越多的人"},
+            {"en": "good for → beneficial to", "zh": "对……有益"},
+            {"en": "very important → essential", "zh": "必不可少的"},
+            {"en": "use → make use of", "zh": "利用"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "fill", "prompt": "用括号里的词的适当形式填空", "stem": "Eating fruit every day is very ___ (health).", "answer": ["healthy"], "explanation": "be + very 后面要形容词:health → healthy。"},
+        {"type": "choice", "prompt": "选出最合适的一项", "stem": "We should take action to ___ the environment.", "options": ["protect", "prevent", "provide", "produce"], "answer": 0, "explanation": "保护环境是 protect the environment;prevent 防止、provide 提供、produce 生产。"},
+        {"type": "fill", "prompt": "用括号里的词的适当形式填空", "stem": "The Dragon Boat Festival has great ___ (culture) value.", "answer": ["cultural"], "explanation": "名词 value 前面要形容词:culture → cultural(文化的)。"}
+      ]
+    },
+    {
+      "entryId": 70, "entryTitle": "构词法 (Word Formation)", "stage": "senior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "vo-word-formation.gif", "caption": "动图"},
+          {"type": "plain", "text": "高考两处用得上构词法:阅读里拆开生词猜意思,\n语法填空里按位置把词变成名词、形容词或副词。"},
+          {"type": "sentence", "en": "The glass is **unbreakable**, so don't worry.", "zh": "这玻璃打不碎,别担心。(un 不 + break 打破 + able 能……的)"},
+          {"type": "formula", "parts": ["**un-**", "break", "**-able**"]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "看位置定词性", "items": [
+            {"en": "We were surprised by his **decision**.", "zh": "他的决定让我们吃惊。(his 后面要名词:decide → decision)"},
+            {"en": "The **development** of the city is fast.", "zh": "这座城市发展很快。(the 后面要名词:develop → development)"},
+            {"en": "It's **impossible** to finish it in an hour.", "zh": "一小时内不可能完成。(im- 用在 p、b、m 前,表示否定)"},
+            {"en": "She answered the question **confidently**.", "zh": "她自信地回答了问题。(修饰动词用副词)"}
+          ]},
+          {"type": "hint", "text": "语法填空看位置:冠词、物主代词后 → 名词;\nbe 后、名词前 → 形容词;修饰动词或整句 → 副词"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "看到 invaluable 就猜成“没有价值的”", "right": "invaluable = 无价的、极其宝贵的", "why": "构词猜词只是线索,\n一定要放回上下文核对。"},
+          {"type": "compare", "title": "一个词根一家子", "items": [
+            {"en": "succeed, success, successful, successfully", "zh": "成功(动)· 成功(名)· 成功的 · 成功地"},
+            {"en": "create, creation, creative, creativity", "zh": "创造 · 创作 · 有创造力的 · 创造力"},
+            {"en": "danger, endanger, dangerous, dangerously", "zh": "危险 · 危及 · 危险的 · 危险地"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "fill", "prompt": "用括号里的词的适当形式填空", "stem": "The teacher was satisfied with our ___ (perform).", "answer": ["performance"], "explanation": "our 后面要名词:perform + -ance → performance(表现)。"},
+        {"type": "fill", "prompt": "用括号里的词的适当形式填空", "stem": "He checked his answers ___ (care) before handing in the paper.", "answer": ["carefully"], "explanation": "修饰动词 checked 要用副词:care → careful → carefully。"},
+        {"type": "choice", "prompt": "选出正确的一项", "context": "The old castle is now inaccessible because the only road was destroyed.", "stem": "inaccessible 最可能的意思是 ___。", "options": ["容易到达的", "无法进入的", "很有名的", "刚修好的"], "answer": 1, "explanation": "in(不)+ access(进入)+ ible(能……的)= 无法进入的;路被毁了也印证了这一点。"}
+      ]
+    },
+    {
+      "entryId": 71, "entryTitle": "词块与搭配 (Collocations)", "stage": "senior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "vo-collocations.gif", "caption": "动图"},
+          {"type": "plain", "text": "高中搭配看两样:一是高频固定搭配(play a role in),\n二是熟词僻义——认识的词换了个意思。"},
+          {"type": "sentence", "en": "Technology **plays an important role in** our lives.", "zh": "科技在我们的生活中起着重要作用。(play a role in 在……中起作用)"},
+          {"type": "formula", "parts": ["**play a role**", "in + 名词 / doing"]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "熟词僻义", "items": [
+            {"en": "Please **book** a table for two.", "zh": "请订一张两人桌。(book:预订)"},
+            {"en": "She **runs** a small shop.", "zh": "她经营一家小店。(run:经营)"},
+            {"en": "This method really **works**.", "zh": "这个方法真管用。(work:奏效)"},
+            {"en": "The government will **address** the problem.", "zh": "政府会处理这个问题。(address:处理、解决)"}
+          ]},
+          {"type": "hint", "text": "读到“每个词都认识、句子却说不通”的地方,\n多半是熟词僻义,换个意思再试"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "learn a lot of knowledge", "right": "gain a lot of knowledge", "why": "knowledge 常和 gain、acquire 搭配;\nlearn 后面一般接具体的技能、科目。"},
+          {"type": "compare", "title": "高考高频搭配", "items": [
+            {"en": "pay attention to", "zh": "注意(to 是介词,后接名词或 doing)"},
+            {"en": "make a difference", "zh": "产生影响、起作用"},
+            {"en": "take action", "zh": "采取行动"},
+            {"en": "have an effect on", "zh": "对……有影响"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "choice", "prompt": "选出最合适的一项", "stem": "We should pay more attention to ___ our eyes.", "options": ["protect", "protecting", "protected", "protects"], "answer": 1, "explanation": "pay attention to 的 to 是介词,后面接 doing:protecting。"},
+        {"type": "choice", "prompt": "选出正确的一项", "context": "The company decided to fire two workers who were often late.", "stem": "句中 fire 的意思是 ___。", "options": ["着火", "开枪", "解雇", "点燃"], "answer": 2, "explanation": "fire + 人(workers)在这里是熟词僻义“解雇”;他们常迟到,也说得通。"},
+        {"type": "choice", "prompt": "选出最合适的一项", "stem": "Small actions can ___ a big difference.", "options": ["do", "make", "take", "have"], "answer": 1, "explanation": "“产生影响、起作用”是固定搭配 make a difference。"}
+      ]
+    },
+    {
+      "entryId": 72, "entryTitle": "短语动词 (Phrasal Verbs)", "stage": "senior", "title": "",
+      "screens": [
+        {"blocks": [
+          {"type": "media", "media": "vo-phrasal-verbs.gif", "caption": "动图"},
+          {"type": "plain", "text": "高中的短语动词看两点:一个短语好几个意思,靠上下文分;\n三个词的短语(look forward to)后面接名词或 doing。"},
+          {"type": "sentence", "en": "I'm **looking forward to seeing** you soon.", "zh": "我盼着早点见到你。(to 是介词,后面用 doing)"},
+          {"type": "formula", "parts": ["**look forward to**", "名词 / doing"]}
+        ]},
+        {"blocks": [
+          {"type": "examples", "title": "同一个短语,不同意思", "items": [
+            {"en": "The plane **took off** on time.", "zh": "飞机准时起飞。(take off:起飞)"},
+            {"en": "Her online shop **took off** last year.", "zh": "她的网店去年火起来了。(take off:突然成功)"},
+            {"en": "I'll **pick** you **up** at the station.", "zh": "我去车站接你。(pick up:接人)"},
+            {"en": "She **picked up** some French in Paris.", "zh": "她在巴黎学会了点法语。(pick up:顺便学会)"}
+          ]},
+          {"type": "hint", "text": "写作可以换成单个动词,更书面:\nput off → postpone、find out → discover、go up → increase"}
+        ]},
+        {"blocks": [
+          {"type": "mistake", "title": "容易错", "wrong": "He came up a good idea.", "right": "He came up with a good idea.", "why": "三个词的短语动词少一个都不行:\ncome up with 想出、run out of 用完。"},
+          {"type": "compare", "title": "同一个动词,换个小词", "items": [
+            {"en": "put off", "zh": "推迟"},
+            {"en": "put up", "zh": "张贴、搭起"},
+            {"en": "put away", "zh": "收起来"},
+            {"en": "put out", "zh": "扑灭"}
+          ]}
+        ]}
+      ],
+      "questions": [
+        {"type": "choice", "prompt": "选出最合适的一项", "stem": "The meeting has been ___ until next Friday because of the bad weather.", "options": ["put off", "put out", "put up", "put away"], "answer": 0, "explanation": "因为天气不好,会议被“推迟”到下周五:put off。"},
+        {"type": "choice", "prompt": "选出正确的一项", "context": "Our car broke down on the way to the airport.", "stem": "句中 broke down 的意思是 ___。", "options": ["抛锚、出故障", "闯进去", "哭了起来", "被拆开"], "answer": 0, "explanation": "主语是车,break down 指机器“出故障、抛锚”。"},
+        {"type": "fill", "prompt": "填一个词", "stem": "Students should get ___ well with their classmates.", "answer": ["along", "on"], "explanation": "get along / on well with sb. 和某人相处融洽。"}
+      ]
+    }
+  ]
+}

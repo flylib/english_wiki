@@ -1,0 +1,657 @@
+{
+  "note": "第三章 五大基本句型 + 第四章 句子种类:初中 9 张 + 高中 9 张。动图文件名见 media.json,例句朗读自动生成。",
+  "cards": [
+    {
+      "entryId": 36, "entryTitle": "句型① 主谓 (S + V)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "sp-sv.gif", "caption": "动图" },
+          { "type": "plain", "text": "最简单的句子:谁 + 做什么,两样就够了。\n这里的动词是不及物动词,后面不用跟宾语。" },
+          { "type": "sentence", "en": "**Our class begins** at eight.", "zh": "我们班八点开始上课。(at eight 是挂上去的状语,主干只有 Our class begins)" },
+          { "type": "formula", "parts": ["主语", "**谓语(不及物动词)**", "(状语)"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "常见的主谓句", "items": [
+            { "en": "**The baby is crying**.", "zh": "宝宝在哭。" },
+            { "en": "**Everyone laughed**.", "zh": "大家都笑了。" },
+            { "en": "**My grandpa lives** in Hangzhou.", "zh": "我爷爷住在杭州。(in Hangzhou 是地点状语)" },
+            { "en": "**We walk** to school every day.", "zh": "我们每天走路上学。(to school、every day 都是状语)" }
+          ]},
+          { "type": "hint", "text": "两个词也能是一句完整的话;\n时间、地点、方式都是往主干上挂的状语" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "We arrived the station at seven.", "right": "We arrived at the station at seven.", "why": "arrive 是不及物动词,后面不能直接跟地点,\n小地方用 arrive at,大城市用 arrive in。" },
+          { "type": "compare", "title": "要搭个介词才能带东西", "items": [
+            { "en": "listen to music", "zh": "听音乐(不说 listen music)" },
+            { "en": "look at the blackboard", "zh": "看黑板(不说 look the blackboard)" },
+            { "en": "arrive in Beijing", "zh": "到达北京" },
+            { "en": "wait for the bus", "zh": "等公交车" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Let's wait ___ Lily at the school gate.", "options": ["for", "to", "at", "on"], "answer": 0,
+          "explanation": "wait 是不及物动词,“等某人”要说 wait for sb.。" },
+        { "type": "choice", "prompt": "这句话属于哪种句型?", "stem": "The little girl smiled happily.", "options": ["主谓 (S + V)", "主系表 (S + V + P)", "主谓宾 (S + V + O)"], "answer": 0,
+          "explanation": "smile 是不及物动词,happily 是修饰动词的副词(状语),不是宾语 → 主谓。" },
+        { "type": "order", "prompt": "连词成句", "context": "我们的暑假七月开始。", "options": ["starts", "in July", ".", "Our summer holiday"], "answer": ["Our summer holiday", "starts", "in July", "."],
+          "explanation": "Our summer holiday starts in July. —— 主语 + 不及物动词 starts,in July 是时间状语。" }
+      ]
+    },
+    {
+      "entryId": 37, "entryTitle": "句型② 主系表 (S + V + P)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "sp-svp.gif", "caption": "动图" },
+          { "type": "plain", "text": "主系表是用来“描述”主语的:是谁、怎么样、在哪。\n系动词像个等号,前后说的是同一个人或东西。" },
+          { "type": "sentence", "en": "This question **looks easy**.", "zh": "这道题看起来很简单。(easy 说的是这道题)" },
+          { "type": "formula", "parts": ["主语", "**系动词**", "表语"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "最常用的系动词", "items": [
+            { "en": "Lily **is** our monitor.", "zh": "莉莉是我们的班长。(be:是)" },
+            { "en": "My dad **became** a teacher ten years ago.", "zh": "爸爸十年前当了老师。(become:变成)" },
+            { "en": "Your idea **sounds** great.", "zh": "你的主意听起来很棒。(sound:听起来)" },
+            { "en": "We **feel** hungry after PE class.", "zh": "上完体育课我们觉得饿。(feel:感觉)" }
+          ]},
+          { "type": "hint", "text": "变问句:有 be 就把 be 提前,Is she tall?\nlook、feel 这些要借 do:Do you feel tired?" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "I am agree with you.", "right": "I agree with you.", "why": "agree 本身就是动词“同意”,前面不能再加 am,\n主系表和主谓不能混在一起用。" },
+          { "type": "compare", "title": "同一个动词,不同句型", "items": [
+            { "en": "She looks happy.", "zh": "看起来开心:系动词,主系表" },
+            { "en": "She looks at the photo.", "zh": "看着照片:实义动词,不是主系表" },
+            { "en": "The soup tastes good.", "zh": "尝起来不错:系动词,主系表" },
+            { "en": "Mom tastes the soup.", "zh": "妈妈尝一尝汤:及物动词,主谓宾" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "这句话属于哪种句型?", "stem": "The students in our class are very friendly.", "options": ["主谓 (S + V)", "主系表 (S + V + P)", "主谓宾 (S + V + O)"], "answer": 1,
+          "explanation": "are 是系动词,friendly 说的是学生们怎么样 → 主系表。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "—Do you like the new song? —Yes, it ___ really nice.", "options": ["sounds", "listens", "hears"], "answer": 0,
+          "explanation": "说“听起来怎么样”用系动词 sound + 形容词;listen、hear 不是系动词。" },
+        { "type": "fill", "prompt": "用括号里的词的正确形式填空", "stem": "My brother ___ (become) a doctor last year.", "answer": ["became"],
+          "explanation": "become 是表变化的系动词“变成”,last year 是过去 → became。" }
+      ]
+    },
+    {
+      "entryId": 38, "entryTitle": "句型③ 主谓宾 (S + V + O)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "sp-svo.gif", "caption": "动图" },
+          { "type": "plain", "text": "主谓宾:谁 + 做 + 对谁 / 对什么。\n动词是及物动词,后面必须跟宾语,不能空着。" },
+          { "type": "sentence", "en": "My dad **washes the dishes** after dinner.", "zh": "爸爸晚饭后洗碗。(the dishes 是被洗的东西)" },
+          { "type": "formula", "parts": ["主语", "**谓语(及物动词)**", "宾语"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "宾语可以是这些", "items": [
+            { "en": "Tom **plays the piano** very well.", "zh": "汤姆钢琴弹得很好。(名词)" },
+            { "en": "I **met her** at the bookstore.", "zh": "我在书店遇见了她。(代词用宾格 her)" },
+            { "en": "She **wants to join** the music club.", "zh": "她想加入音乐社。(want 后面接 to do)" },
+            { "en": "I **finished doing** my homework at nine.", "zh": "我九点写完了作业。(finish 后面接 doing)" }
+          ]},
+          { "type": "hint", "text": "问宾语用 what 或 who:\nWhat does Tom play? — He plays the piano." }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "We discussed about the plan in class.", "right": "We discussed the plan in class.", "why": "discuss 本身就是及物动词“讨论”,\n后面直接跟宾语,不加 about。" },
+          { "type": "compare", "title": "及物、不及物对着记", "items": [
+            { "en": "reach Shanghai", "zh": "reach 及物:直接跟地点" },
+            { "en": "arrive in Shanghai", "zh": "arrive 不及物:要加 in / at" },
+            { "en": "discuss the plan", "zh": "discuss 及物:不加 about" },
+            { "en": "talk about the plan", "zh": "talk 不及物:要加 about" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "这句话属于哪种句型?", "stem": "My cousin plays computer games every weekend.", "options": ["主谓 (S + V)", "主系表 (S + V + P)", "主谓宾 (S + V + O)"], "answer": 2,
+          "explanation": "玩什么?computer games → plays 后面有宾语,every weekend 是状语 → 主谓宾。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "I hope ___ my grandparents this summer.", "options": ["visit", "to visit", "visiting"], "answer": 1,
+          "explanation": "hope 后面的宾语用 to do → hope to visit。" },
+        { "type": "order", "prompt": "连词成句", "context": "我们每周五打扫教室。", "options": ["the classroom", "on Fridays", "We", ".", "clean"], "answer": ["We", "clean", "the classroom", "on Fridays", "."],
+          "explanation": "We clean the classroom on Fridays. —— 宾语 the classroom 紧跟在动词 clean 后面,时间状语放最后。" }
+      ]
+    },
+    {
+      "entryId": 39, "entryTitle": "句型④ 双宾语 (S + V + IO + DO)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "sp-svoo.gif", "caption": "动图" },
+          { "type": "plain", "text": "有些动词带着“给”的意思,后面能跟两个宾语:\n先说给谁(人),再说给什么(物)。" },
+          { "type": "sentence", "en": "Grandma gave **me** **a red packet**.", "zh": "奶奶给了我一个红包。(me 是人,a red packet 是物)" },
+          { "type": "formula", "parts": ["主语", "动词", "**人(给谁)**", "**物(给什么)**"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "两种说法,意思一样", "items": [
+            { "en": "Can you **pass me the salt**?", "zh": "你能把盐递给我吗?(人在前,物在后)" },
+            { "en": "Can you **pass the salt to me**?", "zh": "意思一样。(物在前,加 to)" },
+            { "en": "My mom **made me a birthday cake**.", "zh": "妈妈给我做了个生日蛋糕。(人在前,物在后)" },
+            { "en": "My mom **made a birthday cake for me**.", "zh": "意思一样。(物在前,加 for)" }
+          ]},
+          { "type": "hint", "text": "物在前、人在后,中间要加介词:\ngive、send、show 用 to,buy、make、cook 用 for" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Please give me it.", "right": "Please give it to me.", "why": "物是 it、them 这样的代词时,\n要把物放前面:give it to me。" },
+          { "type": "chips", "title": "常见的双宾语动词", "items": [
+            { "en": "give" }, { "en": "show" }, { "en": "tell" }, { "en": "send" }, { "en": "lend" }, { "en": "teach" }, { "en": "buy" }, { "en": "make" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Mr. Wang ___ us an interesting story in class yesterday.", "options": ["said", "told", "spoke", "talked"], "answer": 1,
+          "explanation": "给某人讲故事 → tell sb. sth.;say、speak、talk 都不能这样带两个宾语。" },
+        { "type": "fill", "prompt": "填入一个介词", "stem": "Could you lend your bike ___ me?", "answer": ["to"],
+          "explanation": "物在前、人在后要加介词;lend 是把东西借给对方 → lend sth. to sb.。" },
+        { "type": "order", "prompt": "连词成句", "context": "爸爸给我买了一双新鞋。", "options": ["a pair of new shoes", "Dad", ".", "me", "bought"], "answer": ["Dad", "bought", "me", "a pair of new shoes", "."],
+          "explanation": "Dad bought me a pair of new shoes. —— 没有介词时,人(me)在前、物在后。" }
+      ]
+    },
+    {
+      "entryId": 40, "entryTitle": "句型⑤ 复合宾语 (S + V + O + C)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "sp-svoc.gif", "caption": "动图" },
+          { "type": "plain", "text": "宾语后面还要再补一句“它怎么样 / 要去做什么”,\n意思才完整,补的这部分叫宾语补足语。" },
+          { "type": "sentence", "en": "Dad **makes me practise** the piano every day.", "zh": "爸爸让我每天练钢琴。(me 去做 practise 这件事)" },
+          { "type": "formula", "parts": ["主语", "动词", "宾语", "**宾补**"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "宾补的几种样子", "items": [
+            { "en": "We **found the test easy**.", "zh": "我们觉得这次考试很简单。(形容词:宾语怎么样)" },
+            { "en": "We **made Li Ming our team captain**.", "zh": "我们选李明当队长。(名词:宾语是谁)" },
+            { "en": "The teacher **asked us to read** aloud.", "zh": "老师让我们大声朗读。(to do:让宾语去做)" },
+            { "en": "I **saw her get on** the bus.", "zh": "我看见她上了公交车。(do:看到整个过程)" }
+          ]},
+          { "type": "hint", "text": "和双宾语怎么分?看能不能画等号:\nmade him captain(him = captain),gave him a book(him ≠ book)" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "My parents want me study hard.", "right": "My parents want me to study hard.", "why": "want、ask、tell 后面的宾补要带 to,\nmake、let、have 后面才不带 to。" },
+          { "type": "compare", "title": "带不带 to", "items": [
+            { "en": "make me study", "zh": "make、let、have:不带 to" },
+            { "en": "see me study", "zh": "see、hear、watch:不带 to" },
+            { "en": "ask me to study", "zh": "ask、tell、want:要带 to" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Our teacher often tells us ___ our answers carefully.", "options": ["check", "to check", "checking", "checked"], "answer": 1,
+          "explanation": "tell sb. to do sth. 告诉某人去做某事,宾补要带 to → to check。" },
+        { "type": "choice", "prompt": "这句话属于哪种句型?", "stem": "We call our English teacher Miss Sunshine.", "options": ["主谓宾 (S + V + O)", "双宾语 (S + V + IO + DO)", "复合宾语 (S + V + O + C)"], "answer": 2,
+          "explanation": "our English teacher = Miss Sunshine,能画等号 → 复合宾语。" },
+        { "type": "fill", "prompt": "用括号里的词的正确形式填空", "stem": "Don't make the baby ___ (cry).", "answer": ["cry"],
+          "explanation": "make sb. do,宾补用不带 to 的动词原形 → cry。" }
+      ]
+    },
+    {
+      "entryId": 42, "entryTitle": "陈述句 (Declarative Sentence)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "st-declarative.gif", "caption": "动图" },
+          { "type": "plain", "text": "陈述句就是“说一件事”:说事实、说情况、说看法。\n主语在前、谓语在后,句末用句号。" },
+          { "type": "sentence", "en": "We **don't have** classes on Saturdays.", "zh": "我们星期六不上课。(否定:don't + 动词原形)" },
+          { "type": "formula", "parts": ["主语", "**don't / doesn't / didn't**", "动词原形"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "变否定,先看谓语", "items": [
+            { "en": "Tom **isn't** at home now.", "zh": "汤姆现在不在家。(be 动词:后面加 not)" },
+            { "en": "I **can't** ride a bike.", "zh": "我不会骑自行车。(情态动词:后面加 not)" },
+            { "en": "My sister **doesn't eat** carrots.", "zh": "我妹妹不吃胡萝卜。(实义动词:借 does,动词变回原形)" },
+            { "en": "We **didn't watch** TV last night.", "zh": "我们昨晚没看电视。(过去的事:借 didn't)" }
+          ]},
+          { "type": "hint", "text": "有 be、can 就直接在后面加 not;\n只有实义动词,就请 do / does / did 来帮忙" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "He doesn't likes math.", "right": "He doesn't like math.", "why": "doesn't 已经表示了三单,\n后面的动词要变回原形。" },
+          { "type": "compare", "title": "变否定时 some 要换", "items": [
+            { "en": "I have some questions.", "zh": "肯定句用 some" },
+            { "en": "I don't have any questions.", "zh": "否定句用 any" },
+            { "en": "I have no questions.", "zh": "no 本身就是否定,不用再加 not" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Lucy ___ like spicy food.", "options": ["don't", "doesn't", "isn't", "not"], "answer": 1,
+          "explanation": "like 是实义动词,主语 Lucy 是三单 → 借 doesn't 变否定。" },
+        { "type": "fill", "prompt": "把句子改成否定句", "stem": "We went to the zoo last Sunday. → We ___ to the zoo last Sunday.", "answer": ["didn't go", "did not go"],
+          "explanation": "went 是实义动词的过去式,否定要借 didn't,后面变回原形 go。" },
+        { "type": "order", "prompt": "连词成句", "context": "我妈妈不喝咖啡。", "options": ["coffee", "drink", "My mother", ".", "doesn't"], "answer": ["My mother", "doesn't", "drink", "coffee", "."],
+          "explanation": "My mother doesn't drink coffee. —— 主语三单,否定用 doesn't + 动词原形。" }
+      ]
+    },
+    {
+      "entryId": 43, "entryTitle": "疑问句 (Interrogative Sentence)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "st-interrogative.gif", "caption": "动图" },
+          { "type": "plain", "text": "英语提问不靠“吗”,靠换位置:\n把 be、can 或 do 提到主语前面,句末用问号。" },
+          { "type": "sentence", "en": "**Can you** play table tennis?", "zh": "你会打乒乓球吗?(can 提到 you 前面)" },
+          { "type": "formula", "parts": ["**be / can / do**", "主语", "其他?"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "怎么问,怎么答", "items": [
+            { "en": "**Is** your father a doctor? — No, he isn't.", "zh": "你爸爸是医生吗?——不是。(用 is 问,用 is 答)" },
+            { "en": "**Does** Lucy like dancing? — Yes, she does.", "zh": "露西喜欢跳舞吗?——喜欢。(用 does 问,用 does 答)" },
+            { "en": "**Where** do you live? — I live near the park.", "zh": "你住在哪儿?——我住在公园附近。(特殊疑问句不能答 Yes / No)" },
+            { "en": "**What time** do you get up? — At six thirty.", "zh": "你几点起床?——六点半。" }
+          ]},
+          { "type": "hint", "text": "特殊疑问句 = 疑问词 + 一般疑问句:\nWhere + do you live?" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Did you went to the park yesterday?", "right": "Did you go to the park yesterday?", "why": "did 已经表示了过去,\n后面的动词用原形 go。" },
+          { "type": "chips", "title": "常用疑问词", "items": [
+            { "en": "what 什么" }, { "en": "who 谁" }, { "en": "whose 谁的" }, { "en": "which 哪个" }, { "en": "when 什么时候" }, { "en": "where 哪里" }, { "en": "why 为什么" }, { "en": "how 怎样" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "—___ your brother play basketball after school? —Yes, he does.", "options": ["Do", "Does", "Is", "Can"], "answer": 1,
+          "explanation": "回答用的是 he does,主语 your brother 是三单 → 用 Does 提问。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "—___ is your new English teacher? —Miss Li. She is very nice.", "options": ["What", "Who", "Where", "When"], "answer": 1,
+          "explanation": "回答的是人名 Miss Li → 问“谁”用 who。" },
+        { "type": "order", "prompt": "连词成句", "context": "你每天几点上学?", "options": ["go to school", "you", "?", "What time", "every day", "do"], "answer": ["What time", "do", "you", "go to school", "every day", "?"],
+          "explanation": "What time do you go to school every day? —— 疑问词放最前,后面接一般疑问句语序 do you …。" }
+      ]
+    },
+    {
+      "entryId": 44, "entryTitle": "祈使句 (Imperative Sentence)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "st-imperative.gif", "caption": "动图" },
+          { "type": "plain", "text": "祈使句是叫别人做事:命令、请求、提醒。\n它省掉了主语 you,直接用动词原形开头。" },
+          { "type": "sentence", "en": "**Turn off** the lights when you leave.", "zh": "离开时把灯关掉。(动词原形 turn 开头)" },
+          { "type": "formula", "parts": ["(Please)", "**动词原形**", "其他"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "常见的几种样子", "items": [
+            { "en": "Please **open** your books to page 20.", "zh": "请把书翻到第 20 页。(肯定:动词原形开头)" },
+            { "en": "**Don't** talk in class.", "zh": "上课不要讲话。(否定:Don't + 动词原形)" },
+            { "en": "**Be** careful on your way home.", "zh": "回家路上小心。(形容词前面用 Be)" },
+            { "en": "**Let's** play football after school.", "zh": "放学后我们去踢球吧。(Let's + 动词原形)" }
+          ]},
+          { "type": "hint", "text": "Let's 包括你和我,是“咱们一起”;\n回答可以说 Good idea! 或 OK." }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Don't late for school.", "right": "Don't be late for school.", "why": "late 是形容词,不是动词,\n前面要有 be:Don't be late。" },
+          { "type": "chips", "title": "牌子上常见的祈使句", "items": [
+            { "en": "Keep quiet." }, { "en": "Wait in line." }, { "en": "Don't litter." }, { "en": "Keep off the grass." }, { "en": "No smoking." }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "___ quiet, please. The baby is sleeping.", "options": ["Be", "Is", "Are", "Being"], "answer": 0,
+          "explanation": "祈使句用动词原形开头,quiet 是形容词,前面用 Be。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "It's a sunny day. ___ go for a picnic!", "options": ["Let's", "Let", "Let's to"], "answer": 0,
+          "explanation": "提议“咱们去野餐吧”用 Let's + 动词原形,不加 to。" },
+        { "type": "fill", "prompt": "填空,表示“不要”", "stem": "___ play with fire. It's dangerous.", "answer": ["Don't", "Do not", "Never"],
+          "explanation": "祈使句的否定用 Don't + 动词原形(语气更强可以用 Never)。" }
+      ]
+    },
+    {
+      "entryId": 45, "entryTitle": "感叹句 (Exclamatory Sentence)", "stage": "junior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "st-exclamatory.gif", "caption": "动图" },
+          { "type": "plain", "text": "感叹句表达惊喜、赞叹,句末用感叹号。\n后面重点是名词用 What,是形容词 / 副词用 How。" },
+          { "type": "sentence", "en": "**What a beautiful campus** it is!", "zh": "多美的校园啊!(campus 是名词 → What)" },
+          { "type": "chips", "title": "两种开头", "items": [
+            { "en": "What a / an + 形容词 + 名词" }, { "en": "How + 形容词 / 副词" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "What 还是 How", "items": [
+            { "en": "**What an** interesting book!", "zh": "多有趣的书啊!(interesting 是元音开头,用 an)" },
+            { "en": "**How** tall the tree is!", "zh": "这棵树真高啊!(How + 形容词)" },
+            { "en": "**How** well she sings!", "zh": "她唱得真好啊!(How + 副词)" }
+          ]},
+          { "type": "hint", "text": "感叹句不把 is 提前:\nHow tall the tree is! 不说 How tall is the tree!" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "How a nice day!", "right": "What a nice day!", "why": "day 是名词,前面还有 a,\n要用 What,不用 How。" },
+          { "type": "compare", "title": "两种说法,意思一样", "items": [
+            { "en": "What a clever boy he is!", "zh": "What + a + 形容词 + 名词" },
+            { "en": "How clever the boy is!", "zh": "How + 形容词 + 主语 + 谓语" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "___ exciting football match it was!", "options": ["What", "What an", "How", "How an"], "answer": 1,
+          "explanation": "match 是单数名词 → What;exciting 是元音开头 → What an。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "___ hard the students are working!", "options": ["What", "What a", "How", "How a"], "answer": 2,
+          "explanation": "紧跟着的是副词 hard,后面没有名词 → How。" },
+        { "type": "order", "prompt": "连词成句", "context": "这个房间多干净啊!", "options": ["the room", "!", "is", "How", "clean"], "answer": ["How", "clean", "the room", "is", "!"],
+          "explanation": "How clean the room is! —— How + 形容词,后面主语、谓语不倒装。" }
+      ]
+    },
+    {
+      "entryId": 36, "entryTitle": "句型① 主谓 (S + V)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "sp-sv.gif", "caption": "动图" },
+          { "type": "plain", "text": "不及物动词没有宾语,所以也就没有被动语态。\n中文说“被发生”,英语一律用主动。" },
+          { "type": "sentence", "en": "A big fire **broke out** in the old building last night.", "zh": "昨晚那栋旧楼发生了一场大火。(break out 不及物,不说 was broken out)" },
+          { "type": "chips", "title": "没有被动的高频词", "items": [
+            { "en": "happen" }, { "en": "take place" }, { "en": "occur" }, { "en": "break out" }, { "en": "appear" }, { "en": "disappear" }, { "en": "last" }, { "en": "rise" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "主动形式,被动意思", "items": [
+            { "en": "The new novel **sells** very well.", "zh": "这本新小说很畅销。(不说 is sold well)" },
+            { "en": "This kind of cloth **washes** easily.", "zh": "这种布很好洗。(说的是布本身的特点)" },
+            { "en": "The meeting **lasted** for three hours.", "zh": "会议持续了三个小时。(last:持续,没有被动)" },
+            { "en": "It suddenly **occurred** to me that I had left my key at home.", "zh": "我突然想起钥匙落在家里了。(occur to sb. 某人想到)" }
+          ]},
+          { "type": "hint", "text": "sell、wash、read、write、open 说主语本身的特点时,\n用主动表被动:sells well、reads well" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "The accident was happened on a rainy night.", "right": "The accident happened on a rainy night.", "why": "happen 是不及物动词,没有被动语态,\nwas happened 这种写法不存在。" },
+          { "type": "compare", "title": "长得像,一个及物一个不及物", "items": [
+            { "en": "The price of vegetables rose.", "zh": "rise 不及物:上涨,没有被动" },
+            { "en": "The shop raised the price.", "zh": "raise 及物:提高,可以说 was raised" },
+            { "en": "The book lay on the desk.", "zh": "lie 不及物:放着、躺着(lie, lay, lain)" },
+            { "en": "She laid the book on the desk.", "zh": "lay 及物:放置(lay, laid, laid)" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "The Olympic Games ___ in Paris in 2024.", "options": ["took place", "were taken place", "was taken place", "have taken place"], "answer": 0,
+          "explanation": "take place 不及物,没有被动;有过去的时间 in 2024 → took place。" },
+        { "type": "fill", "prompt": "用括号里的词的正确形式填空", "stem": "This kind of T-shirt ___ (sell) well every summer.", "answer": ["sells"],
+          "explanation": "sell well 说的是 T 恤本身好卖,用主动表被动;主语三单、每年夏天 → sells。" },
+        { "type": "choice", "prompt": "哪一句是正确的?", "context": "注意不及物动词", "options": ["World War II was broken out in 1939.", "World War II broke out in 1939.", "World War II has broken out in 1939."], "answer": 1,
+          "explanation": "break out 不及物,没有被动;in 1939 是过去的时间,不能用现在完成时 → broke out。" }
+      ]
+    },
+    {
+      "entryId": 37, "entryTitle": "句型② 主系表 (S + V + P)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "sp-svp.gif", "caption": "动图" },
+          { "type": "plain", "text": "高考爱考两类系动词:表“变化”的和表“感官”的。\n它们都没有被动,后面跟形容词。" },
+          { "type": "sentence", "en": "When the teacher came in, the classroom **fell silent** at once.", "zh": "老师一进来,教室立刻安静了。(fall 表变化,silent 是形容词)" },
+          { "type": "formula", "parts": ["主语", "**变化 / 感官系动词**", "形容词"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "几类系动词", "items": [
+            { "en": "As the exam drew near, we **got** more and more nervous.", "zh": "考试临近,我们越来越紧张。(变化类:get + 比较级)" },
+            { "en": "Your plan **sounds** practical.", "zh": "你的计划听起来很可行。(感官类)" },
+            { "en": "He **seemed** to know the answer.", "zh": "他似乎知道答案。(判断类:seem to do)" },
+            { "en": "The shop **remained** open during the holiday.", "zh": "假期里这家店照常营业。(保持类:remain + 形容词)" }
+          ]},
+          { "type": "hint", "text": "look、sound、smell、taste、feel 作系动词时:\n不用被动、一般不用进行时,后面跟形容词" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "He seems that he is ill.", "right": "It seems that he is ill.", "why": "seem 后面接 that 从句时,主语要用 it;\n人作主语就说 He seems to be ill。" },
+          { "type": "compare", "title": "同一个动词,不同句型", "items": [
+            { "en": "The fish tastes fresh.", "zh": "尝起来:系动词 + 形容词,主系表" },
+            { "en": "The cook tasted the fish.", "zh": "品尝:及物动词 + 宾语,主谓宾" },
+            { "en": "She appeared nervous before the speech.", "zh": "显得:系动词,主系表" },
+            { "en": "A rainbow appeared after the rain.", "zh": "出现:不及物动词,主谓" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "These flowers ___. Who sent them to you?", "options": ["smell sweet", "smell sweetly", "are smelled sweet"], "answer": 0,
+          "explanation": "smell 作系动词“闻起来”,后面跟形容词 sweet,也没有被动 → smell sweet。" },
+        { "type": "fill", "prompt": "填入一个词", "stem": "___ seems that nobody knows where the key is.", "answer": ["It"],
+          "explanation": "seem 后面接 that 从句,主语用 it → It seems that …" },
+        { "type": "choice", "prompt": "哪一句是主系表句型?", "context": "看动词后面说的是不是主语的状态", "options": ["Keep the door closed.", "He kept silent during the meeting.", "She keeps a diary."], "answer": 1,
+          "explanation": "kept silent 是“保持沉默”,silent 说的是他的状态 → 主系表。第一句是复合宾语,第三句是主谓宾。" }
+      ]
+    },
+    {
+      "entryId": 38, "entryTitle": "句型③ 主谓宾 (S + V + O)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "sp-svo.gif", "caption": "动图" },
+          { "type": "plain", "text": "宾语不一定是名词,也可以是 to do、doing 或从句。\n高考爱考:这个动词后面接 to do 还是 doing?" },
+          { "type": "sentence", "en": "We **managed to finish** the project before the deadline.", "zh": "我们设法在截止日期前完成了项目。(manage 接 to do 作宾语)" },
+          { "type": "formula", "parts": ["主语", "**及物动词**", "宾语(名词 / to do / doing / 从句)"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "接法不同,意思不同", "items": [
+            { "en": "**Remember to turn off** the lights when you leave.", "zh": "离开时记得关灯。(remember to do:记得要去做)" },
+            { "en": "I **remember meeting** him at the sports meeting.", "zh": "我记得在运动会上见过他。(remember doing:记得做过)" },
+            { "en": "He **forgot to bring** his ID card to the exam.", "zh": "他考试忘了带身份证。(forget to do:忘了要去做)" },
+            { "en": "She **stopped talking** when the teacher came in.", "zh": "老师进来时她不说话了。(stop doing:停下正在做的事)" }
+          ]},
+          { "type": "hint", "text": "to do 多指还没做的事,doing 多指做过的或正在做的事" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "I'm looking forward to hear from you.", "right": "I'm looking forward to hearing from you.", "why": "look forward to 里的 to 是介词,\n后面跟 doing,不跟动词原形。" },
+          { "type": "chips", "title": "只接 doing 的高频动词", "items": [
+            { "en": "enjoy" }, { "en": "finish" }, { "en": "mind" }, { "en": "avoid" }, { "en": "practise" }, { "en": "suggest" }, { "en": "consider" }, { "en": "admit" }, { "en": "miss" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "The doctor suggested ___ more vegetables and less meat.", "options": ["to eat", "eating", "eat", "to eating"], "answer": 1,
+          "explanation": "suggest 后面的宾语用 doing → suggested eating。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "I clearly remember ___ the door, but now it's open.", "options": ["locking", "to lock", "lock"], "answer": 0,
+          "explanation": "“记得锁过门”是已经做过的事 → remember doing。remember to do 是“记得要去做”。" },
+        { "type": "fill", "prompt": "用括号里的词的正确形式填空", "stem": "Although he was very tired, he refused ___ (stop) working.", "answer": ["to stop"],
+          "explanation": "refuse 后面的宾语用 to do → refused to stop。" }
+      ]
+    },
+    {
+      "entryId": 39, "entryTitle": "句型④ 双宾语 (S + V + IO + DO)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "sp-svoo.gif", "caption": "动图" },
+          { "type": "plain", "text": "人和物换位置时要加介词:\n东西“送到”对方手里用 to,“替”对方做事用 for。" },
+          { "type": "sentence", "en": "Lily **sent a card to** her teacher and **made a cake for** her mom.", "zh": "莉莉给老师寄了张卡片,给妈妈做了个蛋糕。(send … to,make … for)" },
+          { "type": "formula", "parts": ["主语", "动词", "物", "**to / for**", "人"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "to 还是 for", "items": [
+            { "en": "He **lent his notes to** a classmate who was ill.", "zh": "他把笔记借给了一个生病的同学。(笔记到了对方手里 → to)" },
+            { "en": "Could you **find a seat for** the old lady?", "zh": "你能给这位老奶奶找个座位吗?(替她找 → for)" },
+            { "en": "Dad **booked a hotel room for** us.", "zh": "爸爸给我们订了酒店房间。(替我们订 → for)" },
+            { "en": "**I was given** a second chance.", "zh": "我又得到了一次机会。(双宾语变被动:人作主语)" }
+          ]},
+          { "type": "hint", "text": "双宾语变被动有两种:\nI was given a book. / A book was given to me." }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Can you explain me this word?", "right": "Can you explain this word to me?", "why": "explain、describe、introduce、suggest 不能带双宾语,\n只能用“物 + to + 人”。" },
+          { "type": "compare", "title": "双宾语还是复合宾语", "items": [
+            { "en": "They made her a dress.", "zh": "her ≠ a dress:给她做了条裙子(双宾语)" },
+            { "en": "They made her their leader.", "zh": "her = leader:让她当领导(复合宾语)" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "哪一句是正确的?", "context": "注意 describe 能不能带双宾语", "options": ["He described us the accident.", "He described the accident to us.", "He described us to the accident."], "answer": 1,
+          "explanation": "describe 不能带双宾语,只能说 describe sth. to sb.。" },
+        { "type": "fill", "prompt": "填入一个介词", "stem": "The young man offered his seat ___ a pregnant woman on the bus.", "answer": ["to"],
+          "explanation": "offer 是把座位让到对方那里 → offer sth. to sb.。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Tom ___ a chance to study abroad, but he didn't take it.", "options": ["offered", "was offered", "was offered to", "has offered"], "answer": 1,
+          "explanation": "Tom 是得到机会的人,双宾语变被动:人作主语,物留在后面 → was offered a chance。" }
+      ]
+    },
+    {
+      "entryId": 40, "entryTitle": "句型⑤ 复合宾语 (S + V + O + C)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "sp-svoc.gif", "caption": "动图" },
+          { "type": "plain", "text": "宾补用什么形式,看宾语和它的关系:\n宾语自己做 → do / doing / to do;宾语被做 → done。" },
+          { "type": "sentence", "en": "When we came back, we **found the classroom decorated** with flowers.", "zh": "我们回来时,发现教室已经用鲜花布置好了。(教室是被布置的 → done)" },
+          { "type": "chips", "title": "宾补的五种样子", "items": [
+            { "en": "adj." }, { "en": "do" }, { "en": "doing" }, { "en": "done" }, { "en": "to do" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "看关系选形式", "items": [
+            { "en": "The coach **made us run** five laps.", "zh": "教练让我们跑了五圈。(make sb. do:不带 to)" },
+            { "en": "**We were made to run** five laps.", "zh": "我们被要求跑了五圈。(变被动:to 要加回来)" },
+            { "en": "I **noticed a stranger standing** at the gate.", "zh": "我注意到有个陌生人站在门口。(doing:正在进行)" },
+            { "en": "You'd better **get your phone screen fixed**.", "zh": "你最好把手机屏修一修。(屏幕是被修的 → done)" }
+          ]},
+          { "type": "hint", "text": "make、see、hear 后面的宾补不带 to;\n变成被动时,to 要加回来:be made to do、be seen to do" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "The boy was seen enter the building.", "right": "The boy was seen to enter the building.", "why": "主动时 see sb. do 不带 to,\n变成被动 be seen 后,to 要加回来。" },
+          { "type": "compare", "title": "do、doing、done 怎么选", "items": [
+            { "en": "I watched the old man feed the birds.", "zh": "do:看到了动作的全过程" },
+            { "en": "I watched the old man feeding the birds.", "zh": "doing:看到时动作正在进行" },
+            { "en": "I saw the old trees cut down.", "zh": "done:树是被砍的" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "The teacher raised his voice to make himself ___.", "options": ["hear", "heard", "hearing", "to hear"], "answer": 1,
+          "explanation": "himself 和 hear 是被动关系(让自己被听见)→ make oneself heard。" },
+        { "type": "fill", "prompt": "用括号里的词的正确形式填空", "stem": "The naughty boy was made ___ (apologize) to his classmate.", "answer": ["to apologize", "to apologise"],
+          "explanation": "make sb. do 变成被动 be made to do,to 要加回来 → to apologize。" },
+        { "type": "choice", "prompt": "这句话属于哪种句型?", "stem": "Mr. Li found me a quiet seat in the library.", "options": ["主谓宾 (S + V + O)", "双宾语 (S + V + IO + DO)", "复合宾语 (S + V + O + C)"], "answer": 1,
+          "explanation": "me ≠ a quiet seat,不能画等号,是“给我找了个座位” → 双宾语。" }
+      ]
+    },
+    {
+      "entryId": 42, "entryTitle": "陈述句 (Declarative Sentence)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "st-declarative.gif", "caption": "动图" },
+          { "type": "plain", "text": "高考常考“否定放在哪”:\n“我认为……不”说 I don't think …;all … not 是“并非都”。" },
+          { "type": "sentence", "en": "I **don't think** the bus will come on time.", "zh": "我觉得公交车不会准时来。(否定放在 think 上)" },
+          { "type": "chips", "title": "本身就带否定的词", "items": [
+            { "en": "never" }, { "en": "hardly" }, { "en": "seldom" }, { "en": "few" }, { "en": "little" }, { "en": "nobody" }, { "en": "nothing" }, { "en": "neither" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "部分否定和全部否定", "items": [
+            { "en": "**Not all** the students like maths.", "zh": "并不是所有学生都喜欢数学。(部分否定)" },
+            { "en": "**Not everyone** can be a top student.", "zh": "并不是每个人都能当学霸。(部分否定)" },
+            { "en": "**None of** my classmates were late today.", "zh": "今天我们班没有一个人迟到。(全部否定)" },
+            { "en": "**Neither of** my parents can drive.", "zh": "我爸妈都不会开车。(两个都不:全部否定)" }
+          ]},
+          { "type": "hint", "text": "all、both、every 和 not 放一起,是“并非都”;\n要说“都不”,用 none、neither、no one" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "He hardly doesn't eat breakfast.", "right": "He hardly eats breakfast.", "why": "hardly 本身就是否定(几乎不),\n后面不能再加 not。" },
+          { "type": "compare", "title": "否定前移只在“认为”类动词", "items": [
+            { "en": "I don't believe he is lying.", "zh": "think、believe、suppose、expect:否定前移" },
+            { "en": "I hope it won't rain tomorrow.", "zh": "hope 不前移:不说 I don't hope it will rain" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "I ___ we need to worry about it. There's plenty of time.", "options": ["don't think", "think not", "not think", "think don't"], "answer": 0,
+          "explanation": "“我认为……不用”英语习惯把否定放在 think 上 → I don't think …" },
+        { "type": "choice", "prompt": "这句话是什么意思?", "stem": "Not all the students passed the exam.", "options": ["所有学生都没通过", "并不是所有学生都通过了", "所有学生都通过了"], "answer": 1,
+          "explanation": "not all 是部分否定:有人过了,有人没过 → “并不是所有学生都通过了”。" },
+        { "type": "fill", "prompt": "改成更地道的说法", "stem": "I think he isn't at home. → I ___ think he is at home.", "answer": ["don't", "do not"],
+          "explanation": "think 后面的从句要否定时,习惯把否定前移到 think 上 → I don't think he is at home." }
+      ]
+    },
+    {
+      "entryId": 43, "entryTitle": "疑问句 (Interrogative Sentence)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "st-interrogative.gif", "caption": "动图" },
+          { "type": "plain", "text": "否定的问句怎么答?别管中文的“对 / 不对”,\n只看事实:做了就 Yes,没做就 No。" },
+          { "type": "sentence", "en": "—**Didn't you** go to the party? —**No, I didn't.**", "zh": "——你没去聚会吗?——对,我没去。(这里的 No 要翻成“对”)" },
+          { "type": "chips", "title": "事实是什么就答什么", "items": [
+            { "en": "去了 → Yes, I did." }, { "en": "没去 → No, I didn't." }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "反义疑问句的特殊情况", "items": [
+            { "en": "You **seldom** eat junk food, **do you**?", "zh": "你很少吃垃圾食品,对吧?(seldom 是否定词 → 后面用肯定)" },
+            { "en": "**I think** he is right, **isn't he**?", "zh": "我认为他是对的,不是吗?(I think 后,问的是从句)" },
+            { "en": "**Let's** go for a walk, **shall we**?", "zh": "我们去散步,好吗?(Let's → shall we)" },
+            { "en": "**Close** the window, **will you**?", "zh": "把窗户关上,好吗?(祈使句 → will you)" }
+          ]},
+          { "type": "hint", "text": "I am …, aren't I?\nThere is …, isn't there?" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "—You aren't a new student, are you? —Yes, I'm not.", "right": "—You aren't a new student, are you? —No, I'm not.", "why": "Yes 后面只能跟肯定,No 后面只能跟否定;\n不是新生就说 No, I'm not。" },
+          { "type": "compare", "title": "问句放进句子里,不再倒装", "items": [
+            { "en": "Where does he live?", "zh": "直接问:疑问句语序" },
+            { "en": "Do you know where he lives?", "zh": "放进宾语从句:恢复陈述语序" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Nobody knew the answer, ___?", "options": ["did they", "didn't they", "did he", "didn't he"], "answer": 0,
+          "explanation": "nobody 是否定词,后面用肯定;nobody 在反义疑问里用 they 指代 → did they。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "—Isn't Mike in the classroom? —___. He has gone to the library.", "options": ["Yes, he is", "No, he isn't", "Yes, he isn't", "No, he is"], "answer": 1,
+          "explanation": "事实是 Mike 不在教室(去图书馆了)→ No, he isn't.(中文说“对,他不在”)" },
+        { "type": "fill", "prompt": "补全反义疑问句", "stem": "Let's practise speaking English together, ___ we?", "answer": ["shall"],
+          "explanation": "Let's 开头的反义疑问句用 shall we。" }
+      ]
+    },
+    {
+      "entryId": 44, "entryTitle": "祈使句 (Imperative Sentence)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "st-imperative.gif", "caption": "动图" },
+          { "type": "plain", "text": "祈使句 + and / or + 陈述句,是“条件 → 结果”:\nand 是“这样做,就会……”,or 是“不这样做,否则……”。" },
+          { "type": "sentence", "en": "**Practise more, and** your spoken English will improve.", "zh": "多练习,你的英语口语就会进步。(= If you practise more, …)" },
+          { "type": "formula", "parts": ["**祈使句**", "and / or", "陈述句(常用 will)"] }
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "and、or 各管一边", "items": [
+            { "en": "**Wear a coat, or** you'll catch a cold.", "zh": "穿上外套,不然会感冒。(or:否则)" },
+            { "en": "**Give him an inch, and** he'll take a mile.", "zh": "给他一寸,他就要一尺。(and:这样做就会)" },
+            { "en": "**One more try, and** you'll make it.", "zh": "再试一次,你就能成功。(名词短语 + and 也表条件)" },
+            { "en": "**Don't eat too much junk food, or** you'll put on weight.", "zh": "别吃太多垃圾食品,否则会长胖。" }
+          ]},
+          { "type": "hint", "text": "可以改写成 if 句:\nWear a coat, or … = If you don't wear a coat, …" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "Working hard, and you will pass the exam.", "right": "Work hard, and you will pass the exam.", "why": "and 前面是祈使句,要用动词原形;\n用 doing 开头时,后面就不能再有 and。" },
+          { "type": "compare", "title": "有没有 and,前面不一样", "items": [
+            { "en": "Use your head, and you'll find a way.", "zh": "有 and:前面是祈使句,用原形" },
+            { "en": "Using your head, you'll find a way.", "zh": "没有 and:前面是状语,用 doing" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "___ the instructions carefully, and you will know how to use the machine.", "options": ["Read", "Reading", "To read", "If you read"], "answer": 0,
+          "explanation": "后面有 and + 结果,前面是祈使句 → 动词原形 Read。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "Leave right now, ___ you will miss the last bus.", "options": ["and", "or", "but", "so"], "answer": 1,
+          "explanation": "“马上走,否则赶不上末班车” → or。" },
+        { "type": "fill", "prompt": "填入一个词", "stem": "___ more careful, and you'll make fewer mistakes.", "answer": ["Be"],
+          "explanation": "and 前面是祈使句,careful 是形容词,前面用动词原形 Be。" }
+      ]
+    },
+    {
+      "entryId": 45, "entryTitle": "感叹句 (Exclamatory Sentence)", "stage": "senior", "title": "",
+      "screens": [
+        { "blocks": [
+          { "type": "media", "media": "st-exclamatory.gif", "caption": "动图" },
+          { "type": "plain", "text": "What 还是 How,看紧跟着的中心词:\n名词(包括不可数、复数)用 What,形容词 / 副词用 How。" },
+          { "type": "sentence", "en": "**What fine weather** we're having today!", "zh": "今天天气真好啊!(weather 不可数,不加 a)" },
+          { "type": "chips", "title": "What 后面的三种名词", "items": [
+            { "en": "What a / an + adj. + 单数名词" }, { "en": "What + adj. + 复数名词" }, { "en": "What + adj. + 不可数名词" }
+          ]}
+        ]},
+        { "blocks": [
+          { "type": "examples", "title": "容易混的几种", "items": [
+            { "en": "**What** heavy traffic there is this morning!", "zh": "今天早上路上真堵啊!(traffic 不可数)" },
+            { "en": "**What** beautiful photos you took!", "zh": "你拍的照片真漂亮!(复数,不加 a)" },
+            { "en": "**How** exciting a match it was!", "zh": "那场比赛真精彩啊!(How + 形容词 + a + 名词)" },
+            { "en": "**How much** progress you have made!", "zh": "你进步真大啊!(much 修饰不可数的 progress)" }
+          ]},
+          { "type": "hint", "text": "How + 形容词 + a + 名词 = What + a + 形容词 + 名词\nHow exciting a match = What an exciting match" }
+        ]},
+        { "blocks": [
+          { "type": "mistake", "title": "容易错", "wrong": "What a fine weather it is!", "right": "What fine weather it is!", "why": "weather 是不可数名词,前面不能加 a;\nadvice、news、progress、fun 也一样。" },
+          { "type": "examples", "title": "其他表感叹的说法", "items": [
+            { "en": "**Here comes** the bus!", "zh": "车来了!(here / there 开头,名词主语放后面)" },
+            { "en": "**There goes** the bell!", "zh": "铃响了!" },
+            { "en": "**Here it comes**!", "zh": "它来了!(主语是代词时不倒装)" },
+            { "en": "**Isn't it** a lovely day!", "zh": "天气多好啊!(用否定疑问的形式表感叹)" }
+          ]}
+        ]}
+      ],
+      "questions": [
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "___ fun we had at the summer camp!", "options": ["What a", "What", "How", "How a"], "answer": 1,
+          "explanation": "fun 是不可数名词 → What,不加 a。" },
+        { "type": "choice", "prompt": "选出最合适的一项", "stem": "___ clever a boy he is!", "options": ["What", "How", "What a", "How a"], "answer": 1,
+          "explanation": "紧跟着的是形容词 clever,a 在后面 → How + 形容词 + a + 名词。" },
+        { "type": "order", "prompt": "连词成句", "context": "他给了我们多么有用的信息啊!", "options": ["gave", "!", "useful information", "us", "What", "he"], "answer": ["What", "useful information", "he", "gave", "us", "!"],
+          "explanation": "What useful information he gave us! —— information 不可数,用 What 不加 a,后面主谓不倒装。" }
+      ]
+    }
+  ]
+}
