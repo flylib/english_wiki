@@ -27,7 +27,8 @@ english_wiki/
 - `wiki_card` 讲解卡(models/learn.go):知识点 × 学段唯一一张,`screens` 存"屏 → 内容块"JSON(块类型见 `service/card.go`);没卡的学段 App 回落到 Markdown 正文。"没看懂 → 换个更简单的讲法"= 取更低学段里最近的一张卡,不单独存简单版
 - `wiki_question` 练习题:choice / fill / order 三种,`stage` 为空 = 通用;选项和答案按题型存 JSON(`service/question.go`)
 - `wiki_media` 媒体:文件在 `server/static/uploads/年月/`,DB 存相对路径,对外 `/api/v1/media/<path>`(不用登录)。**uploads 目录随仓库提交**(和 go-admin-db.db 一样是内容的一部分)
-- 学员(阶段 3,models/member.go):`wiki_member`(手机号只存哈希 + 打码,小程序存 openid)、`wiki_sms_code`、`wiki_progress`(学完 / 看懂了吗)、`wiki_quiz_attempt`(错题本 = 每题最近一次答错)、`wiki_ask`(AI 提问,按它数每日次数)、`wiki_review`(间隔复习进度:档位、下次复习日期、最近一次复习)。**这些是用户数据,不能跟着 go-admin-db.db 提交**:提交数据库前跑 `make db-clean-members`
+- 学员(阶段 3,models/member.go):`wiki_member`(手机号只存哈希 + 打码,小程序存 openid)、`wiki_sms_code`、`wiki_progress`(学完 / 看懂了吗)、`wiki_quiz_attempt`(错题本 = 每题最近一次答错)、`wiki_ask`(AI 提问,按它数每日次数)、`wiki_review`(间隔复习进度:档位、下次复习日期、最近一次复习)、`wiki_word_progress`(背单词进度,规则同复习)。`wiki_member` 还存学习提醒的开关和时间(以后推送用)**这些是用户数据,不能跟着 go-admin-db.db 提交**:提交数据库前跑 `make db-clean-members`
+- `wiki_word` 单词卡词库(models/word.go):一个词只放在它第一次该学的学段,带音标、词性、释义、例句、主题和朗读(media);内容在 `content/words/words.json`,`content/words/import.py` 导入(先跑 `check_words.py`)
 - seed 数据在 `app/wiki/service/seed_levels.go`、`seed_content.go`(仅空库兜底样例);**内容主库是仓库自带的 go-admin-db.db**(16 时态 + 从句三类等全量内容,经管理后台/API 维护)
 
 ## 启动(根目录 Makefile)
@@ -55,11 +56,12 @@ make deps       # go mod download + Web 的 pnpm install + App 的 npm install(�
 
 ## App / 小程序(app/)
 
-- 页面:`pages/index`(四个标签常驻一页:首页 / 知识地图 / 复习 / 我的,加悬浮底栏和右侧 AI 按钮)、`pages/welcome`(选学段)、`pages/lesson`(讲解页:有讲解卡就分屏 + "看懂了吗",没有就是 Markdown 拆块)、`pages/quiz`(练习 → 反馈 → 小结;`?mode=review` 每日复习、`?mode=wrong` 只练错题)、`pages/login`(手机号验证码 / 小程序微信登录)、`pages/ai`(AI 老师对话,从讲解页进来带知识点)、`pages/agreement`(用户协议 / 隐私政策,开发版草稿)。首次打开或协议改版要先同意(`components/Consent.vue`,版本号 `AGREE_VERSION` 在 store)。
+- 页面:`pages/index`(四个标签常驻一页:首页 / 知识地图 / 复习 / 我的,加悬浮底栏和右侧 AI 按钮)、`pages/welcome`(选学段)、`pages/lesson`(讲解页:有讲解卡就分屏 + "看懂了吗",没有就是 Markdown 拆块)、`pages/quiz`(练习 → 反馈 → 小结;`?mode=review` 每日复习、`?mode=wrong` 只练错题)、`pages/login`(手机号验证码 / 小程序微信登录)、`pages/ai`(AI 老师对话,从讲解页进来带知识点)、`pages/agreement`(用户协议 / 隐私政策,开发版草稿)、`pages/words`(背单词:今日复习 + 新词,词表;`?id=` 看单个词)、`pages/search`(搜知识点和单词)、`pages/share`(学习成就海报:Canvas 2D 画,H5 下载、小程序存相册;首页、讲解页、海报页都接了小程序转发)。首页有搜索框和"今日目标"(学几个知识点、背几个词、做完复习,目标数在"我的"里改);学习提醒的设置会同步到账号,真的推送要正式小程序的订阅消息模板(`WIKI_SUBSCRIBE_TMPL`,构建时注入)。首次打开或协议改版要先同意(`components/Consent.vue`,版本号 `AGREE_VERSION` 在 store)。
 - 学段决定主题:小学 kids 橙、初中/高中 teen 蓝、大学/研究生 pro 青绿。色板在 `src/app.scss` 的 `.theme-*`,JS 里用的在 `src/theme/index.ts`,两边一起改。
 - 不登录也能学:学段、学完的知识点、最近在学、错题本(`wiki.wrong`)、"看懂了吗"(`wiki.feedback`)先存在本机(`src/store/index.ts`,键 `wiki.*`)。登录后每次记录顺手上报;启动和登录时调 `POST /app/progress/merge` 把本机整体合并进账号再拉回(合并可重复:学完取早、看懂了吗取晚、学段和最近在学以本机为准)。退出登录清本机;令牌过期只丢令牌、跳登录页。
 - 讲解和知识地图有本机缓存(`utils/cache.ts`):先显示缓存再刷新,没网时缓存兜底。
 - 复习(阶段 4,"复习"标签页 `tabs/ReviewTab.vue`):学完的知识点在第 1、3、7、15、30 天回来,答对推一档、答错从第 1 天重来、过完最后一档算掌握(规则只在 `utils/review.ts`,后端只存结果)。进度存本机 `wiki.review`,学完没复习过的没有记录、按学完时间推出第一次复习;登录后上报 `POST /app/review`,合并时取最近一次复习的那份。每日复习 = 到期知识点各抽一道题(知识地图的 `quizCount` > 0 的)+ 今天之前错的错题;没题的知识点在复习页直接点"记得 / 忘了"。题从 `GET /app/review/pack?stage=&entries=&wrong=` 一次取(不用登录)。
+- 背单词和知识点复习用同一套间隔规则(`store.words`,键 `wiki.words`;新词认识 → 3 天后、不认识 → 明天),`GET /app/words?stage=&lower=1` 取词,登录后 `POST /app/words/progress` 上报、合并时取最近一次。搜索 `GET /app/search?q=&stage=`(`service/search.go`:标题 > 分类名 > 导读 > 正文打分,当前学段的同分靠前,带正文片段;单词按拼写和释义)。
 - 数据接口是后端 `/api/v1/app/*`(`server/app/wiki/router/app.go` 挂在 routerNoCheckRole)。读内容不用登录;学员接口(`/me`、`/progress*`、`/quiz/attempt`、`/ask*`)挂 `apis.MemberAuth`,用**学员令牌**(HS256,密钥 `WIKI_MEMBER_SECRET`,和后台管理员的 jwt 分开,互不通用),失败返回 code 401:
   - `GET /app/stages` 五个学段及 CEFR 区间(年级来自 `wiki_level` 的 grade 体系,启动时补了"研究生"档 GRAD)
   - `GET /app/map?stage=` 知识地图:章 → 知识点;直接挂在章上的条目是该章总览(intro)
@@ -79,7 +81,7 @@ make deps       # go mod download + Web 的 pnpm install + App 的 npm install(�
 - **arco cascader** 默认只回传**叶子值**(非路径数组),reader 里 cefrRange 已兼容两种形态。
 - 新增接口照 `app/wiki/router/wiki.go` 注册;模块经 `cmd/api/wiki.go` 挂进 AppRouters;写操作在 API 内部校验超管(`user.GetRoleName(c) == "admin"`)。
 - 后端端口改动要同步三处:`server/config/settings.sqlite.yml`、`web/vite.config.js` 代理、`app/config/index.ts`(H5 代理和小程序的 API_BASE)。
-- 讲解卡内容的来源在 `content/`,按批次一个目录:`present-perfect/`(样板间,五个学段)、`tenses/`(第五章动词时态)、`clauses-nonfinite/`(第七章从句 + 第六章非谓语)、`word-class/`(第一章词类)、`sentence-elements/`(第二章句子成分)、`sentence-patterns/`(第三章句型 + 第四章句子种类)、`phonics-vocab/`(预备篇语音 + 附录词汇)。初中、高中两个学段的知识地图已全部有讲解卡。每个目录:`cards.json` 写卡和题,`make_media.py` 画动图(PIL),`import.py` 走后台接口导入(`python3 content/<批次>/import.py <素材目录> [--dry]`),可重复跑。公共部分在 `content/_lib/kit.py`:例句朗读(macOS `say`,按句子哈希命名,cards.json 里不用写 audio)、导入(按 entryId 核对标题、同名媒体复用、题目没变就不动)。写完卡先跑 `python3 content/_lib/check_cards.py content/<批次> [--media <批次>/media.json]`(块字段、加粗位置、formula 误用、题目答案等前几批踩过的坑)。
+- 讲解卡内容的来源在 `content/`,按批次一个目录:`present-perfect/`(样板间,五个学段)、`tenses/`(第五章动词时态)、`clauses-nonfinite/`(第七章从句 + 第六章非谓语)、`word-class/`(第一章词类)、`sentence-elements/`(第二章句子成分)、`sentence-patterns/`(第三章句型 + 第四章句子种类)、`phonics-vocab/`(预备篇语音 + 附录词汇)、`stage-primary-a/b`、`stage-college-a/b`、`stage-graduate`(小学、大学、研究生)。**五个学段的知识地图全部有讲解卡**(222 张、666 道题)。写卡看 `content/_lib/WRITING_GUIDE.md`(格式、硬规则、各学段语气)。每个目录:`cards.json` 写卡和题,`make_media.py` 画动图(PIL),`import.py` 走后台接口导入(`python3 content/<批次>/import.py <素材目录> [--dry]`),可重复跑。公共部分在 `content/_lib/kit.py`:例句朗读(macOS `say`,按句子哈希命名,cards.json 里不用写 audio)、导入(按 entryId 核对标题、同名媒体复用、题目没变就不动)。写完卡先跑 `python3 content/_lib/check_cards.py content/<批次> [--media <批次>/media.json]`(块字段、加粗位置、formula 误用、题目答案等前几批踩过的坑)。
   - 动图模板:`tenses/` 是时间轴,`clauses-nonfinite/` 是"句子积木"(从句 / 非谓语掉进空位、弧线指向修饰的词),`_lib/highlight.py` 是"高亮句子"(按顺序给词或成分上色、标名字,词类和句子成分用;句子成分配色固定在 `ROLE`)。**首帧要能看懂**(慢网、只显示首帧时不能是空的)。音标:积木和标签里的英文 / 音标用 Helvetica Neue 粗体(细体和苹方缺部分 IPA 字符),highlight 的标签会按字切字体。语音卡的朗读句(sentence / examples 的 en)不能写音标,音标放 zh;同形异读词(present / record)别指望 TTS 读出重音区别。媒体按文件名复用,改了已上传的图要么换文件名,要么覆盖 `server/static/uploads/` 里那个文件并更新 `wiki_media.size`
   - 后台删题是软删除;`present-perfect/import.py` 还是先删后建,跑完会留已删的旧题,提交前清:`sqlite3 server/go-admin-db.db "delete from wiki_question where deleted_at is not null"`
   - 讲解卡块的约定:`formula` 各段之间会自动显示"+",只用来写"主语 + 关键部分 + 后面跟什么";并列的几种说法用 `chips`。`**加粗**` 只在 sentence、examples 的英文和 formula 里生效

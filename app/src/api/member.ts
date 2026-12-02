@@ -24,6 +24,7 @@ export interface Snapshot {
   wrong: Record<string, WrongItem>
   last: LastItem | null
   review: Record<string, ReviewItem>
+  words: Record<string, ReviewItem>
 }
 
 export interface LocalState {
@@ -33,6 +34,7 @@ export interface LocalState {
   wrong: Record<string, WrongItem>
   last: LastItem | null
   review: Record<string, ReviewItem>
+  words: Record<string, ReviewItem>
 }
 
 export interface LoginResp { token: string; expire: number; member: Member }
@@ -48,7 +50,7 @@ export const loginByWeapp = (code: string, mockId: string) =>
 
 export const fetchMe = () => request<Snapshot>('GET', '/api/v1/app/me', { auth: true })
 
-export const updateMe = (data: { nickname?: string; stage?: string }) =>
+export const updateMe = (data: { nickname?: string; stage?: string; remind?: { on: boolean; time: string } }) =>
   request<null>('PUT', '/api/v1/app/me', { data, auth: true })
 
 export const mergeLocal = (local: LocalState) =>
@@ -59,6 +61,9 @@ export const postProgress = (data: { entryId: number; learned?: boolean; feedbac
 
 export const postReview = (entryId: number, r: ReviewItem) =>
   request<null>('POST', '/api/v1/app/review', { data: { entryId, ...r }, auth: true })
+
+export const postWordProgress = (wordId: number, r: ReviewItem) =>
+  request<null>('POST', '/api/v1/app/words/progress', { data: { wordId, ...r }, auth: true })
 
 export const clearProgress = () => request<null>('DELETE', '/api/v1/app/progress', { auth: true })
 

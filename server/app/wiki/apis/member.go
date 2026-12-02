@@ -157,6 +157,10 @@ func (e Member) UpdateMe(c *gin.Context) {
 	var req struct {
 		Nickname string `json:"nickname"`
 		Stage    string `json:"stage"`
+		Remind   *struct {
+			On   bool   `json:"on"`
+			Time string `json:"time"`
+		} `json:"remind"`
 	}
 	if err := c.ShouldBindJSON(&req); err != nil {
 		e.Error(422, err, "参数错误")
@@ -170,6 +174,12 @@ func (e Member) UpdateMe(c *gin.Context) {
 	if err := service.UpdateMember(db, memberId(c), req.Nickname, req.Stage); err != nil {
 		e.fail(err, "保存失败")
 		return
+	}
+	if req.Remind != nil {
+		if err := service.UpdateRemind(db, memberId(c), req.Remind.On, req.Remind.Time); err != nil {
+			e.fail(err, "保存失败")
+			return
+		}
 	}
 	e.OK(nil, "已保存")
 }

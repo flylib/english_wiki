@@ -92,7 +92,7 @@ def import_cards(batch_dir, media_dir, base='http://localhost:739', dry=False):
     cards = load_cards(batch_dir)
     api = Api(base)
     api.login()
-    have = {m['name']: m['id'] for m in api.call('GET', '/wiki/media?pageSize=2000')['data']['list']}
+    have = {m['name']: m['id'] for m in api.call('GET', '/wiki/media?pageSize=5000')['data']['list']}
 
     def media_id(name):
         if name not in have:

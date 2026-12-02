@@ -1,0 +1,3037 @@
+{
+  "cards": [
+    {
+      "entryId": 11,
+      "entryTitle": "现在完成进行时 (Present Perfect Continuous)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-present-perfect-continuous.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "面试、邮件里说“一直在做、现在还在做”:\n强调过程和时长,常带 for / since。"
+            },
+            {
+              "type": "sentence",
+              "en": "I **have been working** on this project since March.",
+              "zh": "这个项目我从三月起一直在做。(面试介绍经历)"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "**have / has been**",
+                "动词-ing",
+                "for / since …"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "职场 / 邮件常用",
+              "items": [
+                {
+                  "en": "I **have been trying** to reach you all morning.",
+                  "zh": "我一上午都在联系你。"
+                },
+                {
+                  "en": "We **have been discussing** your proposal this week.",
+                  "zh": "这周我们一直在讨论你的方案。"
+                },
+                {
+                  "en": "How long **have** you **been learning** Spanish?",
+                  "zh": "你学西班牙语多久了?"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "说结果 vs 说过程",
+              "items": [
+                {
+                  "en": "I have read fifty pages of the report.",
+                  "zh": "读了 50 页 —— 说成果"
+                },
+                {
+                  "en": "I have been reading the report all afternoon.",
+                  "zh": "读了一下午 —— 说过程,可能还没读完"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "I am studying English for ten years.",
+              "right": "I have been studying English for ten years.",
+              "why": "中文“我学英语十年了”看不出时态;\n带 for + 时间段、一直说到现在,要用完成进行时。"
+            },
+            {
+              "type": "chips",
+              "title": "四六级写作好用",
+              "items": [
+                {
+                  "en": "has been rising steadily"
+                },
+                {
+                  "en": "has been growing rapidly"
+                },
+                {
+                  "en": "have been calling for"
+                },
+                {
+                  "en": "have been working on"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "— You look exhausted.\n— I ___ my thesis since six this morning.",
+          "options": [
+            "have been revising",
+            "revised",
+            "am revising",
+            "had revised"
+          ],
+          "answer": 0,
+          "explanation": "since six this morning 从早上六点一直到现在,还在改,用 have been revising。"
+        },
+        {
+          "type": "fill",
+          "prompt": "四级作文常见句,用括号里的词填空",
+          "stem": "The number of college graduates ___ (rise) steadily over the past decade.",
+          "answer": [
+            "has been rising",
+            "'s been rising",
+            "has risen",
+            "'s risen"
+          ],
+          "explanation": "over the past decade 说到现在的趋势,用 has been rising 强调还在涨(has risen 也对)。the number of 作主语,谓语用单数 has。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "我一直在找一份市场营销方面的实习。",
+          "options": [
+            "in marketing",
+            "an internship",
+            "I",
+            ".",
+            "have been looking for"
+          ],
+          "answer": [
+            "I",
+            "have been looking for",
+            "an internship",
+            "in marketing",
+            "."
+          ],
+          "explanation": "I have been looking for an internship in marketing. —— 从过去一直找到现在,还没找到。"
+        }
+      ]
+    },
+    {
+      "entryId": 6,
+      "entryTitle": "过去进行时 (Past Continuous)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-past-progressive.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "讲经历时给故事搭背景:那一刻正在做什么。\n邮件里 I was wondering if … 是最客气的请求开头。"
+            },
+            {
+              "type": "sentence",
+              "en": "I **was interning** at a bank when I got the offer.",
+              "zh": "我在银行实习的时候拿到了录用通知。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "**was / were**",
+                "动词-ing"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "邮件里的客气说法",
+              "items": [
+                {
+                  "en": "I **was wondering** if you could give me some feedback.",
+                  "zh": "不知您能否给我一些反馈。"
+                },
+                {
+                  "en": "I **was hoping** to schedule a meeting next week.",
+                  "zh": "我想约下周开个会。"
+                },
+                {
+                  "en": "We **were** just **talking** about you!",
+                  "zh": "我们刚才还在聊你呢!"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "was wondering / was hoping 不是在说过去,\n而是把语气往后退一步,不强求,比 I want … 客气得多。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "When I was hearing the news, I was very surprised.",
+              "right": "When I heard the news, I was very surprised.",
+              "why": "hear 是一下子的动作,不用进行时;\n进行时留给“持续的背景”。"
+            },
+            {
+              "type": "chips",
+              "title": "四六级记叙好用",
+              "items": [
+                {
+                  "en": "While I was doing a part-time job, …"
+                },
+                {
+                  "en": "As I was walking across the campus, …"
+                },
+                {
+                  "en": "At that moment, …"
+                },
+                {
+                  "en": "all of a sudden"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "— Why weren't you at the ten o'clock meeting?\n— Sorry, at that time I ___ a client at the airport.",
+          "options": [
+            "was meeting",
+            "have met",
+            "had met",
+            "will meet"
+          ],
+          "answer": 0,
+          "explanation": "at that time 指过去那一刻正在做的事,用过去进行时 was meeting。"
+        },
+        {
+          "type": "choice",
+          "prompt": "写邮件请教授写推荐信,哪句最得体?",
+          "context": "你想请导师帮你写一封推荐信。",
+          "options": [
+            "I was wondering if you could write me a recommendation letter.",
+            "I want you to write me a recommendation letter.",
+            "You must write me a recommendation letter."
+          ],
+          "answer": 0,
+          "explanation": "I was wondering if you could … 语气委婉,是请求别人帮忙的标准说法;后两句像在下命令。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "While I ___ (prepare) for the CET-6, I came across many useful phrases.",
+          "answer": [
+            "was preparing"
+          ],
+          "explanation": "while 后面是持续的背景动作,用过去进行时 was preparing。"
+        }
+      ]
+    },
+    {
+      "entryId": 7,
+      "entryTitle": "过去完成时 (Past Perfect)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-past-perfect.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "讲过去的事时,更早发生的那件用 had done。\n作文讲经历、翻译“那时已经…”都离不开它。"
+            },
+            {
+              "type": "sentence",
+              "en": "By the time I graduated, I **had completed** three internships.",
+              "zh": "毕业的时候,我已经做过三份实习了。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "**had**",
+                "过去分词"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "写作 / 职场常用",
+              "items": [
+                {
+                  "en": "I **had** never **given** a speech in English before I entered college.",
+                  "zh": "上大学之前,我从没用英语演讲过。"
+                },
+                {
+                  "en": "The meeting **had** already **started** when I logged in.",
+                  "zh": "我登进去的时候,会议已经开始了。"
+                },
+                {
+                  "en": "We **had hoped** to finish the project by May.",
+                  "zh": "我们原本希望五月前做完这个项目。(其实没做完)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "had hoped / had planned / had intended to do\n= 本来想…(但没做成),邮件里解释延误很好用。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "I didn't recognize her because she changed a lot.",
+              "right": "I didn't recognize her because she had changed a lot.",
+              "why": "“变化”发生在“没认出”之前,\n先发生的用 had done,时间线才清楚。"
+            },
+            {
+              "type": "compare",
+              "title": "只有一个过去动作时别滥用",
+              "items": [
+                {
+                  "en": "I finished the report yesterday.",
+                  "zh": "只说一件事 —— 一般过去时就够了"
+                },
+                {
+                  "en": "I had finished the report before the boss asked for it.",
+                  "zh": "两件事,先完成的那件用 had done"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "When I arrived at the interview, I realized I ___ my CV at home.",
+          "options": [
+            "had left",
+            "have left",
+            "was leaving",
+            "would leave"
+          ],
+          "answer": 0,
+          "explanation": "“落在家里”发生在“意识到”之前,是过去的过去,用 had left。"
+        },
+        {
+          "type": "fill",
+          "prompt": "翻译“我上大学之前从没离开过家乡”,用括号里的词填空",
+          "stem": "I ___ (never leave) my hometown before I went to college.",
+          "answer": [
+            "had never left",
+            "'d never left"
+          ],
+          "explanation": "“没离开过”发生在“上大学”之前,用 had never left。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "我原本希望能早点回复你。",
+          "options": [
+            ".",
+            "sooner",
+            "I",
+            "to reply to you",
+            "had hoped"
+          ],
+          "answer": [
+            "I",
+            "had hoped",
+            "to reply to you",
+            "sooner",
+            "."
+          ],
+          "explanation": "I had hoped to reply to you sooner. —— had hoped 表示“本来希望(但没做到)”,邮件道歉常用。"
+        }
+      ]
+    },
+    {
+      "entryId": 14,
+      "entryTitle": "过去完成进行时 (Past Perfect Continuous)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-past-perfect-continuous.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "站在过去某一刻往回看:\n那件事已经持续做了多久,还常用来解释原因。"
+            },
+            {
+              "type": "sentence",
+              "en": "I **had been working** there for two years when I decided to start my own business.",
+              "zh": "在那儿干了两年之后,我决定自己创业。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "**had been**",
+                "动词-ing"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "讲经历、写故事",
+              "items": [
+                {
+                  "en": "She was exhausted because she **had been studying** for the exam all week.",
+                  "zh": "她累坏了,因为她整整一周都在备考。"
+                },
+                {
+                  "en": "The streets were flooded. It **had been pouring** all night.",
+                  "zh": "街上都淹了,前一晚一直在下大雨。"
+                },
+                {
+                  "en": "How long **had** you **been learning** English before you went abroad?",
+                  "zh": "出国之前,你学了多久英语?"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "三个过去时态怎么选",
+              "items": [
+                {
+                  "en": "I was reading when she called.",
+                  "zh": "她打来时我正在读"
+                },
+                {
+                  "en": "I had read the book when she called.",
+                  "zh": "她打来时我已经读完了"
+                },
+                {
+                  "en": "I had been reading for an hour when she called.",
+                  "zh": "她打来时我已经读了一小时(还在读)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "When I joined the team, they worked on the project for six months.",
+              "right": "When I joined the team, they had been working on the project for six months.",
+              "why": "站在“我加入”那一刻往回看,项目已经做了半年,\n要用 had been doing,一般过去时说不出“已经持续”。"
+            },
+            {
+              "type": "chips",
+              "title": "常和它一起出现",
+              "items": [
+                {
+                  "en": "for + 时间段"
+                },
+                {
+                  "en": "since + 过去时间"
+                },
+                {
+                  "en": "by the time …"
+                },
+                {
+                  "en": "when + 一般过去时"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "By the time the manager arrived, the customers ___ for over an hour.",
+          "options": [
+            "had been waiting",
+            "have been waiting",
+            "are waiting",
+            "will wait"
+          ],
+          "answer": 0,
+          "explanation": "by the time + 过去时,站在经理到达那一刻回看:顾客已经等了一个多小时,用 had been waiting。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "Her eyes were red. Clearly she ___ (cry).",
+          "answer": [
+            "had been crying",
+            "'d been crying"
+          ],
+          "explanation": "眼睛红了是“痕迹”,原因是之前一直在哭,用 had been crying。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "我们谈了两个小时才达成协议。",
+          "options": [
+            "had been negotiating",
+            "we reached",
+            "before",
+            "for two hours",
+            ".",
+            "an agreement",
+            "We"
+          ],
+          "answer": [
+            "We",
+            "had been negotiating",
+            "for two hours",
+            "before",
+            "we reached",
+            "an agreement",
+            "."
+          ],
+          "explanation": "We had been negotiating for two hours before we reached an agreement. —— 达成协议之前,谈判已经持续了两小时。"
+        }
+      ]
+    },
+    {
+      "entryId": 13,
+      "entryTitle": "过去将来时 (Past Future)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-past-future.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "站在过去说“当时的将来”:\n转述别人的承诺、说当初的想法,will 都要退一步变成 would。"
+            },
+            {
+              "type": "sentence",
+              "en": "You **said** you **would send** me the contract by Friday.",
+              "zh": "你说过周五前会把合同发给我。(礼貌地提醒)"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "said / thought / promised",
+                "主语",
+                "**would**",
+                "动词原形"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "邮件 / 面试常用",
+              "items": [
+                {
+                  "en": "I **thought** the interview **would be** much harder.",
+                  "zh": "我原以为面试会难得多。"
+                },
+                {
+                  "en": "I **was going to** call you, but my phone died.",
+                  "zh": "我本来要给你打电话的,结果手机没电了。"
+                },
+                {
+                  "en": "The professor **promised** that she **would reply** within a week.",
+                  "zh": "教授答应一周内回复。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "was / were going to do 常带“本来要…(但没做成)”,\n解释没办成的事很自然。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "I never thought I will pass the CET-6 on my first try.",
+              "right": "I never thought I would pass the CET-6 on my first try.",
+              "why": "主句 thought 是过去时,从句里的“将来”要退成 would;\n中文没有这层变化,最容易写漏。"
+            },
+            {
+              "type": "chips",
+              "title": "常和它搭配的动词",
+              "items": [
+                {
+                  "en": "said"
+                },
+                {
+                  "en": "promised"
+                },
+                {
+                  "en": "thought"
+                },
+                {
+                  "en": "expected"
+                },
+                {
+                  "en": "hoped"
+                },
+                {
+                  "en": "knew"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The company announced that it ___ 500 new employees the following year.",
+          "options": [
+            "would hire",
+            "will hire",
+            "hires",
+            "has hired"
+          ],
+          "answer": 0,
+          "explanation": "announced 是过去时,the following year 是站在过去说的“第二年”,用 would hire。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "I was told that the results ___ (release) in two weeks.",
+          "answer": [
+            "would be released"
+          ],
+          "explanation": "was told 是过去时,结果“被公布”是当时的将来,且是被动:would be released。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "我本来要提交申请的,但是错过了截止日期。",
+          "options": [
+            "I missed",
+            "the deadline",
+            "submit my application",
+            "but",
+            ".",
+            "I",
+            ",",
+            "was going to"
+          ],
+          "answer": [
+            "I",
+            "was going to",
+            "submit my application",
+            ",",
+            "but",
+            "I missed",
+            "the deadline",
+            "."
+          ],
+          "explanation": "I was going to submit my application, but I missed the deadline. —— was going to 表示原本的打算没实现。"
+        }
+      ]
+    },
+    {
+      "entryId": 16,
+      "entryTitle": "过去将来进行时 (Past Future Continuous)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-past-future-continuous.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "就是 will be doing 的“过去版”:\n转述“到时候会正在做”,多见于阅读和叙事,读懂最重要。"
+            },
+            {
+              "type": "sentence",
+              "en": "My manager **said** she **would be traveling** the following week.",
+              "zh": "经理说她接下来那一周都在出差。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "**would be**",
+                "动词-ing"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "compare",
+              "title": "先想原话,再退一步",
+              "items": [
+                {
+                  "en": "\"I will be working late tonight,\" he said.",
+                  "zh": "原话:will be doing"
+                },
+                {
+                  "en": "He said he would be working late that night.",
+                  "zh": "转述:would be doing"
+                }
+              ]
+            },
+            {
+              "type": "examples",
+              "title": "阅读里常见",
+              "items": [
+                {
+                  "en": "I knew the professor **would be teaching** at that time, so I emailed her instead.",
+                  "zh": "我知道那时教授在上课,就改发了邮件。"
+                },
+                {
+                  "en": "She imagined that in ten years she **would be running** her own company.",
+                  "zh": "她想象十年后自己正经营着自己的公司。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "He told us he will be attending a conference the next day.",
+              "right": "He told us he would be attending a conference the next day.",
+              "why": "told 是过去时,the next day 也是转述时的说法;\nwill be doing 要跟着退成 would be doing。"
+            },
+            {
+              "type": "chips",
+              "title": "常见搭配",
+              "items": [
+                {
+                  "en": "said, told sb."
+                },
+                {
+                  "en": "knew"
+                },
+                {
+                  "en": "imagined"
+                },
+                {
+                  "en": "the next day"
+                },
+                {
+                  "en": "that evening"
+                },
+                {
+                  "en": "the following week"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "He promised that he ___ for us at the station when we arrived.",
+          "options": [
+            "would be waiting",
+            "will be waiting",
+            "is waiting",
+            "has been waiting"
+          ],
+          "answer": 0,
+          "explanation": "promised 是过去时,“我们到的时候他正在等”是当时的将来进行,用 would be waiting。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "I knew that at nine the next morning I ___ (sit) in the exam hall.",
+          "answer": [
+            "would be sitting",
+            "'d be sitting"
+          ],
+          "explanation": "站在过去说“第二天九点那一刻正坐在考场里”,用 would be sitting。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "他说他第二天下午会在图书馆学习。",
+          "options": [
+            "would be studying",
+            "He",
+            ".",
+            "he",
+            "said",
+            "in the library the next afternoon"
+          ],
+          "answer": [
+            "He",
+            "said",
+            "he",
+            "would be studying",
+            "in the library the next afternoon",
+            "."
+          ],
+          "explanation": "He said he would be studying in the library the next afternoon. —— 原话是 will be studying,转述退成 would be studying。"
+        }
+      ]
+    },
+    {
+      "entryId": 17,
+      "entryTitle": "过去将来完成时 (Past Future Perfect)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-past-future-perfect.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "would have done 有两个身份:\n转述“到那时会已经完成”;更常见的是“本来会…(但没有)”。"
+            },
+            {
+              "type": "sentence",
+              "en": "I **would have replied** sooner, but I was on a business trip.",
+              "zh": "我本该早点回复的,但当时在出差。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "**would have**",
+                "过去分词"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "两种用法",
+              "items": [
+                {
+                  "en": "He said that by June he **would have finished** his thesis.",
+                  "zh": "他说到六月他就会写完论文。(转述)"
+                },
+                {
+                  "en": "Without your help, I **would** never **have passed** the interview.",
+                  "zh": "没有你的帮助,我不可能通过面试。(虚拟)"
+                },
+                {
+                  "en": "It **would have been** better to book the tickets earlier.",
+                  "zh": "要是早点订票就好了。(虚拟)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "考试里见到 would have done,十有八九是虚拟:\n说过去“本来会…”,事实正好相反。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "If I would have known, I would have told you.",
+              "right": "If I had known, I would have told you.",
+              "why": "if 从句里不用 would,要写 had done;\nwould have done 只放在主句。"
+            },
+            {
+              "type": "chips",
+              "title": "邮件 / 口语好用",
+              "items": [
+                {
+                  "en": "I would have called, but …"
+                },
+                {
+                  "en": "Without …, I would never have …"
+                },
+                {
+                  "en": "Otherwise, I would have …"
+                },
+                {
+                  "en": "It would have been better to …"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "We ___ the deadline if the server hadn't crashed.",
+          "options": [
+            "would have met",
+            "would meet",
+            "had met",
+            "will have met"
+          ],
+          "answer": 0,
+          "explanation": "if 从句是 hadn't crashed(和过去事实相反),主句用 would have done:would have met。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "He said that by the end of the semester he ___ (read) all the required books.",
+          "answer": [
+            "would have read",
+            "'d have read"
+          ],
+          "explanation": "said 是过去时,by the end of the semester 是当时的将来某点,站在那儿看“已读完”:would have read。"
+        },
+        {
+          "type": "choice",
+          "prompt": "这句话是什么意思?",
+          "context": "I would have come to your party, but I had to work.",
+          "options": [
+            "我去了你的聚会。",
+            "我本来想去,但没去成。",
+            "我下次会去你的聚会。"
+          ],
+          "answer": 1,
+          "explanation": "would have come = 本来会来(实际没来),but 后面说明原因。"
+        }
+      ]
+    },
+    {
+      "entryId": 12,
+      "entryTitle": "将来进行时 (Future Continuous)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-future-progressive.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "说“将来某一刻正在做”;\n更常用来客气地问安排、说明自己的行程,自动回复邮件全靠它。"
+            },
+            {
+              "type": "sentence",
+              "en": "I **will be traveling** with limited access to email until June 10.",
+              "zh": "6 月 10 日前我在出差,查看邮件不方便。(自动回复)"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "**will be**",
+                "动词-ing"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "面试 / 职场常用",
+              "items": [
+                {
+                  "en": "This time next month, I **will be working** as an intern in Shenzhen.",
+                  "zh": "下个月这个时候,我就在深圳实习了。"
+                },
+                {
+                  "en": "**Will** you **be attending** the conference next week?",
+                  "zh": "你下周会参加会议吗?"
+                },
+                {
+                  "en": "Our team **will be presenting** the results at the meeting.",
+                  "zh": "我们团队会在会上展示结果。"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "问安排 vs 提要求",
+              "items": [
+                {
+                  "en": "Will you be joining us for dinner?",
+                  "zh": "只是问你的安排,不给压力"
+                },
+                {
+                  "en": "Will you join us for dinner?",
+                  "zh": "更像邀请,对方得表态"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Tomorrow this time, I will be taking the CET-4.",
+              "right": "This time tomorrow, I will be taking the CET-4.",
+              "why": "中文说“明天这个时候”,英语要倒过来说 this time tomorrow;\n“那一刻正在考试”用 will be doing。"
+            },
+            {
+              "type": "chips",
+              "title": "常用时间说法",
+              "items": [
+                {
+                  "en": "this time tomorrow"
+                },
+                {
+                  "en": "this time next week"
+                },
+                {
+                  "en": "at 10 a.m. tomorrow"
+                },
+                {
+                  "en": "when you arrive"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Please don't call me between 2 and 4 this afternoon. I ___ a training session.",
+          "options": [
+            "will be attending",
+            "attended",
+            "have attended",
+            "had attended"
+          ],
+          "answer": 0,
+          "explanation": "下午两点到四点那段时间正在参加培训,是将来某段时间正在进行,用 will be attending。"
+        },
+        {
+          "type": "choice",
+          "prompt": "想客气地问同事今晚用不用会议室,哪句最合适?",
+          "context": "你想晚上借用会议室,先问问同事。",
+          "options": [
+            "Will you be using the meeting room tonight?",
+            "You will use the meeting room tonight.",
+            "Do you use the meeting room tonight?"
+          ],
+          "answer": 0,
+          "explanation": "Will you be doing …? 只是问对方的安排,语气委婉;第二句是陈述,第三句时态不对。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "This time next year, I ___ (do) my master's degree in Hong Kong.",
+          "answer": [
+            "will be doing",
+            "'ll be doing"
+          ],
+          "explanation": "this time next year 是将来某个时刻,那时正在读研,用 will be doing。"
+        }
+      ]
+    },
+    {
+      "entryId": 8,
+      "entryTitle": "将来完成时 (Future Perfect)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-future-perfect.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "站在将来某个点往回看:到那时已经完成了。\n几乎总和 by + 将来时间 一起出现,作文写预测很好用。"
+            },
+            {
+              "type": "sentence",
+              "en": "By the end of this year, I **will have finished** my internship.",
+              "zh": "到今年年底,我就结束实习了。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "**will have**",
+                "过去分词",
+                "by + 将来时间"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "写作 / 工作常用",
+              "items": [
+                {
+                  "en": "By 2035, electric cars **will have become** mainstream in China.",
+                  "zh": "到 2035 年,电动车将在中国成为主流。"
+                },
+                {
+                  "en": "By the time you read this email, I **will have left** for the airport.",
+                  "zh": "你读到这封邮件时,我已经出发去机场了。"
+                },
+                {
+                  "en": "All the applications **will have been reviewed** by Friday.",
+                  "zh": "周五前所有申请都会审完。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "by the time 后面的从句用一般现在时:\nBy the time you arrive(不是 will arrive), we will have …"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Next year I will work here for three years.",
+              "right": "By next year, I will have worked here for three years.",
+              "why": "“到…为止已经满…”要用 will have done,\n还要用 by 点出截止的时间点。"
+            },
+            {
+              "type": "chips",
+              "title": "作文写预测好用",
+              "items": [
+                {
+                  "en": "By 2030, …"
+                },
+                {
+                  "en": "By the end of this century, …"
+                },
+                {
+                  "en": "will have doubled"
+                },
+                {
+                  "en": "will have been replaced by"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "By the time we graduate, we ___ English for over fifteen years.",
+          "options": [
+            "will have learned",
+            "have learned",
+            "had learned",
+            "learn"
+          ],
+          "answer": 0,
+          "explanation": "by the time we graduate 是将来的时间点,到那时“学了十五年多”已经完成,用 will have learned。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "By the time the manager ___ (return), we will have finished the report.",
+          "answer": [
+            "returns"
+          ],
+          "explanation": "by the time 引导的从句用一般现在时表示将来,主语是第三人称单数:returns。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "到下周五,我们就完成这个项目了。",
+          "options": [
+            "will have completed",
+            "the project",
+            ",",
+            ".",
+            "By next Friday",
+            "we"
+          ],
+          "answer": [
+            "By next Friday",
+            ",",
+            "we",
+            "will have completed",
+            "the project",
+            "."
+          ],
+          "explanation": "By next Friday, we will have completed the project. —— by + 将来时间,配 will have done。"
+        }
+      ]
+    },
+    {
+      "entryId": 47,
+      "entryTitle": "不定式 (Infinitive)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "nonfinite-infinitive.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "四六级作文里最“百搭”的零件:\n表目的、在 It is … 后面当真正的主语,一个 to do 让句子更紧凑。"
+            },
+            {
+              "type": "sentence",
+              "en": "It is **essential for college students to develop** practical skills.",
+              "zh": "大学生培养实践能力至关重要。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "It is + 形容词",
+                "for sb.",
+                "**to do** sth."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "作文、邮件常用",
+              "items": [
+                {
+                  "en": "**To improve** my spoken English, I joined the debate club.",
+                  "zh": "为了提高口语,我加入了辩论社。"
+                },
+                {
+                  "en": "I'm writing **to apply for** the summer internship.",
+                  "zh": "我写信是为了申请暑期实习。"
+                },
+                {
+                  "en": "The government has taken measures **to reduce** air pollution.",
+                  "zh": "政府已经采取措施减少空气污染。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "I'm writing to … 是四六级书信作文的万能开头,\n一句话说清写信的目的。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "I went to the library for borrowing some books.",
+              "right": "I went to the library to borrow some books.",
+              "why": "表达“为了做某事”,英语用 to do;\n“for + doing”是把中文“为了”直译过来的。"
+            },
+            {
+              "type": "chips",
+              "title": "作文开头 / 过渡好用",
+              "items": [
+                {
+                  "en": "To begin with, …"
+                },
+                {
+                  "en": "To be honest, …"
+                },
+                {
+                  "en": "To sum up, …"
+                },
+                {
+                  "en": "To make matters worse, …"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "___ the needs of the job market, many universities have adjusted their courses.",
+          "options": [
+            "To meet",
+            "Meet",
+            "Met",
+            "Being met"
+          ],
+          "answer": 0,
+          "explanation": "“为了满足就业市场的需求”是目的,放句首用不定式 To meet。"
+        },
+        {
+          "type": "fill",
+          "prompt": "书信作文开头,用括号里的词填空",
+          "stem": "Dear Professor Li, I am writing ___ (ask) for your advice on my research plan.",
+          "answer": [
+            "to ask"
+          ],
+          "explanation": "I am writing to do … 说明写信目的,用不定式 to ask。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "对大学生来说,学会管理时间很重要。",
+          "options": [
+            "for college students",
+            "how to manage",
+            "their time",
+            "to learn",
+            "It is important",
+            "."
+          ],
+          "answer": [
+            "It is important",
+            "for college students",
+            "to learn",
+            "how to manage",
+            "their time",
+            "."
+          ],
+          "explanation": "It is important for college students to learn how to manage their time. —— it 作形式主语,真正的主语 to learn … 放后面。"
+        }
+      ]
+    },
+    {
+      "entryId": 48,
+      "entryTitle": "动名词 (Gerund)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "nonfinite-gerund.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "doing 当名词用,说“做某事这件事”。\n大学写作的关键:介词后面一律接 doing,包括那些长得像不定式的 to。"
+            },
+            {
+              "type": "sentence",
+              "en": "I'm **committed to improving** my professional skills.",
+              "zh": "我致力于提升自己的专业能力。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "动词 / 形容词 + 介词",
+                "**doing**",
+                "宾语"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "面试、作文常用",
+              "items": [
+                {
+                  "en": "**Living** on campus helps students become independent.",
+                  "zh": "住校能帮助学生变得独立。(作主语)"
+                },
+                {
+                  "en": "Thank you for **considering** my application.",
+                  "zh": "感谢您考虑我的申请。"
+                },
+                {
+                  "en": "You can save a lot of time by **using** online tools.",
+                  "zh": "用在线工具能省下很多时间。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "这些 to 是介词,后面接 doing:\ncontribute to, be committed to, be devoted to, object to, when it comes to"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "When it comes to choose a job, salary is not everything.",
+              "right": "When it comes to choosing a job, salary is not everything.",
+              "why": "when it comes to 里的 to 是介词,\n后面要接名词或 doing,作文里特别常见。"
+            },
+            {
+              "type": "chips",
+              "title": "只接 doing 的动词",
+              "items": [
+                {
+                  "en": "avoid"
+                },
+                {
+                  "en": "consider"
+                },
+                {
+                  "en": "delay"
+                },
+                {
+                  "en": "admit"
+                },
+                {
+                  "en": "risk"
+                },
+                {
+                  "en": "suggest"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Volunteering in rural schools contributes to ___ the gap in educational resources.",
+          "options": [
+            "narrowing",
+            "narrow",
+            "narrowed",
+            "be narrowed"
+          ],
+          "answer": 0,
+          "explanation": "contribute to 的 to 是介词,后面接动名词 narrowing。"
+        },
+        {
+          "type": "fill",
+          "prompt": "面试问题,用括号里的词填空",
+          "stem": "Would you consider ___ (work) overtime during the busy season?",
+          "answer": [
+            "working"
+          ],
+          "explanation": "consider 后面只接 doing:consider working。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "养成好习惯需要时间。",
+          "options": [
+            "takes",
+            "time",
+            "Developing",
+            ".",
+            "good habits"
+          ],
+          "answer": [
+            "Developing",
+            "good habits",
+            "takes",
+            "time",
+            "."
+          ],
+          "explanation": "Developing good habits takes time. —— 动名词短语作主语,谓语用单数 takes。"
+        }
+      ]
+    },
+    {
+      "entryId": 49,
+      "entryTitle": "现在分词 (Present Participle)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "nonfinite-present-participle.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "把两个短句并成一个长句的利器:\n和句子主语是主动关系,就用 doing,作文句式立刻多样起来。"
+            },
+            {
+              "type": "sentence",
+              "en": "**Facing** fierce competition, many graduates choose to further their studies.",
+              "zh": "面对激烈的竞争,很多毕业生选择继续深造。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "**Doing** 短语,",
+                "主语(做 doing 的人)",
+                "谓语 …"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "作文好用:结果和伴随",
+              "items": [
+                {
+                  "en": "Prices kept rising, **making** life harder for young people.",
+                  "zh": "物价不断上涨,让年轻人的日子更难过。"
+                },
+                {
+                  "en": "The app is widely used, **bringing** convenience to millions of users.",
+                  "zh": "这款应用用的人很多,给数百万用户带来了便利。"
+                },
+                {
+                  "en": "**Generally speaking**, young people adapt to new technology quickly.",
+                  "zh": "一般来说,年轻人适应新技术很快。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "句尾的 , doing 表示结果或伴随,\n比再写一个 and it makes … 更紧凑,阅读里也很常见。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Walking into the campus, the old library caught my eye.",
+              "right": "Walking into the campus, I noticed the old library.",
+              "why": "doing 的逻辑主语必须是句子主语:\n走进校园的是“我”,不是图书馆。"
+            },
+            {
+              "type": "chips",
+              "title": "作文常用开头",
+              "items": [
+                {
+                  "en": "Generally speaking, …"
+                },
+                {
+                  "en": "Judging from …"
+                },
+                {
+                  "en": "Considering …"
+                },
+                {
+                  "en": "Taking … into account, …"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The heavy rain lasted for a week, ___ serious damage to the crops.",
+          "options": [
+            "causing",
+            "caused",
+            "to cause",
+            "having caused"
+          ],
+          "answer": 0,
+          "explanation": "大雨“造成”损失,是前面整件事带来的结果,和主语是主动关系,用 causing。"
+        },
+        {
+          "type": "choice",
+          "prompt": "哪句没有语法错误?",
+          "context": "注意 Looking 的逻辑主语是谁",
+          "options": [
+            "Looking out of the window, I saw the mountains covered with snow.",
+            "Looking out of the window, the mountains were covered with snow.",
+            "Looking out of the window, the snow covered the mountains."
+          ],
+          "answer": 0,
+          "explanation": "往窗外看的是“我”,所以主语必须是 I;另外两句变成了山和雪在看窗外。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "___ (not know) what to say, she just smiled.",
+          "answer": [
+            "Not knowing"
+          ],
+          "explanation": "分词的否定把 not 放在最前面:Not knowing。"
+        }
+      ]
+    },
+    {
+      "entryId": 50,
+      "entryTitle": "过去分词 (Past Participle)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "nonfinite-past-participle.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "done 表示被动或已完成。\n句首放一个 done 短语,作文立刻显得成熟:Compared with、Faced with、Given。"
+            },
+            {
+              "type": "sentence",
+              "en": "**Faced with** rising costs, many students take part-time jobs.",
+              "zh": "面对不断上涨的开销,很多学生去做兼职。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "**Done** 短语,",
+                "主语(承受 done 的人或物)",
+                "谓语 …"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "作文、报告常用",
+              "items": [
+                {
+                  "en": "**Compared with** ten years ago, people now rely more on mobile payment.",
+                  "zh": "和十年前相比,人们现在更依赖移动支付。"
+                },
+                {
+                  "en": "**Given** the limited budget, we decided to cancel the trip.",
+                  "zh": "考虑到预算有限,我们决定取消这次旅行。"
+                },
+                {
+                  "en": "The data **collected** from the survey shows a clear trend.",
+                  "zh": "从调查中收集的数据显示出明显的趋势。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "名词后面的 done 短语 = 被动的定语从句:\nthe data collected = the data that was collected"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Compare with last year, the number of applicants has doubled.",
+              "right": "Compared with last year, the number of applicants has doubled.",
+              "why": "句首表示“与…相比”要用 Compared with,\n少了 -d 就成了祈使句,整句语法就错了。"
+            },
+            {
+              "type": "chips",
+              "title": "句首 done 短语",
+              "items": [
+                {
+                  "en": "Compared with …"
+                },
+                {
+                  "en": "Based on …"
+                },
+                {
+                  "en": "Given …"
+                },
+                {
+                  "en": "Faced with …"
+                },
+                {
+                  "en": "Located in …"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The suggestions ___ at the meeting will be sent to all departments.",
+          "options": [
+            "made",
+            "making",
+            "make",
+            "having made"
+          ],
+          "answer": 0,
+          "explanation": "suggestions 是“被提出的”,被动关系,用过去分词 made 作后置定语。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "___ (give) enough time, we could have done a better job.",
+          "answer": [
+            "Given"
+          ],
+          "explanation": "“如果被给予足够的时间”,we 和 give 是被动关系,用过去分词 Given。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "和城市相比,农村的生活节奏更慢。",
+          "options": [
+            "a slower pace of life",
+            "the countryside",
+            ",",
+            "Compared with",
+            "has",
+            "cities",
+            "."
+          ],
+          "answer": [
+            "Compared with",
+            "cities",
+            ",",
+            "the countryside",
+            "has",
+            "a slower pace of life",
+            "."
+          ],
+          "explanation": "Compared with cities, the countryside has a slower pace of life. —— 农村是“被比较”的一方,用 Compared with。"
+        }
+      ]
+    },
+    {
+      "entryId": 51,
+      "entryTitle": "易混辨析:to do vs doing",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "nonfinite-compare.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "同一个动词,后面跟 to do 还是 doing,意思可能完全不同。\n口诀:to do 指向“还没做”,doing 指向“已经做了、正在做”。"
+            },
+            {
+              "type": "sentence",
+              "en": "We **regret to inform** you that the position has been filled.",
+              "zh": "很遗憾地通知您,该职位已有人选。(拒信的标准开头)"
+            },
+            {
+              "type": "chips",
+              "title": "意思不同的一组",
+              "items": [
+                {
+                  "en": "remember"
+                },
+                {
+                  "en": "forget"
+                },
+                {
+                  "en": "regret"
+                },
+                {
+                  "en": "try"
+                },
+                {
+                  "en": "stop"
+                },
+                {
+                  "en": "go on"
+                },
+                {
+                  "en": "mean"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "职场场景",
+              "items": [
+                {
+                  "en": "I'll never forget **working** with such a great team.",
+                  "zh": "我永远忘不了和这么棒的团队共事。(已经做过)"
+                },
+                {
+                  "en": "Please remember **to attach** your transcript.",
+                  "zh": "请记得附上成绩单。(还没做)"
+                },
+                {
+                  "en": "If the app crashes, try **restarting** your phone.",
+                  "zh": "应用崩了的话,试试重启手机。(试个办法)"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "简历里的 go on",
+              "items": [
+                {
+                  "en": "After graduation, she went on to study law.",
+                  "zh": "毕业后接着去读了法律 —— 换一件新的事"
+                },
+                {
+                  "en": "She went on studying law after she started working.",
+                  "zh": "工作后还继续学法律 —— 同一件事接着做"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "I regret to choose this major.",
+              "right": "I regret choosing this major.",
+              "why": "后悔“已经做过”的事用 regret doing;\nregret to do 是“遗憾地要去做”,多用来通知坏消息。"
+            },
+            {
+              "type": "examples",
+              "title": "need doing 表被动",
+              "items": [
+                {
+                  "en": "The software **needs updating**.",
+                  "zh": "软件需要更新了。(= needs to be updated)"
+                },
+                {
+                  "en": "Your essay **needs proofreading** before you submit it.",
+                  "zh": "你的文章交之前需要校对一下。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "I clearly remember ___ the file to you, but you said you never received it.",
+          "options": [
+            "sending",
+            "to send",
+            "send",
+            "sent"
+          ],
+          "answer": 0,
+          "explanation": "“清楚记得发过”是已经做过的事,remember doing:sending。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "After working as an engineer for five years, he went on ___ his own company.",
+          "options": [
+            "to start",
+            "starting",
+            "start",
+            "started"
+          ],
+          "answer": 0,
+          "explanation": "当了五年工程师之后“接着去”创业,是换一件新的事,go on to do:to start。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "The air conditioner in our dorm doesn't work. It needs ___ (repair).",
+          "answer": [
+            "repairing",
+            "to be repaired"
+          ],
+          "explanation": "主语是物,need doing 表被动:needs repairing = needs to be repaired。"
+        }
+      ]
+    },
+    {
+      "entryId": 22,
+      "entryTitle": "名词性从句 (Noun Clause)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "clause-noun.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "一整句话当名词用:放在主语、宾语、表语、同位语的位置。\n四六级作文的高分句型,很多都是它。"
+            },
+            {
+              "type": "sentence",
+              "en": "**What impressed me most** was the professor's passion for teaching.",
+              "zh": "最让我印象深刻的,是教授对教学的热情。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "**What** + 从句(作主语)",
+                "is / was",
+                "…"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "作文、邮件常用",
+              "items": [
+                {
+                  "en": "**It is widely believed that** reading broadens our horizons.",
+                  "zh": "人们普遍认为,阅读能开阔视野。"
+                },
+                {
+                  "en": "There is no doubt **that** technology has changed the way we work.",
+                  "zh": "毫无疑问,科技改变了我们的工作方式。"
+                },
+                {
+                  "en": "Could you let me know **when the results will be announced**?",
+                  "zh": "能告诉我成绩什么时候公布吗?(陈述语序)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "It is … that … 把长主语挪到句子后面,\n比把一大串 That … 放在句首更地道。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "The reason why I chose this major is because I love computers.",
+              "right": "The reason why I chose this major is that I love computers.",
+              "why": "the reason … is 后面接表语从句,用 that;\nbecause 和 reason 意思重复,是作文高频扣分点。"
+            },
+            {
+              "type": "chips",
+              "title": "作文开头 / 过渡",
+              "items": [
+                {
+                  "en": "It is widely believed that …"
+                },
+                {
+                  "en": "It goes without saying that …"
+                },
+                {
+                  "en": "What matters most is …"
+                },
+                {
+                  "en": "There is no doubt that …"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "___ we need most now is not money but time.",
+          "options": [
+            "What",
+            "That",
+            "Whether",
+            "Which"
+          ],
+          "answer": 0,
+          "explanation": "从句里 need 缺宾语,又要表示“…的东西”,用 What。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Could you tell me ___ the interview will be held online?",
+          "options": [
+            "whether",
+            "what",
+            "that",
+            "which"
+          ],
+          "answer": 0,
+          "explanation": "问“面试是不是线上举行”,表示“是否”,用 whether(也可以用 if)。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用一个词填空",
+          "stem": "There is a growing concern ___ young people spend too much time on their phones.",
+          "answer": [
+            "that"
+          ],
+          "explanation": "从句说明 concern 的具体内容,是同位语从句,that 不作成分、不能省。"
+        }
+      ]
+    },
+    {
+      "entryId": 20,
+      "entryTitle": "定语从句 (Attributive Clause)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "clause-attributive.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "名词后面挂一句话来修饰它。\n大学写作要会三招:those who、介词 + which、句尾的 , which。"
+            },
+            {
+              "type": "sentence",
+              "en": "Students **who take part in** volunteer work often gain valuable experience.",
+              "zh": "参加志愿活动的学生往往能获得宝贵的经验。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "名词(先行词)",
+                "**关系词**",
+                "缺一个成分的句子"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "写作升级",
+              "items": [
+                {
+                  "en": "**Those who** read widely tend to write better.",
+                  "zh": "读书多的人往往写得更好。"
+                },
+                {
+                  "en": "This is the lab **in which** I did my graduation project.",
+                  "zh": "这就是我做毕业设计的实验室。"
+                },
+                {
+                  "en": "Housing prices keep rising, **which** puts pressure on young people.",
+                  "zh": "房价持续上涨,这给年轻人带来了压力。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "句尾的 , which 可以指代前面整件事,\n用它把“原因 + 影响”连成一句,作文显得有逻辑。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "There are many students want to study abroad.",
+              "right": "There are many students who want to study abroad.",
+              "why": "一句话只能有一个谓语:are 已经是谓语,\nwant 前面要加 who,变成修饰 students 的从句。"
+            },
+            {
+              "type": "chips",
+              "title": "介词 + 关系词",
+              "items": [
+                {
+                  "en": "in which"
+                },
+                {
+                  "en": "by which"
+                },
+                {
+                  "en": "through which"
+                },
+                {
+                  "en": "on which"
+                },
+                {
+                  "en": "to whom"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "This is the method by ___ we collected the data.",
+          "options": [
+            "which",
+            "that",
+            "whom",
+            "where"
+          ],
+          "answer": 0,
+          "explanation": "介词 by 后面指物只能用 which,不能用 that。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The library extended its opening hours, ___ was good news for students preparing for exams.",
+          "options": [
+            "which",
+            "that",
+            "what",
+            "it"
+          ],
+          "answer": 0,
+          "explanation": "逗号后面指代前面整件事(图书馆延长开放时间),用非限制性的 which;that 不能跟在逗号后面。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "我永远不会忘记那些帮助过我的老师。",
+          "options": [
+            "the teachers",
+            "I",
+            "who",
+            ".",
+            "will never forget",
+            "helped me"
+          ],
+          "answer": [
+            "I",
+            "will never forget",
+            "the teachers",
+            "who",
+            "helped me",
+            "."
+          ],
+          "explanation": "I will never forget the teachers who helped me. —— who helped me 修饰 the teachers。"
+        }
+      ]
+    },
+    {
+      "entryId": 21,
+      "entryTitle": "状语从句 (Adverbial Clause)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "clause-adverbial.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "给主句补上时间、条件、原因、让步、对比。\n作文里用好 while、as long as、even though,逻辑一下子就清楚了。"
+            },
+            {
+              "type": "sentence",
+              "en": "**While** some people prefer online shopping, others still enjoy going to stores.",
+              "zh": "有些人喜欢网购,而另一些人仍然喜欢逛实体店。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "**连词** + 从句,",
+                "主句"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "邮件、作文常用",
+              "items": [
+                {
+                  "en": "I will send you the materials **as soon as** I receive them.",
+                  "zh": "我一收到材料就发给你。"
+                },
+                {
+                  "en": "**As long as** you prepare well, the interview won't be difficult.",
+                  "zh": "只要准备充分,面试就不难。"
+                },
+                {
+                  "en": "**Even though** the job pays less, it offers more room for growth.",
+                  "zh": "虽然这份工作工资低一些,但成长空间更大。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "时间、条件从句用一般现在时表示将来:\nas soon as I receive(不是 will receive)"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Because the competition is fierce, so we must work harder.",
+              "right": "Because the competition is fierce, we must work harder.",
+              "why": "中文说“因为…所以…”,英语 because 和 so 只能留一个;\nalthough 和 but 也一样。"
+            },
+            {
+              "type": "chips",
+              "title": "作文里的高级连词",
+              "items": [
+                {
+                  "en": "whereas"
+                },
+                {
+                  "en": "provided that"
+                },
+                {
+                  "en": "now that"
+                },
+                {
+                  "en": "in case"
+                },
+                {
+                  "en": "so that"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "You can borrow my notes ___ you return them before the exam.",
+          "options": [
+            "as long as",
+            "unless",
+            "although",
+            "so that"
+          ],
+          "answer": 0,
+          "explanation": "“只要考试前还回来,你就可以借”,表示条件,用 as long as。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "___ he has little work experience, the company decided to hire him.",
+          "options": [
+            "Although",
+            "Because",
+            "Unless",
+            "Since"
+          ],
+          "answer": 0,
+          "explanation": "“工作经验少”和“公司决定录用他”意思相反,是让步关系,用 Although。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "I'll reply to your email as soon as I ___ (get) back to the office.",
+          "answer": [
+            "get"
+          ],
+          "explanation": "as soon as 引导时间状语从句,用一般现在时表示将来:get。"
+        }
+      ]
+    },
+    {
+      "entryId": 66,
+      "entryTitle": "条件句 (Conditional Sentences)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "clause-conditional.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "大学阶段最实用的是两类:\n正式邮件里的客气条件句,和作文里“假如…就…”的虚拟。"
+            },
+            {
+              "type": "sentence",
+              "en": "**I would appreciate it if** you **could** reply at your earliest convenience.",
+              "zh": "如能尽早回复,我将不胜感激。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "**I would appreciate it**",
+                "if you could",
+                "动词原形"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "正式邮件 / 作文",
+              "items": [
+                {
+                  "en": "**Should** you **have** any questions, please feel free to contact me.",
+                  "zh": "如有任何问题,请随时联系我。"
+                },
+                {
+                  "en": "If I **were** in charge of the library, I **would** extend its opening hours.",
+                  "zh": "假如我负责图书馆,我会延长开放时间。"
+                },
+                {
+                  "en": "If I **had known** about the scholarship earlier, I **would have applied** for it.",
+                  "zh": "要是早点知道这个奖学金,我就申请了。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "Should you … / Had I known … 是省掉 if 的倒装,\n比 If you have … 更正式,书信结尾很常用。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "If I would have more time, I would learn a second foreign language.",
+              "right": "If I had more time, I would learn a second foreign language.",
+              "why": "和现在事实相反:if 从句用过去式,主句用 would do;\nwould 不能放进 if 从句。"
+            },
+            {
+              "type": "compare",
+              "title": "真有可能 vs 不太可能",
+              "items": [
+                {
+                  "en": "If I get the offer, I will move to Shenzhen.",
+                  "zh": "觉得很可能拿到"
+                },
+                {
+                  "en": "If I got the offer, I would move to Shenzhen.",
+                  "zh": "觉得不太可能拿到"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "___ you need any further information, please do not hesitate to contact us.",
+          "options": [
+            "Should",
+            "Would",
+            "Had",
+            "Were"
+          ],
+          "answer": 0,
+          "explanation": "Should you need … = If you should need …,省掉 if 的倒装,商务邮件常用。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "If I ___ the lecture yesterday, I would know how to do this assignment now.",
+          "options": [
+            "had attended",
+            "attended",
+            "have attended",
+            "would attend"
+          ],
+          "answer": 0,
+          "explanation": "yesterday 是过去没做的事,now 是现在的结果:混合条件,if 从句用 had done。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "If our university ___ (offer) more evening courses, more students would sign up.",
+          "answer": [
+            "offered",
+            "were to offer"
+          ],
+          "explanation": "主句是 would sign up,和现在事实相反的假设,if 从句用一般过去时 offered。"
+        }
+      ]
+    },
+    {
+      "entryId": 69,
+      "entryTitle": "主题词汇",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "vo-themes.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "四六级作文、翻译翻来覆去就那几个话题:\n环境、科技、教育、就业。每个话题攒一包现成词块,写起来不卡壳。"
+            },
+            {
+              "type": "sentence",
+              "en": "Many graduates face **fierce competition** in the **job market**.",
+              "zh": "很多毕业生在就业市场上面临激烈的竞争。"
+            },
+            {
+              "type": "chips",
+              "title": "四大话题",
+              "items": [
+                {
+                  "en": "环境 environment"
+                },
+                {
+                  "en": "科技 technology"
+                },
+                {
+                  "en": "教育 education"
+                },
+                {
+                  "en": "就业 employment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "每个话题一句",
+              "items": [
+                {
+                  "en": "**Carbon emissions** have become a global concern.",
+                  "zh": "碳排放已经成为全球关注的问题。(环境)"
+                },
+                {
+                  "en": "**Mobile payment** has brought great convenience to our daily life.",
+                  "zh": "移动支付给日常生活带来了极大的便利。(科技)"
+                },
+                {
+                  "en": "**Online learning platforms** make **high-quality education** available to more people.",
+                  "zh": "在线学习平台让更多人享受到优质教育。(教育)"
+                },
+                {
+                  "en": "Some students choose to **start their own businesses** after graduation.",
+                  "zh": "一些学生毕业后选择自主创业。(就业)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "按话题建一个“词块本”:\n每个话题记 10 个名词短语 + 5 个动词搭配,比背单词表管用。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Many young people have big pressure in finding jobs.",
+              "right": "Many young people are under great pressure to find jobs.",
+              "why": "中文说“压力大”,英语说 be under great pressure 或 face heavy pressure,\n不说 big pressure。"
+            },
+            {
+              "type": "compare",
+              "title": "翻译常考的中国话题词",
+              "items": [
+                {
+                  "en": "the Spring Festival travel rush",
+                  "zh": "春运"
+                },
+                {
+                  "en": "the college entrance examination",
+                  "zh": "高考"
+                },
+                {
+                  "en": "high-speed railway",
+                  "zh": "高铁"
+                },
+                {
+                  "en": "poverty alleviation",
+                  "zh": "扶贫"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "With the rapid development of technology, smartphones have become an ___ part of our lives.",
+          "options": [
+            "indispensable",
+            "independent",
+            "invisible",
+            "individual"
+          ],
+          "answer": 0,
+          "explanation": "indispensable = 不可或缺的,an indispensable part of our lives 是作文高频词块。"
+        },
+        {
+          "type": "fill",
+          "prompt": "环境话题,填一个词或词组",
+          "stem": "We should take measures to reduce ___ emissions to slow down global warming.",
+          "answer": [
+            "carbon",
+            "greenhouse gas",
+            "greenhouse",
+            "CO2",
+            "carbon dioxide",
+            "car",
+            "vehicle",
+            "CO₂"
+          ],
+          "explanation": "carbon emissions(碳排放)是环境话题的核心词块。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "高铁让出行更方便了。",
+          "options": [
+            "travel",
+            "High-speed railways",
+            "more convenient",
+            "have made",
+            "."
+          ],
+          "answer": [
+            "High-speed railways",
+            "have made",
+            "travel",
+            "more convenient",
+            "."
+          ],
+          "explanation": "High-speed railways have made travel more convenient. —— make + 宾语 + 形容词,翻译题常用。"
+        }
+      ]
+    },
+    {
+      "entryId": 70,
+      "entryTitle": "构词法 (Word Formation)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "vo-word-formation.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "四六级阅读里的生词,很多能拆开猜:\n前缀改意思,后缀改词性,词根管核心意思。"
+            },
+            {
+              "type": "sentence",
+              "en": "The **overuse** of **antibiotics** is a serious problem.",
+              "zh": "滥用抗生素是个严重的问题。(over 过度 + use;anti 抗 + biotic 生命的)"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "前缀(改意思)",
+                "**词根**(核心意思)",
+                "后缀(改词性)"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "阅读猜词",
+              "items": [
+                {
+                  "en": "The two countries have **strengthened** their cooperation.",
+                  "zh": "两国加强了合作。(strength + en → 动词)"
+                },
+                {
+                  "en": "Some side effects are **unpredictable**.",
+                  "zh": "有些副作用是无法预测的。(un + predict + able)"
+                },
+                {
+                  "en": "**Multinational** companies offer many internships.",
+                  "zh": "跨国公司提供很多实习机会。(multi 多 + national)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "考试里猜词的步骤:先拆前缀后缀,\n再放回句子里看通不通,不通就换个理解。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Regular exercise is benefit to our health.",
+              "right": "Regular exercise is beneficial to our health.",
+              "why": "be 后面要接形容词:benefit 是名词或动词,\n形容词是 beneficial。作文里词性写错很扣分。"
+            },
+            {
+              "type": "chips",
+              "title": "四六级高频前缀",
+              "items": [
+                {
+                  "en": "anti- 反"
+                },
+                {
+                  "en": "multi- 多"
+                },
+                {
+                  "en": "inter- 之间"
+                },
+                {
+                  "en": "under- 不足"
+                },
+                {
+                  "en": "post- 之后"
+                },
+                {
+                  "en": "counter- 相反"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "underestimated 最可能的意思是?",
+          "context": "The company's sales were underestimated last year.",
+          "options": [
+            "被低估了",
+            "被高估了",
+            "被重新计算了",
+            "被公开了"
+          ],
+          "answer": 0,
+          "explanation": "under(不足)+ estimate(估计)→ 估计得不够 = 低估。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词的正确形式填空",
+          "stem": "The ___ (globe) of the economy has brought both opportunities and challenges.",
+          "answer": [
+            "globalization",
+            "globalisation"
+          ],
+          "explanation": "globe → global(形容词)→ globalize(动词)→ globalization(名词),the … of 中间要名词。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词的正确形式填空",
+          "stem": "Environmental protection is the ___ (responsible) of everyone.",
+          "answer": [
+            "responsibility"
+          ],
+          "explanation": "the … of 中间要名词,responsible 的名词是 responsibility。"
+        }
+      ]
+    },
+    {
+      "entryId": 71,
+      "entryTitle": "词块与搭配 (Collocations)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "vo-collocations.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "四六级作文想拿高分,靠的不是生僻词,\n而是一组组地道的“动词 + 名词”词块。"
+            },
+            {
+              "type": "sentence",
+              "en": "Plastic pollution **poses a serious threat to** marine life.",
+              "zh": "塑料污染对海洋生物构成严重威胁。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "**pose**",
+                "a threat",
+                "to sth."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "高分词块",
+              "items": [
+                {
+                  "en": "We should **raise public awareness of** food safety.",
+                  "zh": "我们应该提高公众的食品安全意识。"
+                },
+                {
+                  "en": "The new library **meets the needs of** students.",
+                  "zh": "新图书馆满足了学生的需求。"
+                },
+                {
+                  "en": "Volunteering helps **bridge the gap** between urban and rural areas.",
+                  "zh": "志愿活动有助于缩小城乡差距。"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "中文的“大、强、高”怎么搭",
+              "items": [
+                {
+                  "en": "heavy traffic",
+                  "zh": "交通拥堵(不说 big traffic)"
+                },
+                {
+                  "en": "a high standard of living",
+                  "zh": "生活水平高"
+                },
+                {
+                  "en": "a strong sense of responsibility",
+                  "zh": "强烈的责任感"
+                },
+                {
+                  "en": "a heated debate",
+                  "zh": "激烈的争论(比 hot debate 更地道)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "The Internet has a great influence to our life.",
+              "right": "The Internet has a great influence on our lives.",
+              "why": "influence、effect、impact 后面都用 on;\n介词搭配错是作文最常见的扣分点。"
+            },
+            {
+              "type": "chips",
+              "title": "万能动词搭配",
+              "items": [
+                {
+                  "en": "take measures"
+                },
+                {
+                  "en": "make progress"
+                },
+                {
+                  "en": "achieve a goal"
+                },
+                {
+                  "en": "lay a foundation for"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Volunteers have ___ great progress in protecting the wetlands.",
+          "options": [
+            "made",
+            "done",
+            "taken",
+            "had"
+          ],
+          "answer": 0,
+          "explanation": "“取得进步”固定说 make progress。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The campaign aims to ___ awareness of mental health among college students.",
+          "options": [
+            "raise",
+            "rise",
+            "arise"
+          ],
+          "answer": 0,
+          "explanation": "“提高意识”是 raise awareness;rise、arise 是不及物动词,后面不能直接跟宾语。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填一个介词",
+          "stem": "Social media has a huge impact ___ the way young people communicate.",
+          "answer": [
+            "on"
+          ],
+          "explanation": "have an impact on sth. 对…有影响,impact 后面用 on。"
+        }
+      ]
+    },
+    {
+      "entryId": 72,
+      "entryTitle": "短语动词 (Phrasal Verbs)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "vo-phrasal-verbs.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "口语、邮件、听力里到处是短语动词;\n正式作文里,换成一个单词的动词会更书面。"
+            },
+            {
+              "type": "sentence",
+              "en": "I'm just **following up on** my application from last week.",
+              "zh": "我想跟进一下上周提交的申请。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "动词",
+                "**小词**(up / out / off …)",
+                "宾语"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "职场高频",
+              "items": [
+                {
+                  "en": "Feel free to **reach out** if you have any questions.",
+                  "zh": "有问题随时联系我。"
+                },
+                {
+                  "en": "Our team **carried out** a survey of 500 students.",
+                  "zh": "我们团队对 500 名学生做了一项调查。"
+                },
+                {
+                  "en": "We need to **figure out** why sales dropped.",
+                  "zh": "我们得弄清楚销量为什么下降。"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "口语 → 书面",
+              "items": [
+                {
+                  "en": "put off, postpone",
+                  "zh": "推迟"
+                },
+                {
+                  "en": "find out, discover",
+                  "zh": "发现"
+                },
+                {
+                  "en": "go up, increase",
+                  "zh": "上升"
+                },
+                {
+                  "en": "look into, investigate",
+                  "zh": "调查"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "The plan is good, but it's hard to carry out it.",
+              "right": "The plan is good, but it's hard to carry it out.",
+              "why": "宾语是代词时,要夹在动词和小词中间:\ncarry it out,不能说 carry out it。"
+            },
+            {
+              "type": "chips",
+              "title": "四六级听力常见",
+              "items": [
+                {
+                  "en": "drop by 顺便拜访"
+                },
+                {
+                  "en": "turn down 拒绝"
+                },
+                {
+                  "en": "sign up for 报名"
+                },
+                {
+                  "en": "run out of 用完"
+                },
+                {
+                  "en": "show up 出现"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The company ___ my job application because I lacked relevant experience.",
+          "options": [
+            "turned down",
+            "turned up",
+            "turned on",
+            "turned off"
+          ],
+          "answer": 0,
+          "explanation": "turn down = 拒绝;因为缺少相关经验,申请被拒了。"
+        },
+        {
+          "type": "choice",
+          "prompt": "句中 drop by 的意思是?",
+          "context": "Feel free to drop by my office if you have any questions.",
+          "options": [
+            "顺便来访",
+            "掉下来",
+            "退出",
+            "打电话"
+          ],
+          "answer": 0,
+          "explanation": "drop by = 顺便过来一趟,老师说“有问题可以来我办公室”。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填一个小词",
+          "stem": "Can you help me figure ___ how to use this software?",
+          "answer": [
+            "out"
+          ],
+          "explanation": "figure out = 弄明白、想出办法。"
+        }
+      ]
+    }
+  ]
+}

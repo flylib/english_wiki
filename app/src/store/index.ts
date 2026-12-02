@@ -6,7 +6,7 @@ import { cacheGet, cacheSet } from '../utils/cache'
 import { setAuth } from '../api/request'
 import { initialReview, gradeReview as nextReview, isDue, isMastered, dayStart, type ReviewState } from '../utils/review'
 import {
-  mergeLocal, postProgress, postAttempt, postReview, clearProgress, updateMe,
+  mergeLocal, postProgress, postAttempt, postReview, postWordProgress, clearProgress, updateMe,
   type Member, type Snapshot, type LocalState, type LoginResp
 } from '../api/member'
 
@@ -24,6 +24,10 @@ const MEMBER_KEY = 'wiki.member'
 const MOCK_KEY = 'wiki.mockId'
 const AGREE_KEY = 'wiki.agree'
 const REVIEW_KEY = 'wiki.review'
+const WORDS_KEY = 'wiki.words'
+const GOAL_KEY = 'wiki.goal'
+const REMIND_KEY = 'wiki.remind'
+const SEARCH_KEY = 'wiki.searches'
 
 /** 用户协议和隐私政策的版本;改了内容就换版本号,用户要重新同意 */
 export const AGREE_VERSION = '2026-11-28'
@@ -61,6 +65,14 @@ export const store = reactive({
   feedback: read<Record<string, { v: 'got' | 'not'; card: string; at: number }>>(FEEDBACK_KEY, {}),
   /** 间隔复习:entryId → 第几档、下次哪天、最近一次复习(规则见 utils/review.ts);学完没复习过的没有 */
   review: read<Record<string, ReviewState>>(REVIEW_KEY, {}),
+  /** 背单词:wordId → 进度(规则和知识点复习一样);没背过的没有 */
+  words: read<Record<string, ReviewState>>(WORDS_KEY, {}),
+  /** 每日目标:每天学几个知识点、背几个新词 */
+  goal: read<{ lessons: number; words: number }>(GOAL_KEY, { lessons: 2, words: 10 }),
+  /** 学习提醒:开没开、几点(小程序要正式 AppID 和订阅消息模板才真的能推送) */
+  remind: read<{ on: boolean; time: string }>(REMIND_KEY, { on: false, time: '20:00' }),
+  /** 最近搜过的词 */
+  searches: read<string[]>(SEARCH_KEY, []),
 
   /** 学员登录令牌和账号信息;没登录是空 */
   token: read<string>(TOKEN_KEY, ''),
@@ -100,6 +112,8 @@ function clearLocal () {
   store.wrong = {}
   store.feedback = {}
   store.review = {}
+  store.words = {}
+  write(WORDS_KEY, {})
   write(LEARNED_KEY, {})
   write(LAST_KEY, null)
   write(WRONG_KEY, {})
@@ -151,7 +165,8 @@ function localState (): LocalState {
     feedback: store.feedback,
     wrong: store.wrong,
     last: store.last,
-    review: store.review
+    review: store.review,
+    words: store.words
   }
 }
 
@@ -165,6 +180,8 @@ function applySnapshot (s: Snapshot) {
   store.last = s.last
   store.review = s.review || {}
   write(REVIEW_KEY, store.review)
+  store.words = s.words || {}
+  write(WORDS_KEY, store.words)
   write(LEARNED_KEY, store.learned)
   write(FEEDBACK_KEY, store.feedback)
   write(WRONG_KEY, store.wrong)
@@ -344,3 +361,48 @@ export const wrongList = computed(() =>
 
 /** 进每日复习的错题:今天之前错的(今天刚错的明天再考,和做题反馈里说的一致);"只练错题"不受这个限制 */
 export const wrongDue = computed(() => wrongList.value.filter(w => w.at < dayStart(Date.now())))
+
+// ---------- 背单词 ----------
+
+/** 背了一个词:认识往后推一档,不认识明天再来。新词第一次就认识 → 3 天后再见;不认识 → 明天 */
+export function gradeWord (wordId: number, known: boolean) {
+  const cur = store.words[wordId] || { step: 0, due: 0, last: 0 }
+  const next = nextReview(cur, known)
+  store.words = { ...store.words, [wordId]: next }
+  write(WORDS_KEY, store.words)
+  remote(() => postWordProgress(wordId, next))
+}
+
+/** 今天到期要复习的单词数(只看本机记录,不用词库) */
+export const wordsDue = computed(() => Object.values(store.words).filter(w => isDue(w)).length)
+
+/** 今天背过的词(新词和复习的都算,对应每日目标"背 N 个词") */
+export const wordsLearnedToday = computed(() => {
+  const start = dayStart(Date.now())
+  return Object.values(store.words).filter(w => w.last >= start).length
+})
+
+// ---------- 每日目标、提醒、搜索记录 ----------
+
+export function setGoal (g: { lessons: number; words: number }) {
+  store.goal = g
+  write(GOAL_KEY, g)
+}
+
+export function setRemind (r: { on: boolean; time: string }) {
+  store.remind = r
+  write(REMIND_KEY, r)
+  remote(() => updateMe({ remind: r }))
+}
+
+export function rememberSearch (q: string) {
+  const t = q.trim()
+  if (!t) return
+  store.searches = [t, ...store.searches.filter(x => x !== t)].slice(0, 8)
+  write(SEARCH_KEY, store.searches)
+}
+
+export function clearSearches () {
+  store.searches = []
+  write(SEARCH_KEY, [])
+}

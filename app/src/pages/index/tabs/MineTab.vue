@@ -45,6 +45,33 @@
       </view>
 
       <view class="card-w mine__list">
+        <view class="mine__item press-sm" @tap="pickGoal">
+          <AppIcon name="target" :size="18" :color="c.primary" />
+          <text class="mine__item-name">每日目标</text>
+          <text class="mine__item-val">{{ store.goal.lessons }} 个知识点 · {{ store.goal.words }} 个单词</text>
+          <AppIcon name="chevRight" :size="18" :color="c.muted" />
+        </view>
+        <view class="mine__item">
+          <AppIcon name="bell" :size="18" :color="c.primary" />
+          <text class="mine__item-name">学习提醒</text>
+          <picker v-if="store.remind.on" mode="time" :value="store.remind.time" @change="onTime">
+            <text class="mine__item-val mine__item-val--link">{{ store.remind.time }}</text>
+          </picker>
+          <switch :checked="store.remind.on" :color="c.primary" @change="onRemind" />
+        </view>
+        <view class="mine__item press-sm" @tap="go('/pages/words/index?view=list')">
+          <AppIcon name="words" :size="18" :color="c.primary" />
+          <text class="mine__item-name">我的词表</text>
+          <AppIcon name="chevRight" :size="18" :color="c.muted" />
+        </view>
+        <view class="mine__item press-sm" @tap="go('/pages/share/index')">
+          <AppIcon name="share" :size="18" :color="c.primary" />
+          <text class="mine__item-name">分享学习成就</text>
+          <AppIcon name="chevRight" :size="18" :color="c.muted" />
+        </view>
+      </view>
+
+      <view class="card-w mine__list">
         <view class="mine__item press-sm" @tap="go('/pages/agreement/index?type=terms')">
           <text class="mine__item-name">用户协议</text>
           <AppIcon name="chevRight" :size="18" :color="c.muted" />
@@ -70,12 +97,50 @@
 <script setup lang="ts">
 import Taro from '@tarojs/taro'
 import AppIcon from '../../../components/AppIcon.vue'
-import { store, learnedCount, learnedToday, streak, clearLearned, logout } from '../../../store'
+import { store, learnedCount, learnedToday, streak, clearLearned, logout, setGoal, setRemind } from '../../../store'
 import { errorText } from '../../../api/request'
 import { c } from '../../../theme'
 import { go, toast } from '../../../utils/nav'
 
 const isWeapp = process.env.TARO_ENV === 'weapp'
+
+const LESSON_GOALS = [1, 2, 3, 5]
+const WORD_GOALS = [5, 10, 20, 30]
+
+/** 每日目标:先选知识点数,再选单词数 */
+async function pickGoal () {
+  try {
+    const a = await Taro.showActionSheet({ itemList: LESSON_GOALS.map(n => `每天学 ${n} 个知识点`) })
+    const b = await Taro.showActionSheet({ itemList: WORD_GOALS.map(n => `每天背 ${n} 个单词`) })
+    setGoal({ lessons: LESSON_GOALS[a.tapIndex], words: WORD_GOALS[b.tapIndex] })
+    toast('目标改好了')
+  } catch (e) {
+    /* 取消了 */
+  }
+}
+
+/** 学习提醒。小程序要用户授权订阅消息;没配模板(还没有正式小程序)时只记下设置 */
+async function onRemind (e: any) {
+  const on = !!e.detail.value
+  if (on && isWeapp && SUBSCRIBE_TMPL) {
+    try {
+      const r: any = await (Taro as any).requestSubscribeMessage({ tmplIds: [SUBSCRIBE_TMPL] })
+      if (r[SUBSCRIBE_TMPL] !== 'accept') {
+        setRemind({ ...store.remind, on: false })
+        return toast('没有授权,提醒发不出来')
+      }
+    } catch (err) {
+      setRemind({ ...store.remind, on: false })
+      return toast('提醒授权失败')
+    }
+  }
+  setRemind({ ...store.remind, on })
+  if (on) toast(SUBSCRIBE_TMPL && isWeapp ? `每天 ${store.remind.time} 提醒你` : '已记下,正式版上线后按这个时间提醒')
+}
+
+function onTime (e: any) {
+  setRemind({ ...store.remind, time: e.detail.value })
+}
 
 async function clearAll () {
   const content = store.token
@@ -140,6 +205,7 @@ async function signOut () {
   &__item-val { font-size: 13px; color: $sub; }
   &__note { font-size: 12px; line-height: 1.6; color: $muted; padding: 0 4px; }
   &__item-name--warn { color: #E5484D; }
+  &__item-val--link { color: $accent-text; font-weight: 600; padding: 0 6px; }
 
   &__login { padding: 16px; display: flex; align-items: center; gap: 12px; background: $grad-soft; }
   &__login-text { flex: 1; display: flex; flex-direction: column; gap: 4px; }

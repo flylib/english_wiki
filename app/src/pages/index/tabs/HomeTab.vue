@@ -13,6 +13,10 @@
     </view>
 
     <view class="tab__body">
+      <view class="home__search press-sm" @tap="go('/pages/search/index')">
+        <AppIcon name="search" :size="17" :color="c.muted" />
+        <text>搜知识点、单词</text>
+      </view>
       <!-- 首次加载 -->
       <template v-if="!store.map.length && store.mapLoading">
         <Skel :h="150" :r="22" />
@@ -68,6 +72,29 @@
           </view>
         </view>
 
+        <!-- 今日目标:学知识点、背单词、做复习,目标数在"我的"里调 -->
+        <view class="card-w goal">
+          <view class="goal__head">
+            <text class="goal__title">{{ goalDone ? '今日目标达成 🎉' : '今日目标' }}</text>
+            <text class="goal__edit press" @tap="store.tab = 3">调整</text>
+          </view>
+          <view class="goal__row press-sm" @tap="cont && openLesson(cont)">
+            <text class="goal__label">学 {{ store.goal.lessons }} 个知识点</text>
+            <view class="goal__track"><view class="goal__fill" :style="{ width: pctOf(learnedToday, store.goal.lessons) + '%' }" /></view>
+            <text class="goal__n">{{ Math.min(learnedToday, store.goal.lessons) }}/{{ store.goal.lessons }}</text>
+          </view>
+          <view class="goal__row press-sm" @tap="go('/pages/words/index')">
+            <text class="goal__label">背 {{ store.goal.words }} 个单词</text>
+            <view class="goal__track"><view class="goal__fill" :style="{ width: pctOf(wordsLearnedToday, store.goal.words) + '%' }" /></view>
+            <text class="goal__n">{{ Math.min(wordsLearnedToday, store.goal.words) }}/{{ store.goal.words }}</text>
+          </view>
+          <view class="goal__row press-sm" @tap="store.tab = 2">
+            <text class="goal__label">完成今天的复习</text>
+            <view class="goal__track"><view class="goal__fill" :style="{ width: (reviewLeft ? 0 : 100) + '%' }" /></view>
+            <text class="goal__n">{{ reviewLeft ? `剩 ${reviewLeft}` : '完成' }}</text>
+          </view>
+        </view>
+
         <template v-if="recs.length">
           <view class="sec-head">
             <text class="sec-head__title">今日推荐</text>
@@ -97,7 +124,7 @@ import Taro from '@tarojs/taro'
 import AppIcon from '../../../components/AppIcon.vue'
 import Skel from '../../../components/Skel.vue'
 import { cefrText } from '../../../api/app'
-import { store, loadMap, knowledgeItems, learnedCount, learnedToday, streak, isLearned } from '../../../store'
+import { store, loadMap, knowledgeItems, learnedCount, learnedToday, streak, isLearned, wordsLearnedToday, dueReviews, wrongDue } from '../../../store'
 import { c } from '../../../theme'
 import { go } from '../../../utils/nav'
 import { openLesson, tileText, continueItem as cont } from '../../../utils/lesson'
@@ -130,6 +157,12 @@ const recs = computed(() => {
   return [...list, ...list].slice(start, start + 3)
 })
 const shuffle = () => { offset.value += 3 }
+
+// 今日目标
+const pctOf = (n: number, goal: number) => Math.min(100, Math.round((n / Math.max(1, goal)) * 100))
+/** 今天还要复习的:到期知识点 + 之前的错题(没题的知识点在复习页点一下也算) */
+const reviewLeft = computed(() => dueReviews.value.length + wrongDue.value.length)
+const goalDone = computed(() => learnedToday.value >= store.goal.lessons && wordsLearnedToday.value >= store.goal.words && !reviewLeft.value)
 
 const changeStage = () => go('/pages/welcome/index')
 
@@ -268,5 +301,31 @@ const tileFont = (t: string) => Taro.pxTransform(t.length <= 4 ? 17 : t.length <
   }
   &__meta { display: flex; align-items: center; gap: 8px; margin-top: 2px; }
   &__cefr { font-size: 10.5px; color: $muted; }
+}
+
+.home__search {
+  height: 42px;
+  padding: 0 16px;
+  border-radius: 21px;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(31, 41, 55, .05);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: $muted;
+}
+
+.goal {
+  padding: 14px 16px 6px;
+
+  &__head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 4px; }
+  &__title { font-size: 16px; font-weight: 700; color: $text; }
+  &__edit { font-size: 13px; color: $accent-text; }
+  &__row { height: 40px; display: flex; align-items: center; gap: 10px; }
+  &__label { flex: none; width: 118px; font-size: 13.5px; color: $text-2; }
+  &__track { flex: 1; height: 8px; border-radius: 4px; background: $ring-track; overflow: hidden; }
+  &__fill { height: 100%; border-radius: 4px; background: $grad; transition: width $dur-slow $ease; }
+  &__n { flex: none; width: 44px; text-align: right; font-size: 12.5px; font-weight: 600; color: $sub; }
 }
 </style>

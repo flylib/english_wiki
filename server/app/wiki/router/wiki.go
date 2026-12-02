@@ -19,6 +19,7 @@ func registerWikiRouter(v1 *gin.RouterGroup, authMiddleware *jwt.GinJWTMiddlewar
 	card := apis.Card{}
 	question := apis.QuestionApi{}
 	media := apis.Media{}
+	word := apis.WordApi{}
 
 	r := v1.Group("/wiki").Use(authMiddleware.MiddlewareFunc())
 	{
@@ -55,5 +56,9 @@ func registerWikiRouter(v1 *gin.RouterGroup, authMiddleware *jwt.GinJWTMiddlewar
 		r.GET("/media", media.List)
 		r.POST("/media", media.Upload)
 		r.DELETE("/media/:id", media.Delete)
+
+		// 单词词库
+		r.GET("/word", word.List)
+		r.POST("/word", word.Save)
 	}
 }

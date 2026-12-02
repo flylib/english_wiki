@@ -13,7 +13,7 @@
 
 <script setup lang="ts">
 import { onMounted, ref } from 'vue'
-import Taro, { useDidShow } from '@tarojs/taro'
+import Taro, { useDidShow, useShareAppMessage, useShareTimeline } from '@tarojs/taro'
 import TabBar from '../../components/TabBar.vue'
 import HomeTab from './tabs/HomeTab.vue'
 import MapTab from './tabs/MapTab.vue'
@@ -26,6 +26,9 @@ import { tap } from '../../utils/nav'
 import { openAI } from '../../utils/lesson'
 
 const ready = ref(false)
+
+useShareAppMessage(() => ({ title: '英语百科:大白话讲语法,每天 10 分钟', path: '/pages/index/index' }))
+useShareTimeline(() => ({ title: '英语百科:大白话讲语法,每天 10 分钟' }))
 
 // 第一次打开还没选学段:先去欢迎页
 onMounted(() => {

@@ -193,6 +193,68 @@ def past_perfect(d, t):
     caption(d, t, 'When I arrived, the train had left.', '过去的过去 → had done')
 
 
+def future_perfect(d, t):
+    marker(d, FUT, seg(t, .02, .14), 'by Friday')
+    dot(d, NOW, seg(t, .02, .1), WHITE, 9)
+    bar(d, NOW, 450, seg(t, .16, .4))
+    k = seg(t, .42, .54)
+    dot(d, 450, k, GOLD)
+    label(d, 430, k, 'will have finished', '那时已经做完', y=Y - 62)
+    arrow(d, 466, FUT - 16, seg(t, .56, .68), y=Y)
+    caption(d, t, 'I will have finished it by Friday.', '到将来某时,已经完成了')
+
+
+def past_perfect_continuous(d, t):
+    x0, x1 = 70, 240
+    marker(d, x1, seg(t, .02, .14), 'when he arrived')
+    bar(d, x0, x1, seg(t, .16, .46))
+    pulse(d, x1, t, seg(t, .46, .56))
+    label(d, (x0 + x1) / 2 + 10, seg(t, .5, .62), 'had been waiting', '一直在等', y=Y - 62)
+    caption(d, t, 'I had been waiting for an hour.', '到过去某时,已经持续了一段时间')
+
+
+def future_perfect_continuous(d, t):
+    marker(d, FUT, seg(t, .02, .14), 'by next June')
+    bar(d, PAST, FUT, seg(t, .16, .5))
+    pulse(d, FUT, t, seg(t, .5, .6))
+    label(d, NOW, seg(t, .54, .66), 'will have been working', '到那时,一直在做', y=Y - 70)
+    caption(d, t, 'I will have been working here for ten years.', '持续到将来某时,还在继续')
+
+
+def past_future_continuous(d, t):
+    x0, x1 = 100, 250
+    k = seg(t, .04, .16)
+    dot(d, x0, k)
+    label(d, x0, k, 'said', '那时说', y=Y - 62)
+    arrow(d, x0 + 16, x1 - 46, seg(t, .2, .4), y=Y)
+    bar(d, x1 - 40, x1 + 40, seg(t, .42, .56))
+    pulse(d, x1, t, seg(t, .54, .62))
+    label(d, x1 + 30, seg(t, .58, .7), 'would be doing', '那时的将来,正在做', y=Y - 62)
+    caption(d, t, 'She said she would be studying then.', '站在过去,说那时的将来正在做')
+
+
+def past_future_perfect(d, t):
+    x0, x1, x2 = 90, 210, 285
+    k = seg(t, .04, .16)
+    dot(d, x0, k)
+    label(d, x0, k, 'said', '那时说', y=Y - 62)
+    k = seg(t, .34, .48)
+    dot(d, x1, k, GOLD)
+    label(d, 275, k, 'would have finished', '到那时已完成', y=Y - 62)
+    arrow(d, x1 + 16, x2 - 14, seg(t, .5, .62), y=Y)
+    caption(d, t, 'He said he would have finished by then.', '过去看将来:到那时已经完成')
+
+
+def past_future_perfect_continuous(d, t):
+    x0, x1, x2 = 80, 150, 285
+    k = seg(t, .04, .16)
+    dot(d, x0, k)
+    label(d, x0, k, 'said', '那时说', y=Y - 62)
+    bar(d, x1, x2, seg(t, .32, .56))
+    label(d, 300, seg(t, .58, .7), 'would have been working', '到那时一直在做', y=Y - 62)
+    caption(d, t, 'He said he would have been working there for years.', '过去看将来:到那时一直在做(很少用)')
+
+
 GIFS = {
     'tense-present-simple.gif': present_simple,
     'tense-past-simple.gif': past_simple,
@@ -203,6 +265,12 @@ GIFS = {
     'tense-future-progressive.gif': future_progressive,
     'tense-present-perfect-continuous.gif': present_perfect_continuous,
     'tense-past-perfect.gif': past_perfect,
+    'tense-future-perfect.gif': future_perfect,
+    'tense-past-perfect-continuous.gif': past_perfect_continuous,
+    'tense-future-perfect-continuous.gif': future_perfect_continuous,
+    'tense-past-future-continuous.gif': past_future_continuous,
+    'tense-past-future-perfect.gif': past_future_perfect,
+    'tense-past-future-perfect-continuous.gif': past_future_perfect_continuous,
 }
 
 

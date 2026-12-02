@@ -15,7 +15,7 @@
 
     <view class="tab__body">
       <!-- 什么都还没学 -->
-      <view v-if="!reviewPool.length && !wrongList.length" class="card-w empty-card">
+      <view v-if="!reviewPool.length && !wrongList.length && !Object.keys(store.words).length" class="card-w empty-card">
         <view class="empty-card__icon"><AppIcon name="history" :size="26" :color="c.primary" /></view>
         <text class="empty-card__title">还没有要复习的</text>
         <text class="empty-card__text">学完的知识点会在第 1、3、7、15、30 天回到这里,做错的题也会进来,每天花几分钟过一遍。</text>
@@ -62,6 +62,16 @@
           </view>
         </template>
 
+        <!-- 单词 -->
+        <view class="card-w wordrow press-sm" @tap="go('/pages/words/index')">
+          <AppIcon name="words" :size="20" :color="c.primary" />
+          <view class="wordrow__main">
+            <text class="wordrow__title">背单词</text>
+            <text class="wordrow__sub">{{ wordsDue ? `${wordsDue} 个单词今天该复习了` : `今天背了 ${wordsLearnedToday} 个,目标 ${store.goal.words} 个` }}</text>
+          </view>
+          <AppIcon name="chevRight" :size="18" :color="c.muted" />
+        </view>
+
         <!-- 错题本 -->
         <template v-if="wrongList.length">
           <view class="sec-head">
@@ -94,7 +104,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import AppIcon from '../../../components/AppIcon.vue'
-import { store, reviewPool, dueReviews, wrongList, wrongDue, masteredCount, upcoming, gradeReview, orderedItems } from '../../../store'
+import { store, reviewPool, dueReviews, wrongList, wrongDue, masteredCount, upcoming, gradeReview, orderedItems, wordsDue, wordsLearnedToday } from '../../../store'
 import { isMastered } from '../../../utils/review'
 import { c } from '../../../theme'
 import { go, tap, toast } from '../../../utils/nav'
@@ -225,6 +235,17 @@ function recall (entryId: number, ok: boolean) {
   &__num { font-size: 20px; font-weight: 700; color: $text; }
   &__label { font-size: 12px; color: $sub; }
   &__sep { width: 1px; height: 32px; background: $line; }
+}
+
+.wordrow {
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  &__main { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+  &__title { font-size: 15.5px; font-weight: 600; color: $text; }
+  &__sub { font-size: 12.5px; color: $sub; }
 }
 
 .rv-note { font-size: 12px; line-height: 1.6; color: $muted; padding: 0 4px; }

@@ -21,6 +21,8 @@ func registerAppRouter(v1 *gin.RouterGroup) {
 		r.GET("/figure/:id/:idx", a.Figure)
 		r.GET("/quiz/:id", a.Quiz)
 		r.GET("/review/pack", a.ReviewPack)
+		r.GET("/words", a.Words)
+		r.GET("/search", a.Search)
 	}
 
 	// 学员账号(阶段 3):登录不用令牌,其余挂学员令牌(和后台管理员的令牌分开)
@@ -38,6 +40,7 @@ func registerAppRouter(v1 *gin.RouterGroup) {
 		auth.DELETE("/progress", m.ClearProgress)
 		auth.POST("/quiz/attempt", m.Attempt)
 		auth.POST("/review", m.Review)
+		auth.POST("/words/progress", m.WordProgress)
 		auth.GET("/ask/quota", m.AskQuota)
 		auth.POST("/ask", m.Ask)
 	}

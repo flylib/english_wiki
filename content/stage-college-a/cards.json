@@ -1,0 +1,3286 @@
+{
+  "cards": [
+    {
+      "entryId": 61,
+      "entryTitle": "元音 (Vowels)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "ph-vowels.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "四六级听力和口试里,元音读偏最吃亏:\nwork 读成 walk、live 读成 leave,一个音就换了意思。"
+            },
+            {
+              "type": "sentence",
+              "en": "I want to **work** in a big **firm**.",
+              "zh": "我想去大公司工作。(work、firm 都是 /ɜː/,别读成 walk 的 /ɔː/)"
+            },
+            {
+              "type": "chips",
+              "title": "口试容易读混的元音",
+              "items": [
+                {
+                  "en": "work /ɜː/, walk /ɔː/"
+                },
+                {
+                  "en": "live /ɪ/, leave /iː/"
+                },
+                {
+                  "en": "men /e/, man /æ/"
+                },
+                {
+                  "en": "sport /ɔː/, spot /ɒ/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "听力里靠一个元音辨意思",
+              "items": [
+                {
+                  "en": "Could you **fill** in this form?",
+                  "zh": "能填一下这张表吗?(fill 短 /ɪ/,拖长就成了 feel)"
+                },
+                {
+                  "en": "I **heard** about the job from a friend.",
+                  "zh": "我从朋友那儿听说了这份工作。(heard /ɜː/,不是 hard /ɑː/)"
+                },
+                {
+                  "en": "The trip to the **coast** will **cost** a lot.",
+                  "zh": "去海边一趟要花不少钱。(coast /əʊ/ 要滑,cost /ɒ/ 短促)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "/ɜː/ 最难:嘴半开、舌头平放在中间,\n不要读成 /ɔː/ 或拼音 e。\nwork、word、world、first、research 都是它。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "live 读成 leave(/lɪv/ 拖成了 /liːv/)",
+              "right": "live /lɪv/ 短、松,一带而过",
+              "why": "面试说 I'd like to live here,读成 leave 就成了 I'd like to leave here(想离开这儿)。\n读成 leave 就成了“想离开上海”。"
+            },
+            {
+              "type": "chips",
+              "title": "面试高频词,元音别读偏",
+              "items": [
+                {
+                  "en": "major /ˈmeɪdʒə/"
+                },
+                {
+                  "en": "focus /ˈfəʊkəs/"
+                },
+                {
+                  "en": "data /ˈdeɪtə/"
+                },
+                {
+                  "en": "career /kəˈrɪə/"
+                },
+                {
+                  "en": "research /rɪˈsɜːtʃ/"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出元音和 work 相同的词",
+          "stem": "work 里的元音和 ___ 里的相同。",
+          "options": [
+            "walk",
+            "word",
+            "wonder",
+            "wore"
+          ],
+          "answer": 1,
+          "explanation": "work、word 都读 /ɜː/;walk、wore 是 /ɔː/,wonder 是 /ʌ/。"
+        },
+        {
+          "type": "choice",
+          "prompt": "面试时想说“我想住在杭州”",
+          "stem": "I'd like to live in Hangzhou. 里的 live 应该读 ___。",
+          "options": [
+            "短而放松的 /ɪ/",
+            "长而咧嘴的 /iː/",
+            "双元音 /aɪ/"
+          ],
+          "answer": 0,
+          "explanation": "动词 live(住)读 /lɪv/,短而松;读成长音 /iː/ 就变成 leave(离开)。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填一个词(注意它是长音 /iː/)",
+          "stem": "Professor Li is not in. Would you like to ___ a message?",
+          "answer": [
+            "leave"
+          ],
+          "explanation": "leave a message = 留言,leave 读长音 /liːv/;读短了就成了 live。"
+        }
+      ]
+    },
+    {
+      "entryId": 62,
+      "entryTitle": "辅音 (Consonants)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "ph-consonants.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "口试里最暴露口音的是辅音:th 读成 s、v 读成 w、词尾多个“额”。\n听力里,词尾辅音又常被吞掉。"
+            },
+            {
+              "type": "sentence",
+              "en": "**Thank** you for **this** opportunity.",
+              "zh": "感谢给我这次机会。(面试结尾必说:thank 是 /θ/,this 是 /ð/)"
+            },
+            {
+              "type": "chips",
+              "title": "面试高频的 th 和 v",
+              "items": [
+                {
+                  "en": "think, through /θ/"
+                },
+                {
+                  "en": "the, with /ð/"
+                },
+                {
+                  "en": "value, develop /v/"
+                },
+                {
+                  "en": "achieve, improve /v/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "口试里读准这些辅音",
+              "items": [
+                {
+                  "en": "**Three** of my roommates passed the exam.",
+                  "zh": "我有三个室友考过了。(three 舌尖咬住,别读成 tree 或 sree)"
+                },
+                {
+                  "en": "I **believe** this **advice** is **valuable**.",
+                  "zh": "我相信这条建议很有价值。(v 都是上牙碰下唇)"
+                },
+                {
+                  "en": "Please **check** the **attached** file.",
+                  "zh": "请查看附件。(check 的 k、attached 的 t 轻轻收住,不加“额”)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "听力里词尾辅音常被“吞”:\nnext week 的 t、old friend 的 d 几乎听不见。\n别指望听清每个音,靠意思和上下文补全。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "very 读成 wery,vet 读成 wet",
+              "right": "v:上牙轻碰下唇再出声;w:双唇撅圆,牙不碰唇",
+              "why": "v、w 不分是口试里很显眼的口音,\nvet(兽医)和 wet(湿的)意思完全不同。"
+            },
+            {
+              "type": "compare",
+              "title": "词尾清浊,意思差很远",
+              "items": [
+                {
+                  "en": "She won first prize.",
+                  "zh": "她得了一等奖。(prize 词尾 /z/,浊、略拖)"
+                },
+                {
+                  "en": "The price is too high.",
+                  "zh": "价格太高了。(price 词尾 /s/,清、短)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出 th 读音相同的一组",
+          "stem": "下面哪组词里 th 的读音相同? ___",
+          "options": [
+            "think, this",
+            "thank, three",
+            "the, thank"
+          ],
+          "answer": 1,
+          "explanation": "thank、three 都读 /θ/(只送气);this、the 读 /ð/(声带振动)。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出正确的一项",
+          "stem": "下面哪个词的词尾是浊辅音 /z/? ___",
+          "options": [
+            "price",
+            "prize",
+            "place",
+            "rice"
+          ],
+          "answer": 1,
+          "explanation": "prize 结尾读 /z/;price、place、rice 结尾都是清音 /s/。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填 advise 的名词形式(词尾读 /s/)",
+          "stem": "Could you give me some ___ on my CV?",
+          "answer": [
+            "advice"
+          ],
+          "explanation": "名词 advice 词尾读 /s/;动词 advise 词尾读 /z/。some 后面要名词,填 advice。"
+        }
+      ]
+    },
+    {
+      "entryId": 63,
+      "entryTitle": "重音、节奏与连读",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "ph-stress.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "四六级听力听不懂,多半不是词不认识,\n是连读、弱读把熟词“吞”了:want to 变 wanna,did you 变 /dɪdʒə/。"
+            },
+            {
+              "type": "sentence",
+              "en": "**What** are you **going** to **do** after **graduation**?",
+              "zh": "毕业后你打算做什么?(are you 弱读,重音落在实词上)"
+            },
+            {
+              "type": "chips",
+              "title": "听力里常见的“吞音”",
+              "items": [
+                {
+                  "en": "want to → wanna"
+                },
+                {
+                  "en": "going to → gonna"
+                },
+                {
+                  "en": "got to → gotta"
+                },
+                {
+                  "en": "let me → lemme"
+                },
+                {
+                  "en": "kind of → kinda"
+                },
+                {
+                  "en": "don't you → /dəʊntʃə/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "听力里的弱读和连读",
+              "items": [
+                {
+                  "en": "Could you **send it** to me **as soon as** possible?",
+                  "zh": "能尽快发给我吗?(send it 连成 sen-dit,两个 as 弱读成 /əz/)"
+                },
+                {
+                  "en": "We had **a lot of** work to do.",
+                  "zh": "我们有很多活要干。(a lot of 连成一串,of 弱读成 /əv/)"
+                },
+                {
+                  "en": "**Can I ask** a question?",
+                  "zh": "我能问个问题吗?(连成 ca-nai-ask,课堂、面试都用得上)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "实词读得重、清楚,虚词读得轻、快。\n听力先抓重读的实词,意思就有了;\n听写时再按语法把弱读的虚词补回去。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "口试一字一顿:I - am - a - student - from - Shandong.",
+              "right": "按意群连着读:I'm a student | from Shandong.",
+              "why": "四六级口试要看流利度,\n每个词都读重、词词停顿,听起来像念单词表。"
+            },
+            {
+              "type": "chips",
+              "title": "加后缀,重音挪位(口试常读错)",
+              "items": [
+                {
+                  "en": "ANalyze, aNAlysis"
+                },
+                {
+                  "en": "aCAdemy, acaDEmic"
+                },
+                {
+                  "en": "POlitics, poLItical"
+                },
+                {
+                  "en": "CElebrate, ceLEbrity"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "听力里听到下面这句,开头是哪两个词?",
+          "context": "/ˈdɪdʒə/ finish the report yesterday?",
+          "options": [
+            "Did you",
+            "Do you",
+            "Did your"
+          ],
+          "answer": 0,
+          "explanation": "did 的 d 和 you 的 /j/ 同化成 /dʒ/,Did you 听起来像 /ˈdɪdʒə/;yesterday 也说明是过去时。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出正确的一项",
+          "stem": "analysis 的重音在 ___。",
+          "options": [
+            "第 1 个音节 a",
+            "第 2 个音节 na",
+            "第 3 个音节 ly"
+          ],
+          "answer": 1,
+          "explanation": "analysis /əˈnæləsɪs/ 读 a-NA-ly-sis;它的动词 analyze 重音在第 1 个音节。"
+        },
+        {
+          "type": "fill",
+          "prompt": "口语里怎么连读?",
+          "stem": "going to 在口语里常连读成 ___ 。",
+          "answer": [
+            "gonna"
+          ],
+          "explanation": "going to 表示“打算”时,口语里常连成 gonna;听力能听懂,但作文里不要这样写。"
+        }
+      ]
+    },
+    {
+      "entryId": 26,
+      "entryTitle": "代词 (Pronoun)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "wc-pronoun.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "写作里代词决定读者跟不跟得上:\n指代不清、一会儿 we 一会儿 you,是四六级作文常见扣分点。"
+            },
+            {
+              "type": "sentence",
+              "en": "**Those who** read widely tend to write well.",
+              "zh": "广泛阅读的人往往写得好。(those who = 那些……的人,作文好用的主语)"
+            },
+            {
+              "type": "chips",
+              "title": "作文里好用的代词结构",
+              "items": [
+                {
+                  "en": "Those who …"
+                },
+                {
+                  "en": "Each of us has …"
+                },
+                {
+                  "en": "Neither of the options …"
+                },
+                {
+                  "en": "the former …, the latter …"
+                },
+                {
+                  "en": "This is why …"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "邮件、面试里的代词",
+              "items": [
+                {
+                  "en": "My teammates and **I** finished the project ahead of schedule.",
+                  "zh": "我和队友提前完成了项目。(主语用 I,放在最后)"
+                },
+                {
+                  "en": "Please let **me** know if you have any questions.",
+                  "zh": "有问题请告诉我。(邮件结尾)"
+                },
+                {
+                  "en": "The company values **its** employees.",
+                  "zh": "公司重视自己的员工。(its 没有撇号;it's = it is)"
+                },
+                {
+                  "en": "We should believe in **ourselves**.",
+                  "zh": "我们要相信自己。(反身代词)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "作文人称要统一:从头到尾用 we,\n或者用 people、students 这样的名词;\n别前一句 we、后一句 you,读者会懵。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "My hometown, it is a beautiful city.",
+              "right": "My hometown is a beautiful city.",
+              "why": "中文爱说“我的家乡,它……”,\n英语主语只能有一个,名词说过了就别再补个 it。"
+            },
+            {
+              "type": "compare",
+              "title": "反身代词还是宾格?",
+              "items": [
+                {
+                  "en": "She taught herself Python.",
+                  "zh": "她自学了 Python。(教的和学的是同一个人)"
+                },
+                {
+                  "en": "She taught her Python.",
+                  "zh": "她教另一个女生 Python。(her 是别人)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "四六级作文句子,选出最合适的一项",
+          "stem": "___ who are willing to take risks are more likely to succeed.",
+          "options": [
+            "Those",
+            "These",
+            "They",
+            "Them"
+          ],
+          "answer": 0,
+          "explanation": "those who … = 那些……的人,是固定用法;these、they、them 都不这样用。"
+        },
+        {
+          "type": "choice",
+          "prompt": "面试里介绍团队分工",
+          "stem": "My partner and ___ are responsible for the marketing plan.",
+          "options": [
+            "I",
+            "me",
+            "myself"
+          ],
+          "answer": 0,
+          "explanation": "这里作主语,用主格 I;my partner and me 作主语是常见错误,myself 也不能单独作主语。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "The university has updated ___ (it) policy on online exams.",
+          "answer": [
+            "its"
+          ],
+          "explanation": "“它的”政策,用物主代词 its,不带撇号;it's 是 it is 的缩写。"
+        }
+      ]
+    },
+    {
+      "entryId": 27,
+      "entryTitle": "动词 (Verb)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "wc-verb.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "四六级作文想提分,先换动词:\n少用 do、make、get,多用 address、boost、reveal 这样准确的动词。"
+            },
+            {
+              "type": "sentence",
+              "en": "We should **address** the problem before it gets worse.",
+              "zh": "我们应该在问题恶化前解决它。(address 比 solve 更正式)"
+            },
+            {
+              "type": "chips",
+              "title": "作文里把大路动词换掉",
+              "items": [
+                {
+                  "en": "solve → address, tackle"
+                },
+                {
+                  "en": "improve → enhance, boost"
+                },
+                {
+                  "en": "show → reveal, indicate"
+                },
+                {
+                  "en": "cause → lead to, result in"
+                },
+                {
+                  "en": "think → argue, hold"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "这些动词直接跟宾语,不加介词",
+              "items": [
+                {
+                  "en": "Please **contact** me at any time.",
+                  "zh": "随时联系我。(不说 contact with me)"
+                },
+                {
+                  "en": "The report **emphasizes** the importance of teamwork.",
+                  "zh": "报告强调团队合作的重要性。(不说 emphasize on)"
+                },
+                {
+                  "en": "He didn't **mention** the salary in the interview.",
+                  "zh": "面试时他没提薪资。(不说 mention about)"
+                },
+                {
+                  "en": "We will **approach** the issue from a new angle.",
+                  "zh": "我们会换个角度处理这个问题。(不说 approach to)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "反过来,这些不及物动词要带介词才能接宾语:\napologize to sb. for sth.、graduate from、\nreply to、comment on"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "I am graduate from Wuhan University.",
+              "right": "I graduated from Wuhan University.",
+              "why": "graduate 本身就是动词“毕业”,不用再加 am;\n想用 be 就说 I am a graduate of Wuhan University。"
+            },
+            {
+              "type": "chips",
+              "title": "邮件里常用的动词短语",
+              "items": [
+                {
+                  "en": "look forward to hearing from you"
+                },
+                {
+                  "en": "follow up on"
+                },
+                {
+                  "en": "reach out to"
+                },
+                {
+                  "en": "get back to you"
+                },
+                {
+                  "en": "set up a meeting"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The professor ___ the importance of critical thinking in her lecture.",
+          "options": [
+            "emphasized",
+            "emphasized on",
+            "emphasized about",
+            "emphasis"
+          ],
+          "answer": 0,
+          "explanation": "emphasize 是及物动词,直接跟宾语;emphasis 是名词,不能作谓语。"
+        },
+        {
+          "type": "choice",
+          "prompt": "邮件回复,选出最合适的一项",
+          "stem": "Thank you for your email. I will ___ you by Friday.",
+          "options": [
+            "reply",
+            "reply to",
+            "answer to"
+          ],
+          "answer": 1,
+          "explanation": "reply 是不及物动词,回复某人要说 reply to sb.;answer to 是“对……负责”。"
+        },
+        {
+          "type": "fill",
+          "prompt": "四六级作文句子,用括号里的词填空",
+          "stem": "In recent years, the rapid development of AI ___ (bring) great changes to our lives.",
+          "answer": [
+            "has brought",
+            "'s brought"
+          ],
+          "explanation": "in recent years 说的是到现在为止的变化,用现在完成时;主语中心词是 development,单数,用 has brought。"
+        }
+      ]
+    },
+    {
+      "entryId": 28,
+      "entryTitle": "形容词 (Adjective)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "wc-adjective.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "作文里形容词要准,不要堆 very:\nvery important 换成 crucial,very difficult 换成 challenging。"
+            },
+            {
+              "type": "sentence",
+              "en": "This is a **crucial** step towards **sustainable** development.",
+              "zh": "这是迈向可持续发展的关键一步。(crucial、sustainable 都是作文高频词)"
+            },
+            {
+              "type": "chips",
+              "title": "作文里给形容词升级",
+              "items": [
+                {
+                  "en": "very important → crucial, vital"
+                },
+                {
+                  "en": "very big → enormous"
+                },
+                {
+                  "en": "very bad → severe"
+                },
+                {
+                  "en": "very difficult → challenging"
+                },
+                {
+                  "en": "very useful → beneficial"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "这几个形容词常放在名词后面",
+              "items": [
+                {
+                  "en": "Please book the earliest flight **available**.",
+                  "zh": "请订能订到的最早航班。(available 后置 = 现有的、能用的)"
+                },
+                {
+                  "en": "This is the best solution **possible**.",
+                  "zh": "这是能想到的最佳方案。(possible 放在最高级 + 名词之后)"
+                },
+                {
+                  "en": "All the staff **involved** will receive training.",
+                  "zh": "所有相关员工都会接受培训。(involved 后置 = 相关的)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "有些形容词本身就是“到顶了”,不再加 very 或比较级:\nunique、perfect、excellent、ideal、essential。\n要加强就说 truly unique、absolutely essential。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Her presentation was very excellent.",
+              "right": "Her presentation was excellent.",
+              "why": "excellent 本身就是“非常好”,前面不加 very;\n同理不说 more perfect。"
+            },
+            {
+              "type": "compare",
+              "title": "四六级常考的形近形容词",
+              "items": [
+                {
+                  "en": "economic growth",
+                  "zh": "经济增长(economic = 经济上的)"
+                },
+                {
+                  "en": "an economical car",
+                  "zh": "省油的车(economical = 节约的)"
+                },
+                {
+                  "en": "a sensible choice",
+                  "zh": "明智的选择(sensible = 明智的)"
+                },
+                {
+                  "en": "sensitive information",
+                  "zh": "敏感信息(sensitive = 敏感的)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "四六级作文句子,选出最合适的一项",
+          "stem": "Rapid ___ growth has improved people's living standards.",
+          "options": [
+            "economic",
+            "economical",
+            "economics"
+          ],
+          "answer": 0,
+          "explanation": "economic 是“经济上的”,economic growth = 经济增长;economical 是“节约的”,economics 是“经济学”。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Is there ___ with the projector? It won't turn on.",
+          "options": [
+            "anything wrong",
+            "wrong anything",
+            "anything wrongly"
+          ],
+          "answer": 0,
+          "explanation": "修饰 anything、something 的形容词放在后面:anything wrong;wrongly 是副词,不能修饰代词。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "For busy office workers, online shopping is ___ (convenient) than shopping in stores.",
+          "answer": [
+            "more convenient"
+          ],
+          "explanation": "有 than,用比较级;convenient 是多音节词,前面加 more。"
+        }
+      ]
+    },
+    {
+      "entryId": 29,
+      "entryTitle": "副词 (Adverb)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "wc-adverb.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "写作里副词有两大用处:\n开头表态度(Admittedly、Undoubtedly),句间做衔接(however、therefore)。"
+            },
+            {
+              "type": "sentence",
+              "en": "**Admittedly**, online learning has its drawbacks.",
+              "zh": "诚然,网课有它的缺点。(作文让步段的开头)"
+            },
+            {
+              "type": "chips",
+              "title": "作文开头表态度",
+              "items": [
+                {
+                  "en": "Admittedly,"
+                },
+                {
+                  "en": "Undoubtedly,"
+                },
+                {
+                  "en": "Personally,"
+                },
+                {
+                  "en": "Ideally,"
+                },
+                {
+                  "en": "Surprisingly,"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "作文里的衔接副词",
+              "items": [
+                {
+                  "en": "Housing prices have risen sharply; **consequently**, many young people choose to rent.",
+                  "zh": "房价大涨,因此很多年轻人选择租房。"
+                },
+                {
+                  "en": "Exercise keeps you fit; **moreover**, it helps relieve stress.",
+                  "zh": "运动让人健康,而且有助于减压。"
+                },
+                {
+                  "en": "I **highly** recommend this course.",
+                  "zh": "我强烈推荐这门课。(不说 very recommend)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "加不加 ly 意思不同:\nmost 最 → mostly 大多;close 近 → closely 密切地;\nshort 短 → shortly 不久。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "The task was difficult, however we finished it on time.",
+              "right": "The task was difficult. However, we finished it on time.",
+              "why": "however 是副词不是连词,不能用逗号连两个句子;\n要么用句号或分号,要么换成 but。"
+            },
+            {
+              "type": "chips",
+              "title": "这些中式副词别再用",
+              "items": [
+                {
+                  "en": "very like → really like"
+                },
+                {
+                  "en": "very recommend → highly recommend"
+                },
+                {
+                  "en": "very agree → strongly agree"
+                },
+                {
+                  "en": "very hope → really hope"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "四六级作文句子,选出最合适的一项",
+          "stem": "I ___ agree that young people should learn to manage their money.",
+          "options": [
+            "strongly",
+            "very",
+            "much",
+            "highly"
+          ],
+          "answer": 0,
+          "explanation": "“非常同意”是 strongly agree;very 不修饰动词,highly 常和 recommend 搭配。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The two problems are ___ related, so we must solve them together.",
+          "options": [
+            "closely",
+            "close",
+            "closed"
+          ],
+          "answer": 0,
+          "explanation": "修饰形容词 related 用副词;closely related = 密切相关,close 是“近”,closed 是“关闭的”。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填 consequent 的副词形式",
+          "stem": "Many students failed the test. ___, the teacher decided to review the unit again.",
+          "answer": [
+            "Consequently"
+          ],
+          "explanation": "句号后面用衔接副词开头,consequently = 因此,后面加逗号。"
+        }
+      ]
+    },
+    {
+      "entryId": 31,
+      "entryTitle": "冠词 (Article)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "wc-article.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "中文没有冠词,作文里冠词错得最多:\n泛指抽象概念不加 the,单数可数名词前不能光着。"
+            },
+            {
+              "type": "sentence",
+              "en": "**Technology** plays **an** important role in **modern society**.",
+              "zh": "科技在现代社会中起着重要作用。(society 泛指不加 the,role 前要 an)"
+            },
+            {
+              "type": "chips",
+              "title": "a 还是 an 看读音",
+              "items": [
+                {
+                  "en": "an MBA"
+                },
+                {
+                  "en": "an SUV"
+                },
+                {
+                  "en": "an honest answer"
+                },
+                {
+                  "en": "a European country"
+                },
+                {
+                  "en": "a one-year contract"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "四六级作文的冠词",
+              "items": [
+                {
+                  "en": "**The** Internet has changed the way we learn.",
+                  "zh": "互联网改变了我们的学习方式。(Internet 习惯加 the)"
+                },
+                {
+                  "en": "**Education** is the key to a better life.",
+                  "zh": "教育是美好生活的关键。(抽象名词泛指,不加冠词)"
+                },
+                {
+                  "en": "I have **a** strong interest in data analysis.",
+                  "zh": "我对数据分析很感兴趣。(interest 前要 a)"
+                },
+                {
+                  "en": "She works as **an** engineer at **a** tech company.",
+                  "zh": "她在一家科技公司当工程师。(简历、面试里职业前别漏冠词)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "泛指用复数或不可数,不加 the:Smartphones are everywhere.\n一旦加了 the,就是特指“前面说的那些”。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "With the development of the society, the people's life has become better.",
+              "right": "With the development of society, people's lives have become better.",
+              "why": "society、people 泛指时不加 the;\n很多人的“生活”用复数 lives。四六级作文高频错句。"
+            },
+            {
+              "type": "compare",
+              "title": "a number of 和 the number of",
+              "items": [
+                {
+                  "en": "A number of students have applied.",
+                  "zh": "很多学生申请了。(= many,谓语用复数)"
+                },
+                {
+                  "en": "The number of applicants has doubled.",
+                  "zh": "申请人数翻了一番。(中心词是 number,谓语用单数)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "She has ___ MBA from a top business school.",
+          "options": [
+            "a",
+            "an",
+            "不填"
+          ],
+          "answer": 1,
+          "explanation": "MBA 读 /ˌem biː ˈeɪ/,开头是元音音素,用 an。a 还是 an 看读音,不看字母。"
+        },
+        {
+          "type": "choice",
+          "prompt": "四六级作文句子,选出最合适的一项",
+          "stem": "___ number of graduates choosing to work in small cities is increasing.",
+          "options": [
+            "The",
+            "A",
+            "An"
+          ],
+          "answer": 0,
+          "explanation": "谓语是单数 is,说的是“……的数量”,用 the number of;a number of 表示“很多”,谓语要用复数。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填一个冠词",
+          "stem": "Smartphones play ___ important role in our daily lives.",
+          "answer": [
+            "an"
+          ],
+          "explanation": "play an important role in 是固定说法;important 以元音音素开头,用 an。"
+        }
+      ]
+    },
+    {
+      "entryId": 32,
+      "entryTitle": "介词 (Preposition)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "wc-preposition.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "介词靠搭配,不靠逻辑。\n作文和邮件里写错一个介词就露馅:impact 后面跟 on,不跟 to。"
+            },
+            {
+              "type": "sentence",
+              "en": "Social media has a huge **impact on** young people.",
+              "zh": "社交媒体对年轻人影响巨大。(have an impact on,作文高频)"
+            },
+            {
+              "type": "chips",
+              "title": "作文高频:名词 + 介词",
+              "items": [
+                {
+                  "en": "impact on"
+                },
+                {
+                  "en": "solution to"
+                },
+                {
+                  "en": "access to"
+                },
+                {
+                  "en": "demand for"
+                },
+                {
+                  "en": "attitude towards"
+                },
+                {
+                  "en": "key to"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "邮件和职场里的介词",
+              "items": [
+                {
+                  "en": "Please submit the report **by** Friday.",
+                  "zh": "请在周五前交报告。(by = 不晚于,截止日期用它)"
+                },
+                {
+                  "en": "I'm writing **in response to** your job posting.",
+                  "zh": "我写信是回应贵公司的招聘启事。(求职信开头)"
+                },
+                {
+                  "en": "She is responsible **for** customer service.",
+                  "zh": "她负责客服工作。"
+                },
+                {
+                  "en": "**In terms of** salary, the second offer is better.",
+                  "zh": "就薪资而言,第二个 offer 更好。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "by 和 until 别混:\nby Friday = 周五之前做完就行;\nuntil Friday = 一直持续到周五。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "According to my opinion, the plan is not practical.",
+              "right": "In my opinion, the plan is not practical.",
+              "why": "according to 后面接别人或资料来源(according to the report);\n说自己的看法用 in my opinion。"
+            },
+            {
+              "type": "compare",
+              "title": "同一个 agree,介词一换意思就变",
+              "items": [
+                {
+                  "en": "I agree with you.",
+                  "zh": "同意某人(的看法)"
+                },
+                {
+                  "en": "I agree to the terms.",
+                  "zh": "同意条款、方案"
+                },
+                {
+                  "en": "We agreed on a date.",
+                  "zh": "就某事达成一致"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "四六级作文句子,选出最合适的一项",
+          "stem": "Online learning gives students in remote areas access ___ high-quality courses.",
+          "options": [
+            "to",
+            "for",
+            "of",
+            "with"
+          ],
+          "answer": 0,
+          "explanation": "access to sth. = 获得、使用某物的机会,固定搭配。"
+        },
+        {
+          "type": "choice",
+          "prompt": "邮件里的截止时间",
+          "stem": "Please send me your application ___ next Monday at the latest.",
+          "options": [
+            "by",
+            "until",
+            "since",
+            "in"
+          ],
+          "answer": 0,
+          "explanation": "at the latest(最晚)说明是截止时间,用 by;until 表示一直持续到某时。"
+        },
+        {
+          "type": "fill",
+          "prompt": "求职信结尾,填一个介词",
+          "stem": "Thank you ___ considering my application.",
+          "answer": [
+            "for"
+          ],
+          "explanation": "thank sb. for doing sth.,for 是介词,后面跟动名词 considering。"
+        }
+      ]
+    },
+    {
+      "entryId": 33,
+      "entryTitle": "连词 (Conjunction)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "wc-conjunction.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "中文可以一逗到底,英语两个完整句子之间要有连词或句号。\n作文里连词选得准,逻辑就清楚。"
+            },
+            {
+              "type": "sentence",
+              "en": "**Although** the salary is lower, I prefer this job **because** I can learn more.",
+              "zh": "虽然工资低一些,我更喜欢这份工作,因为能学到更多。(although 不配 but)"
+            },
+            {
+              "type": "chips",
+              "title": "作文里的逻辑连词",
+              "items": [
+                {
+                  "en": "as long as 只要"
+                },
+                {
+                  "en": "unless 除非"
+                },
+                {
+                  "en": "even though 即使"
+                },
+                {
+                  "en": "now that 既然"
+                },
+                {
+                  "en": "so that 以便"
+                },
+                {
+                  "en": "whereas 而(对比)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "一个句子里怎么连",
+              "items": [
+                {
+                  "en": "You can work from home **as long as** you finish your tasks on time.",
+                  "zh": "只要按时完成任务,就可以在家办公。"
+                },
+                {
+                  "en": "**Unless** we cut costs, the project will fail.",
+                  "zh": "除非削减成本,否则项目会失败。(unless = if not,后面别再加 not)"
+                },
+                {
+                  "en": "**Now that** you have graduated, you need to plan your career.",
+                  "zh": "既然你已经毕业了,就得规划职业了。"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "逗号连不了两个句子",
+              "items": [
+                {
+                  "en": "I was sick, so I missed the deadline.",
+                  "zh": "加 so 连起来"
+                },
+                {
+                  "en": "I missed the deadline because I was sick.",
+                  "zh": "用 because 连起来"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Although he has a lot of experience, but he didn't get the job.",
+              "right": "Although he has a lot of experience, he didn't get the job.",
+              "why": "although 和 but 只能留一个;\n中文“虽然……但是”成对用,英语不成对。"
+            },
+            {
+              "type": "examples",
+              "title": "四六级写作的让步和对比",
+              "items": [
+                {
+                  "en": "**Even though** it was raining, the volunteers kept working.",
+                  "zh": "即使在下雨,志愿者们还在继续干活。"
+                },
+                {
+                  "en": "**While** online shopping is convenient, it may lead to impulse buying.",
+                  "zh": "网购虽然方便,却可能导致冲动消费。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "___ you have a valid ID, you cannot enter the exam room.",
+          "options": [
+            "Unless",
+            "If",
+            "Because",
+            "Although"
+          ],
+          "answer": 0,
+          "explanation": "unless = 除非,“除非有有效证件,否则不能进考场”;其他三个放进去意思不通。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Although the course is difficult, ___ many students choose it.",
+          "options": [
+            "不填",
+            "but",
+            "so"
+          ],
+          "answer": 0,
+          "explanation": "前面已经有 although,后面不能再加 but;so 表结果,意思也不对。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "只要按时完成工作,你就可以在家办公。",
+          "options": [
+            "as long as",
+            "work",
+            "on time",
+            "You",
+            "your work",
+            "from home",
+            "can",
+            "you",
+            "finish",
+            "."
+          ],
+          "answer": [
+            "You",
+            "can",
+            "work",
+            "from home",
+            "as long as",
+            "you",
+            "finish",
+            "your work",
+            "on time",
+            "."
+          ],
+          "explanation": "You can work from home as long as you finish your work on time. —— as long as 引出条件,放在主句后面不用逗号。"
+        }
+      ]
+    },
+    {
+      "entryId": 34,
+      "entryTitle": "感叹词 (Interjection)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "wc-interjection.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "四六级听力里,感叹词是“态度信号”:\n听到 Well 后面多半要转折、不同意;Oh 后面往往是意外。"
+            },
+            {
+              "type": "sentence",
+              "en": "**Well**, I see your point, but I'm not sure it will work.",
+              "zh": "嗯,我明白你的意思,但我不确定行得通。(Well 开头 = 委婉地不同意)"
+            },
+            {
+              "type": "chips",
+              "title": "听力里的态度信号",
+              "items": [
+                {
+                  "en": "Well, … 犹豫、委婉不同意"
+                },
+                {
+                  "en": "Oh, really? 意外、怀疑"
+                },
+                {
+                  "en": "Oh no! 坏消息"
+                },
+                {
+                  "en": "Aha! 恍然大悟"
+                },
+                {
+                  "en": "Hmm… 正在考虑"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "面试和讨论里怎么用",
+              "items": [
+                {
+                  "en": "**Hmm**, that's a good question. Let me think for a second.",
+                  "zh": "嗯,好问题,让我想一下。(比一连串 um 自然)"
+                },
+                {
+                  "en": "**Oh**, I didn't know that. Thanks for telling me.",
+                  "zh": "哦,我还不知道,谢谢告诉我。"
+                },
+                {
+                  "en": "**Oops**, I sent the email to the wrong person.",
+                  "zh": "哎呀,邮件发错人了。"
+                },
+                {
+                  "en": "**Aha**, so that's how it works!",
+                  "zh": "啊哈,原来是这么回事!"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "面试里偶尔 um、uh 很正常,太多会显得没准备;\n需要时间想就说 Let me think about that.\n正式邮件和作文里不用感叹词。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Dear Professor Wang, Wow, thank you so much for your reply!",
+              "right": "Dear Professor Wang, Thank you very much for your reply.",
+              "why": "给老师、HR 的正式邮件不用 wow、oh 这类感叹词;\n表达感谢用 Thank you very much 或 I really appreciate it。"
+            },
+            {
+              "type": "compare",
+              "title": "同一个 Oh,语调不同意思不同",
+              "items": [
+                {
+                  "en": "Oh.",
+                  "zh": "降调:哦。(知道了,可能有点失望)"
+                },
+                {
+                  "en": "Oh?",
+                  "zh": "升调:哦?(意外,想听下文)"
+                },
+                {
+                  "en": "Oh!",
+                  "zh": "又高又重:哦!(惊喜,或突然想起来)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "听力对话,男士是什么态度?",
+          "context": "W: Shall we take the train to save money?\nM: Well, actually the bus is cheaper.",
+          "options": [
+            "不同意女士的说法",
+            "完全赞同女士",
+            "对女士的话很生气"
+          ],
+          "answer": 0,
+          "explanation": "Well, actually … 是委婉地纠正、表达不同看法:男士认为坐大巴更省钱。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "___! I forgot to attach the file. Let me send it again.",
+          "options": [
+            "Oops",
+            "Wow",
+            "Aha",
+            "Yuck"
+          ],
+          "answer": 0,
+          "explanation": "oops 用于自己犯了小错;wow 表惊叹,aha 表恍然大悟,yuck 表恶心。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出正确的一项",
+          "context": "下面哪种场合最不适合用 wow、oh 这类感叹词?",
+          "options": [
+            "给导师写正式邮件",
+            "和室友聊天",
+            "小组讨论时回应同学"
+          ],
+          "answer": 0,
+          "explanation": "感叹词多用于口语和非正式场合;给导师、HR 的正式邮件不用。"
+        }
+      ]
+    },
+    {
+      "entryId": 53,
+      "entryTitle": "主语 (Subject)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "se-subject.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "中文常常没有主语,或者拿地点当主语,英语不行。\n四六级翻译第一步:给每个句子找一个主语。"
+            },
+            {
+              "type": "sentence",
+              "en": "**The rapid growth of online shopping** has changed people's habits.",
+              "zh": "网购的迅速发展改变了人们的习惯。(长名词短语作主语,作文常用)"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "It is",
+                "形容词",
+                "**for sb. to do sth.**"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "翻译时给中文无主句找主语",
+              "items": [
+                {
+                  "en": "**We** should pay more attention to mental health.",
+                  "zh": "应该更加重视心理健康。(中文没主语,补上 we)"
+                },
+                {
+                  "en": "**Tea** was first discovered in China.",
+                  "zh": "茶最早是在中国发现的。(换成被动,让 tea 当主语)"
+                },
+                {
+                  "en": "**There is** a growing demand for nurses.",
+                  "zh": "对护士的需求越来越大。(用 there be 开头)"
+                },
+                {
+                  "en": "**The thought of the interview** made me nervous.",
+                  "zh": "一想到面试我就紧张。(让“物”当主语,更地道)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "翻译题三招找主语:\n补一个人(we、people),换成被动(让宾语当主语),\n或者用 there be、it 开头。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "In my hometown has a lot of changes.",
+              "right": "My hometown has changed a lot.",
+              "why": "介词短语不能当主语;\n中文“在我家乡有……”要让 hometown 当主语,或者用 There are …。"
+            },
+            {
+              "type": "compare",
+              "title": "主谓一致,作文常错",
+              "items": [
+                {
+                  "en": "Studying abroad is expensive.",
+                  "zh": "动名词作主语,谓语用单数"
+                },
+                {
+                  "en": "Each of the candidates has a chance.",
+                  "zh": "each of + 复数,谓语用单数"
+                },
+                {
+                  "en": "What we need is more time.",
+                  "zh": "what 从句作主语,谓语一般用单数"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "四六级作文句子,选出最合适的一项",
+          "stem": "___ is necessary for college students to learn some financial knowledge.",
+          "options": [
+            "It",
+            "This",
+            "That",
+            "There"
+          ],
+          "answer": 0,
+          "explanation": "真正的主语 to learn … 太长,放到后面,用 it 作形式主语:It is necessary for sb. to do sth.。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "___ many reasons for the popularity of short videos.",
+          "options": [
+            "There are",
+            "It has",
+            "There have",
+            "It is"
+          ],
+          "answer": 0,
+          "explanation": "“有很多原因”表示存在,用 there be;reasons 是复数,用 are。中文“有”别直译成 have。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "一想到毕业我就难过。",
+          "options": [
+            "sad",
+            "of",
+            "makes",
+            "The thought",
+            "me",
+            "graduation",
+            "."
+          ],
+          "answer": [
+            "The thought",
+            "of",
+            "graduation",
+            "makes",
+            "me",
+            "sad",
+            "."
+          ],
+          "explanation": "The thought of graduation makes me sad. —— 让“想法”当主语,比 When I think of … 更简洁地道。"
+        }
+      ]
+    },
+    {
+      "entryId": 54,
+      "entryTitle": "谓语 (Predicate)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "se-predicate.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "谓语是句子的核心,一个分句只能有一个。\n中式英语最常见的是 be 动词和实义动词叠着用:I am agree。"
+            },
+            {
+              "type": "sentence",
+              "en": "Whether we succeed **depends** on our teamwork.",
+              "zh": "我们能否成功取决于团队合作。(depend 是实义动词,前面不加 is)"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "**谓语动词**",
+                "to do(第二个动作)"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "几个动作怎么放进一句话",
+              "items": [
+                {
+                  "en": "I **hope** to get an internship this summer.",
+                  "zh": "我希望今年夏天找到实习。(第二个动词用 to do)"
+                },
+                {
+                  "en": "She **spent** the whole weekend preparing for the interview.",
+                  "zh": "她整个周末都在准备面试。(spend time doing)"
+                },
+                {
+                  "en": "The students **were asked** to submit their essays online.",
+                  "zh": "学生们被要求在线提交论文。(被动:be + done 合起来才是谓语)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "be 后面可以跟名词、形容词、doing、done,\n但不能直接跟动词原形。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "I am agree with your opinion.",
+              "right": "I agree with your opinion.",
+              "why": "agree 本身就是谓语动词,前面不能再加 am;\n同类错误:I am worry、It is depend on。"
+            },
+            {
+              "type": "compare",
+              "title": "worry 和 be worried",
+              "items": [
+                {
+                  "en": "I worry about my future.",
+                  "zh": "worry 是动词,直接作谓语"
+                },
+                {
+                  "en": "I am worried about my future.",
+                  "zh": "worried 是形容词,前面要 be"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The success of the project ___ on everyone's effort.",
+          "options": [
+            "depends",
+            "is depend",
+            "depending",
+            "is depended"
+          ],
+          "answer": 0,
+          "explanation": "depend 是实义动词,直接作谓语,主语 success 是单数 → depends;is depend 是典型的中式错误。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "She went to the library ___ some books for her thesis.",
+          "options": [
+            "to borrow",
+            "borrow",
+            "borrowed"
+          ],
+          "answer": 0,
+          "explanation": "went 已经是谓语,第二个动作用不定式 to borrow 表示目的。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "The new policy ___ (introduce) last year to help graduates find jobs.",
+          "answer": [
+            "was introduced"
+          ],
+          "explanation": "政策是“被出台”的,last year 是过去,用一般过去时的被动:was introduced。"
+        }
+      ]
+    },
+    {
+      "entryId": 55,
+      "entryTitle": "宾语 (Object)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "se-object.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "宾语出错,在邮件和面试里最显眼:\n问句放进来当宾语要用陈述语序,suggest 后面不接 sb. to do。"
+            },
+            {
+              "type": "sentence",
+              "en": "Could you tell me **when the interview will start**?",
+              "zh": "能告诉我面试几点开始吗?(宾语从句用陈述语序)"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "Could you tell me",
+                "疑问词",
+                "**主语 + 谓语**"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "这些动词的宾语形式别用错",
+              "items": [
+                {
+                  "en": "I'm considering **applying** for a master's degree.",
+                  "zh": "我在考虑申请硕士。(consider + doing)"
+                },
+                {
+                  "en": "I can't afford **to lose** this opportunity.",
+                  "zh": "我不能失去这个机会。(afford + to do)"
+                },
+                {
+                  "en": "We need to discuss **the details** first.",
+                  "zh": "我们得先讨论细节。(discuss 直接跟宾语,不加 about)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "问句一旦放进别的句子当宾语,就恢复陈述语序:\nWhen will it start? 变成 … when it will start."
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "My tutor suggested me to read more papers.",
+              "right": "My tutor suggested that I read more papers.",
+              "why": "suggest 不接 sb. to do;\n用 suggest doing 或 suggest that sb. (should) do。"
+            },
+            {
+              "type": "chips",
+              "title": "邮件里礼貌的宾语从句",
+              "items": [
+                {
+                  "en": "I wonder if …"
+                },
+                {
+                  "en": "Could you let me know whether …"
+                },
+                {
+                  "en": "I'd like to know when …"
+                },
+                {
+                  "en": "Do you know who …"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "邮件里问结果,选出最合适的一项",
+          "stem": "Could you let me know ___?",
+          "options": [
+            "when the results will be released",
+            "when will the results be released",
+            "when the results will release"
+          ],
+          "answer": 0,
+          "explanation": "宾语从句用陈述语序;结果是“被公布”,要用被动 will be released。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The doctor suggested ___ more exercise.",
+          "options": [
+            "doing",
+            "to do",
+            "me to do"
+          ],
+          "answer": 0,
+          "explanation": "suggest 后面接动名词 doing,不接 to do,也不接 sb. to do。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "I'm considering ___ (take) a part-time job this semester.",
+          "answer": [
+            "taking"
+          ],
+          "explanation": "consider 后面的宾语用动名词:consider doing。"
+        }
+      ]
+    },
+    {
+      "entryId": 56,
+      "entryTitle": "表语 (Predicative)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "se-predicative.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "面试和作文里,表语说明“我是谁、事情怎么样”。\n易错点:-ing 和 -ed 用反,不定式作表语漏了 to。"
+            },
+            {
+              "type": "sentence",
+              "en": "My goal is **to become a data analyst** within three years.",
+              "zh": "我的目标是三年内成为数据分析师。(不定式作表语,to 不能漏)"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "The key",
+                "is",
+                "**to do sth.**"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "面试自我介绍常用的表语",
+              "items": [
+                {
+                  "en": "I am **familiar with** Python and SQL.",
+                  "zh": "我熟悉 Python 和 SQL。(人作主语用 be familiar with)"
+                },
+                {
+                  "en": "I am **passionate about** education.",
+                  "zh": "我对教育充满热情。"
+                },
+                {
+                  "en": "What I can offer is **my experience in marketing**.",
+                  "zh": "我能带来的是市场营销方面的经验。"
+                },
+                {
+                  "en": "The internship was **rewarding**.",
+                  "zh": "那次实习很有收获。(rewarding 常用来评价经历)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "物作主语用 -ing:The work is challenging.\n人作主语说感受用 -ed:I'm excited about the job."
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "I am very exciting to join your team.",
+              "right": "I am very excited to join your team.",
+              "why": "exciting 是“令人兴奋的”,说的是事物;\n说自己的感受用 excited,说错就成了“我这人很让人兴奋”。"
+            },
+            {
+              "type": "compare",
+              "title": "familiar with 和 familiar to",
+              "items": [
+                {
+                  "en": "I am familiar with the software.",
+                  "zh": "人 + be familiar with + 物"
+                },
+                {
+                  "en": "The software is familiar to me.",
+                  "zh": "物 + be familiar to + 人"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The purpose of this meeting is ___ next month's schedule.",
+          "options": [
+            "to discuss",
+            "discuss",
+            "discussed",
+            "to discussing"
+          ],
+          "answer": 0,
+          "explanation": "表语说明目的是“做什么”,用不定式 to discuss;to 后面要接动词原形。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "I was ___ to hear that I had passed the final interview.",
+          "options": [
+            "thrilled",
+            "thrilling",
+            "thrill"
+          ],
+          "answer": 0,
+          "explanation": "主语是人,说自己的感受用 -ed 形容词:thrilled = 非常激动的。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填一个介词",
+          "stem": "Our team leader is very familiar ___ the project.",
+          "answer": [
+            "with"
+          ],
+          "explanation": "人作主语,“熟悉某事”用 be familiar with sth.。"
+        }
+      ]
+    },
+    {
+      "entryId": 57,
+      "entryTitle": "定语 (Attribute)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "se-attribute.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "中文的“……的”全放在名词前面;英语里单词或简单的形容词短语放前面(a very popular app),\n带介词短语、从句的长定语放后面。四六级翻译最考这一点。"
+            },
+            {
+              "type": "sentence",
+              "en": "Tea is a drink **loved by people all over the world**.",
+              "zh": "茶是一种全世界人们都喜爱的饮品。(长定语放到名词后面)"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "中心名词",
+                "**后置的长定语**"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "翻译题:中文前置,英文后置",
+              "items": [
+                {
+                  "en": "Students **who major in finance** often work in banks.",
+                  "zh": "学金融的学生常去银行工作。(定语从句后置)"
+                },
+                {
+                  "en": "Beijing has many universities **with a long history**.",
+                  "zh": "北京有很多历史悠久的大学。(介词短语后置)"
+                },
+                {
+                  "en": "The number of people **living in cities** keeps growing.",
+                  "zh": "住在城市里的人越来越多。(分词短语后置)"
+                },
+                {
+                  "en": "I'm looking for **a three-month** internship.",
+                  "zh": "我在找一份三个月的实习。(连字符定语放前面)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "连字符定语里的名词用单数:\na ten-minute break、a five-year plan,\n不说 a ten-minutes break。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "This is a very popular among young people app.",
+              "right": "This is an app that is very popular among young people.",
+              "why": "popular among young people 带了 among young people,要放到名词后面;\n只有 (very) popular 时才放前面:a (very) popular app。"
+            },
+            {
+              "type": "compare",
+              "title": "作文里让定语更简洁",
+              "items": [
+                {
+                  "en": "Students who are interested in the program can apply.",
+                  "zh": "定语从句"
+                },
+                {
+                  "en": "Students interested in the program can apply.",
+                  "zh": "省掉 who are,更简洁"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Students ___ in the volunteer program will receive a certificate.",
+          "options": [
+            "involved",
+            "involving",
+            "who involved",
+            "are involved"
+          ],
+          "answer": 0,
+          "explanation": "be involved in = 参与;作后置定语省掉 who are,用过去分词 involved。who involved 缺宾语,are involved 会多出一个谓语。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "We have a ___ break between the two classes.",
+          "options": [
+            "ten-minute",
+            "ten-minutes",
+            "ten minute's"
+          ],
+          "answer": 0,
+          "explanation": "数字 + 连字符 + 名词作定语,名词用单数:a ten-minute break。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "住在大城市的年轻人压力很大。",
+          "options": [
+            "are",
+            "big cities",
+            "who",
+            "great pressure",
+            "Young people",
+            "under",
+            "live",
+            "in",
+            "."
+          ],
+          "answer": [
+            "Young people",
+            "who",
+            "live",
+            "in",
+            "big cities",
+            "are",
+            "under",
+            "great pressure",
+            "."
+          ],
+          "explanation": "Young people who live in big cities are under great pressure. —— “住在大城市的”是定语从句,放在 young people 后面。"
+        }
+      ]
+    },
+    {
+      "entryId": 58,
+      "entryTitle": "状语 (Adverbial)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "se-adverbial.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "中文把时间、地点放在动词前,英语一般放到句末。\n作文开头还常用状语引出话题:With the development of …"
+            },
+            {
+              "type": "sentence",
+              "en": "I met my supervisor **in the library** **yesterday afternoon**.",
+              "zh": "我昨天下午在图书馆见了导师。(英语顺序:动作 → 地点 → 时间)"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语 + 谓语 + 宾语",
+                "**地点**",
+                "**时间**"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "作文里常用的状语",
+              "items": [
+                {
+                  "en": "**With the rapid development of technology**, our lives have become more convenient.",
+                  "zh": "随着科技的快速发展,我们的生活更加便利。(作文常见开头)"
+                },
+                {
+                  "en": "**To some extent**, social media brings people closer.",
+                  "zh": "在某种程度上,社交媒体拉近了人们的距离。"
+                },
+                {
+                  "en": "**In order to improve their skills**, many students take online courses.",
+                  "zh": "为了提高技能,很多学生上网课。(目的状语)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "时间、地点都有好几层时,小单位在前、大单位在后:\nat 9 a.m. on Monday、in Haidian, Beijing。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "I tomorrow will submit the report.",
+              "right": "I will submit the report tomorrow.",
+              "why": "中文说“我明天交”,英语的时间状语放句末或句首,\n不夹在主语和谓语中间。"
+            },
+            {
+              "type": "chips",
+              "title": "作文里的状语短语",
+              "items": [
+                {
+                  "en": "As a matter of fact,"
+                },
+                {
+                  "en": "On the whole,"
+                },
+                {
+                  "en": "In the long run,"
+                },
+                {
+                  "en": "Above all,"
+                },
+                {
+                  "en": "In this way,"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "四六级作文开头,选出最合适的一项",
+          "stem": "___ the development of the Internet, online payment has become common.",
+          "options": [
+            "With",
+            "As",
+            "Because",
+            "Since"
+          ],
+          "answer": 0,
+          "explanation": "后面是名词短语 the development of …,用介词 with;as、because、since 作连词时后面要接完整的句子。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填一个词",
+          "stem": "In ___ to improve my spoken English, I joined the English club.",
+          "answer": [
+            "order"
+          ],
+          "explanation": "in order to do = 为了做某事,作目的状语。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出语序正确的一句",
+          "context": "我明天把报告交上去。",
+          "options": [
+            "I will submit the report tomorrow.",
+            "I tomorrow will submit the report.",
+            "I will tomorrow submit the report."
+          ],
+          "answer": 0,
+          "explanation": "时间状语 tomorrow 放句末(或句首),不插在主语和谓语之间。"
+        }
+      ]
+    },
+    {
+      "entryId": 59,
+      "entryTitle": "补语 (Complement)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "se-complement.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "补语把宾语“怎么样”说完整。\n邮件和作文里最常用:keep me informed、make it possible、get it done。"
+            },
+            {
+              "type": "sentence",
+              "en": "Please **keep me informed** of any changes.",
+              "zh": "有任何变化请随时通知我。(informed 补充说明 me)"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "make it",
+                "**形容词**",
+                "for sb. to do sth."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "职场和作文里的补语",
+              "items": [
+                {
+                  "en": "Online banking **makes it possible** for us to pay bills at home.",
+                  "zh": "网上银行让我们在家就能缴费。"
+                },
+                {
+                  "en": "I need to **get this report finished** by noon.",
+                  "zh": "我得在中午前把报告搞定。(get sth. done)"
+                },
+                {
+                  "en": "The manager **considered her** the best candidate.",
+                  "zh": "经理认为她是最佳人选。(名词作补语)"
+                },
+                {
+                  "en": "I'll **have my CV checked** by a career advisor.",
+                  "zh": "我会请就业顾问帮我看看简历。(找别人做)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "补语和宾语能画等号:her = the best candidate。\n宾语和动作是被动关系就用 done:\n报告“被完成” → get the report finished。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "The Internet makes possible for us to work from home.",
+              "right": "The Internet makes it possible for us to work from home.",
+              "why": "真正的宾语 to work … 太长,要先放 it 占位,\n补语 possible 跟在 it 后面。四六级作文高频句型。"
+            },
+            {
+              "type": "compare",
+              "title": "keep 后面的三种补语",
+              "items": [
+                {
+                  "en": "Please keep your phone switched off.",
+                  "zh": "手机保持关机。(done,被动)"
+                },
+                {
+                  "en": "Sorry to keep you waiting.",
+                  "zh": "让你久等了。(doing,主动)"
+                },
+                {
+                  "en": "Keep your answers short.",
+                  "zh": "回答保持简短。(形容词)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "四六级作文句子,选出最合适的一项",
+          "stem": "The new subway line makes ___ easier for us to get around the city.",
+          "options": [
+            "it",
+            "this",
+            "不填"
+          ],
+          "answer": 0,
+          "explanation": "真正的宾语是 to get around the city,用 it 作形式宾语:make it + 形容词 + for sb. to do。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Sorry to keep you ___. The meeting ran late.",
+          "options": [
+            "waiting",
+            "wait",
+            "waited"
+          ],
+          "answer": 0,
+          "explanation": "你“一直在等”,是主动、持续的动作,keep sb. doing。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "I need to get my laptop ___ (repair) before the exam.",
+          "answer": [
+            "repaired"
+          ],
+          "explanation": "电脑是“被修”的,get sth. done:get my laptop repaired。"
+        }
+      ]
+    },
+    {
+      "entryId": 23,
+      "entryTitle": "系动词 (Linking Verb)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "se-linking-verb.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "作文里描写“变化”和“结果”,系动词比一个 is 有表现力:\nbecome、go、run、turn out 都能用。"
+            },
+            {
+              "type": "sentence",
+              "en": "The plan **turned out** to be a great success.",
+              "zh": "结果证明这个计划非常成功。(turn out 后面接 to be 或形容词)"
+            },
+            {
+              "type": "chips",
+              "title": "“变化”类系动词的固定搭配",
+              "items": [
+                {
+                  "en": "go viral 走红"
+                },
+                {
+                  "en": "go wrong 出问题"
+                },
+                {
+                  "en": "fall ill 生病"
+                },
+                {
+                  "en": "run short 短缺"
+                },
+                {
+                  "en": "come true 实现"
+                },
+                {
+                  "en": "stay healthy 保持健康"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "四六级作文里的系动词",
+              "items": [
+                {
+                  "en": "Online shopping has **become** part of our daily life.",
+                  "zh": "网购已经成了日常生活的一部分。"
+                },
+                {
+                  "en": "The video **went** viral overnight.",
+                  "zh": "那个视频一夜爆红。"
+                },
+                {
+                  "en": "Water is **running** short in many areas.",
+                  "zh": "很多地区的水日益短缺。"
+                },
+                {
+                  "en": "His suggestion **sounds** like a good idea.",
+                  "zh": "他的建议听起来是个好主意。(sound like + 名词)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "look、sound、seem 后面接形容词;\n要接名词就加 like:sounds great、sounds like a plan。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "You look like very tired today.",
+              "right": "You look very tired today.",
+              "why": "look like 后面接名词(look like a student);\n接形容词直接用 look,中间不加 like。"
+            },
+            {
+              "type": "compare",
+              "title": "grow 是系动词还是实义动词?",
+              "items": [
+                {
+                  "en": "The company grew rapidly.",
+                  "zh": "实义动词“发展”,后面接副词"
+                },
+                {
+                  "en": "The room grew quiet.",
+                  "zh": "系动词“变得”,后面接形容词"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Their new product ___ viral on social media within a week.",
+          "options": [
+            "went",
+            "came",
+            "fell"
+          ],
+          "answer": 0,
+          "explanation": "go viral = 在网上走红,固定搭配;come true、fall ill 才用 come、fall。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "That sounds ___ a good plan.",
+          "options": [
+            "like",
+            "as",
+            "so"
+          ],
+          "answer": 0,
+          "explanation": "a good plan 是名词短语,sound 后面接名词要加 like。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填一个词",
+          "stem": "Contrary to our expectations, the exam turned ___ to be quite easy.",
+          "answer": [
+            "out"
+          ],
+          "explanation": "turn out to be = 结果是、原来是。"
+        }
+      ]
+    },
+    {
+      "entryId": 65,
+      "entryTitle": "长句拆解",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "se-long-sentence.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "四六级阅读的长句,先圈谓语、找主干,\n再把短语和从句一个个挂回去。"
+            },
+            {
+              "type": "sentence",
+              "en": "**The survey**, conducted last year, **shows** that most graduates prefer stable jobs.",
+              "zh": "去年做的那项调查显示,大多数毕业生更喜欢稳定的工作。(主干:The survey shows that …)"
+            },
+            {
+              "type": "chips",
+              "title": "四步拆长句",
+              "items": [
+                {
+                  "en": "1 圈谓语"
+                },
+                {
+                  "en": "2 找连词"
+                },
+                {
+                  "en": "3 定主干"
+                },
+                {
+                  "en": "4 挂修饰"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "一个长句是怎么长出来的",
+              "items": [
+                {
+                  "en": "**The researchers found** a link.",
+                  "zh": "主干:研究人员发现了一个关联。"
+                },
+                {
+                  "en": "**The researchers** at Harvard **found** a link between sleep and memory.",
+                  "zh": "加介词短语:哈佛的研究人员发现了睡眠和记忆之间的关联。"
+                },
+                {
+                  "en": "**The researchers** at Harvard, who studied five hundred students, **found** a link between sleep and memory.",
+                  "zh": "再加定语从句:研究了五百名学生的哈佛研究人员……"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "圈出谓语后:有几个谓语就有几个分句,\n不在任何从句里的那个就是主句谓语。\nconducted、studying 这样的非谓语不算。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "The city has a long history, it has many places of interest, it attracts many tourists.",
+              "right": "With a long history and many places of interest, the city attracts many tourists.",
+              "why": "四六级翻译:中文一逗到底,英文要分主次;\n挑最重要的动作当谓语,其余变成短语或从句。"
+            },
+            {
+              "type": "examples",
+              "title": "翻译:把中文的几个短句合成一句",
+              "items": [
+                {
+                  "en": "**Located** on the Yangtze River, Wuhan **is** an important transport hub.",
+                  "zh": "武汉位于长江边,是重要的交通枢纽。(“位于”变成分词短语)"
+                },
+                {
+                  "en": "Tea, **which originated in China**, **is** now popular all over the world.",
+                  "zh": "茶起源于中国,如今风靡全世界。(“起源于”变成定语从句)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "这句话的主干是?",
+          "context": "The professor who supervised my thesis, a well-known economist, has recently published a book that challenges traditional views.",
+          "options": [
+            "The professor has published a book.",
+            "The professor supervised my thesis.",
+            "A book challenges traditional views."
+          ],
+          "answer": 0,
+          "explanation": "who supervised my thesis 和 that challenges … 都是定语从句,a well-known economist 是同位语;去掉后剩 The professor has published a book。"
+        },
+        {
+          "type": "choice",
+          "prompt": "主句的谓语动词是?",
+          "context": "Students living far from campus, who often spend hours commuting, are more likely to skip morning classes.",
+          "options": [
+            "are",
+            "living",
+            "spend",
+            "skip"
+          ],
+          "answer": 0,
+          "explanation": "living 是非谓语,spend 在 who 引导的从句里,skip 是不定式的一部分;主句谓语是 are。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空(注意找主语中心词)",
+          "stem": "The books recommended by our professor, which I borrowed from the library last week, ___ (be) very helpful.",
+          "answer": [
+            "are",
+            "were",
+            "have been"
+          ],
+          "explanation": "主语中心词是 books(复数),recommended … 和 which … 都是修饰;谓语用 are 或 were。"
+        }
+      ]
+    },
+    {
+      "entryId": 39,
+      "entryTitle": "句型④ 双宾语 (S + V + IO + DO)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "sp-svoo.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "邮件和职场里天天用双宾语:send me the file、give you feedback。\n但 explain、introduce、suggest 不能这样用。"
+            },
+            {
+              "type": "sentence",
+              "en": "Could you **send me the slides** after the meeting?",
+              "zh": "会后能把幻灯片发我吗?"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "动词",
+                "**人**",
+                "**物**"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "职场高频的双宾语",
+              "items": [
+                {
+                  "en": "Can you **do me a favor**?",
+                  "zh": "能帮我个忙吗?(固定说法)"
+                },
+                {
+                  "en": "This app **saves us a lot of time**.",
+                  "zh": "这个应用帮我们省了很多时间。"
+                },
+                {
+                  "en": "The course **cost me** two thousand yuan.",
+                  "zh": "这门课花了我两千块。(cost + 人 + 钱)"
+                },
+                {
+                  "en": "They **offered me the position** after the second interview.",
+                  "zh": "第二轮面试后他们给了我这个职位。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "“物”是代词 it、them 时,只能用介词结构:\nI'll send it to you.(不说 send you it)"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Let me introduce you my teammates.",
+              "right": "Let me introduce my teammates to you.",
+              "why": "introduce 不能带双宾语;\n同类的还有 explain、describe、suggest、announce。"
+            },
+            {
+              "type": "compare",
+              "title": "变被动,谁当主语?",
+              "items": [
+                {
+                  "en": "I was offered a full scholarship.",
+                  "zh": "人作主语,更常用"
+                },
+                {
+                  "en": "A full scholarship was offered to me.",
+                  "zh": "物作主语,人前面要加 to"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Could you explain ___?",
+          "options": [
+            "the policy to us",
+            "us the policy",
+            "us about the policy"
+          ],
+          "answer": 0,
+          "explanation": "explain 不能带双宾语,要说 explain sth. to sb.。"
+        },
+        {
+          "type": "choice",
+          "prompt": "邮件回复,选出最合适的一项",
+          "stem": "I've finished the report. I'll email ___ this afternoon.",
+          "options": [
+            "it to you",
+            "you it",
+            "to you it"
+          ],
+          "answer": 0,
+          "explanation": "直接宾语是代词 it,只能用介词结构:email it to you。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "This online tool can save ___ (we) a lot of time.",
+          "answer": [
+            "us"
+          ],
+          "explanation": "save sb. sth. = 为某人省下……;we 放在动词后面作宾语,用宾格 us。"
+        }
+      ]
+    },
+    {
+      "entryId": 40,
+      "entryTitle": "句型⑤ 复合宾语 (S + V + O + C)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "sp-svoc.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "复合宾语 = 宾语 + 说明宾语的补语。\n面试开场 Let me introduce myself 就是这个句型,let 后面不加 to。"
+            },
+            {
+              "type": "sentence",
+              "en": "**Let me introduce** myself.",
+              "zh": "请允许我自我介绍一下。(let + 宾语 + 动词原形)"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "make / let / have",
+                "**宾语**",
+                "**动词原形**"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "职场和作文常用",
+              "items": [
+                {
+                  "en": "The board **appointed her CEO** last month.",
+                  "zh": "董事会上个月任命她为 CEO。(名词作补语,职位前不加 the)"
+                },
+                {
+                  "en": "Many students **consider it necessary** to get a master's degree.",
+                  "zh": "很多学生认为读个硕士很有必要。(it 作形式宾语)"
+                },
+                {
+                  "en": "My manager **had me rewrite** the proposal.",
+                  "zh": "经理让我重写了方案。(have sb. do)"
+                },
+                {
+                  "en": "Don't **leave the problem unsolved**.",
+                  "zh": "别把问题晾着不解决。(leave + 宾语 + 形容词)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "④ 和 ⑤ 怎么分:后两个成分能画等号就是 ⑤。\nThey appointed her CEO.(her = CEO)"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Let me to introduce myself.",
+              "right": "Let me introduce myself.",
+              "why": "let、make、have 后面的补语用动词原形,不加 to;\nask、want、encourage 才接 to do。"
+            },
+            {
+              "type": "compare",
+              "title": "have 和 get 都能“让人做”",
+              "items": [
+                {
+                  "en": "I had a friend proofread my essay.",
+                  "zh": "have sb. do"
+                },
+                {
+                  "en": "I got a friend to proofread my essay.",
+                  "zh": "get sb. to do"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "My supervisor ___ me revise the paper three times.",
+          "options": [
+            "had",
+            "asked",
+            "got",
+            "wanted"
+          ],
+          "answer": 0,
+          "explanation": "空后是动词原形 revise,只有使役动词 have 能这样用;ask、get、want 后面要接 to do。"
+        },
+        {
+          "type": "choice",
+          "prompt": "四六级作文句子,选出最合适的一项",
+          "stem": "We all consider ___ our duty to protect the environment.",
+          "options": [
+            "it",
+            "that",
+            "不填"
+          ],
+          "answer": 0,
+          "explanation": "真正的宾语是 to protect the environment,用 it 作形式宾语,our duty 是补语。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "The good news made everyone ___ (feel) hopeful.",
+          "answer": [
+            "feel"
+          ],
+          "explanation": "make sb. do,make 后面的补语用动词原形,不加 to。"
+        }
+      ]
+    },
+    {
+      "entryId": 43,
+      "entryTitle": "疑问句 (Interrogative Sentence)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "st-interrogative.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "面试官的问题、课堂讨论的提问,都离不开疑问句。\n四六级听力的题目几乎都是疑问句,先看题再听,效率最高。"
+            },
+            {
+              "type": "sentence",
+              "en": "**Where do you see** yourself in five years?",
+              "zh": "你觉得五年后的自己会是什么样?(面试经典问题)"
+            },
+            {
+              "type": "chips",
+              "title": "面试官最爱问",
+              "items": [
+                {
+                  "en": "Why do you want this job?"
+                },
+                {
+                  "en": "What are your strengths?"
+                },
+                {
+                  "en": "How do you handle pressure?"
+                },
+                {
+                  "en": "Do you have any questions for us?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "讨论和邮件里礼貌地问",
+              "items": [
+                {
+                  "en": "**Could you** clarify what you mean by that?",
+                  "zh": "能解释一下你的意思吗?(课堂讨论)"
+                },
+                {
+                  "en": "**Would it be possible** to reschedule the interview?",
+                  "zh": "面试能不能改个时间?(比 Can you … 更委婉)"
+                },
+                {
+                  "en": "**Isn't** this deadline a bit too tight?",
+                  "zh": "这个截止日期是不是有点太紧了?(否定疑问 = 委婉地表达不同意)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "四六级听力常问 What does the man mean?\n正确答案往往不是原话,而是把原话换了个说法。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "How do you think of the new policy?",
+              "right": "What do you think of the new policy?",
+              "why": "think of 问的是“什么”看法,用 what;\n想用 how,就说 How do you feel about …?"
+            },
+            {
+              "type": "compare",
+              "title": "面试结束时问结果",
+              "items": [
+                {
+                  "en": "When will I know the result?",
+                  "zh": "太直接,像在催"
+                },
+                {
+                  "en": "May I ask when I can expect to hear from you?",
+                  "zh": "更礼貌、更职业"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "___ do you think of the job offer?",
+          "options": [
+            "What",
+            "How",
+            "Which"
+          ],
+          "answer": 0,
+          "explanation": "“你觉得……怎么样”是 What do you think of …?,不说 How do you think of。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "— You haven't sent the email yet, ___? — No, I'll send it right away.",
+          "options": [
+            "have you",
+            "haven't you",
+            "did you"
+          ],
+          "answer": 0,
+          "explanation": "反义疑问句前否后肯:前面是 haven't sent,后面用 have you。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "你为什么想申请这个职位?",
+          "options": [
+            "want",
+            "this position",
+            "Why",
+            "you",
+            "to apply for",
+            "do",
+            "?"
+          ],
+          "answer": [
+            "Why",
+            "do",
+            "you",
+            "want",
+            "to apply for",
+            "this position",
+            "?"
+          ],
+          "explanation": "Why do you want to apply for this position? —— 疑问词 + 助动词 do + 主语 + 动词原形。"
+        }
+      ]
+    },
+    {
+      "entryId": 45,
+      "entryTitle": "感叹句 (Exclamatory Sentence)",
+      "stage": "college",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "st-exclamatory.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "感叹句在作文里少用,在口语和听力里很常见。\n听懂 What a relief! What a coincidence! 就知道说话人什么情绪。"
+            },
+            {
+              "type": "sentence",
+              "en": "**What a relief!** I finally passed the driving test.",
+              "zh": "总算松了口气!我终于通过了驾照考试。"
+            },
+            {
+              "type": "chips",
+              "title": "听力里常见的感叹句",
+              "items": [
+                {
+                  "en": "What a relief! 松了口气"
+                },
+                {
+                  "en": "What a coincidence! 真巧"
+                },
+                {
+                  "en": "What a shame! 真可惜"
+                },
+                {
+                  "en": "How thoughtful of you! 你想得真周到"
+                },
+                {
+                  "en": "How embarrassing! 太尴尬了"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "邮件和对话里的感叹",
+              "items": [
+                {
+                  "en": "**How kind of you** to help me with my application!",
+                  "zh": "你帮我弄申请,真是太好了!(How + 形容词 + of you)"
+                },
+                {
+                  "en": "**What a great opportunity** this is!",
+                  "zh": "这真是个好机会!"
+                },
+                {
+                  "en": "**How quickly** time flies at university!",
+                  "zh": "大学时光过得真快!(How + 副词)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "改写题常考:\nWhat a great opportunity this is! = How great this opportunity is!\nWhat 抓名词,How 抓形容词或副词。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "What a good news it is!",
+              "right": "What good news it is!",
+              "why": "news 不可数,前面不能加 a;\n同类:What luck!、What useful information!"
+            },
+            {
+              "type": "compare",
+              "title": "so 和 such 也能表感叹",
+              "items": [
+                {
+                  "en": "The interview was so stressful!",
+                  "zh": "so + 形容词"
+                },
+                {
+                  "en": "It was such a stressful interview!",
+                  "zh": "such + a + 形容词 + 名词"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "___ luck we had! The last train was still waiting.",
+          "options": [
+            "What",
+            "What a",
+            "How"
+          ],
+          "answer": 0,
+          "explanation": "luck 是不可数名词,前面用 What,不加 a;How 后面要接形容词或副词。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "___ thoughtful of you to bring an umbrella for me!",
+          "options": [
+            "How",
+            "What",
+            "What a"
+          ],
+          "answer": 0,
+          "explanation": "thoughtful 是形容词,How + 形容词 + of you to do sth.。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填一个词",
+          "stem": "___ a coincidence! I didn't expect to see you at the job fair.",
+          "answer": [
+            "What"
+          ],
+          "explanation": "coincidence 是名词,前面有 a,用 What a coincidence!(真巧!)"
+        }
+      ]
+    }
+  ]
+}

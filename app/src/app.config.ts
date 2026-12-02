@@ -6,7 +6,10 @@ export default defineAppConfig({
     'pages/quiz/index',
     'pages/login/index',
     'pages/ai/index',
-    'pages/agreement/index'
+    'pages/agreement/index',
+    'pages/words/index',
+    'pages/search/index',
+    'pages/share/index'
   ],
   window: {
     backgroundTextStyle: 'light',

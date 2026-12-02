@@ -126,6 +126,7 @@ import { back, toast, tap, go } from '../../utils/nav'
 import { openAI } from '../../utils/lesson'
 import { stopAudio } from '../../utils/audio'
 import { cacheGet, cacheSet } from '../../utils/cache'
+import { useShareAppMessage, useShareTimeline } from '@tarojs/taro'
 
 const router = useRouter()
 const id = Number(router.params.id)
@@ -179,6 +180,10 @@ function show (l: Lesson) {
 }
 onMounted(() => load())
 onUnmounted(stopAudio)
+
+// 小程序转发:带上这个知识点,打开就是这一篇
+useShareAppMessage(() => ({ title: `一张图看懂「${navTitle.value || '英语知识点'}」`, path: `/pages/lesson/index?id=${id}` }))
+useShareTimeline(() => ({ title: `一张图看懂「${navTitle.value || '英语知识点'}」`, query: `id=${id}` }))
 
 const card = computed(() => (lesson.value?.card && lesson.value.card.screens.length ? lesson.value.card : null))
 const isLast = computed(() => !!card.value && cur.value >= card.value.screens.length - 1)

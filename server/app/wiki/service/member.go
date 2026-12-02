@@ -339,6 +339,7 @@ type Snapshot struct {
 	Wrong    map[string]WrongItem    `json:"wrong"`
 	Last     *LastItem               `json:"last"`
 	Review   map[string]ReviewItem   `json:"review"`
+	Words    map[string]ReviewItem   `json:"words"`
 }
 
 // LocalState App 本机的学习记录,登录时合并上来
@@ -349,6 +350,7 @@ type LocalState struct {
 	Wrong    map[string]WrongItem    `json:"wrong"`
 	Last     *LastItem               `json:"last"`
 	Review   map[string]ReviewItem   `json:"review"`
+	Words    map[string]ReviewItem   `json:"words"`
 }
 
 func LoadSnapshot(db *gorm.DB, memberId int) (*Snapshot, error) {
@@ -394,6 +396,11 @@ func LoadSnapshot(db *gorm.DB, memberId int) (*Snapshot, error) {
 	for _, r := range rs {
 		s.Review[strconv.Itoa(r.EntryId)] = ReviewItem{Step: r.Step, Due: r.DueAt.UnixMilli(), Last: r.LastAt.UnixMilli()}
 	}
+	words, err := loadWordProgress(db, memberId)
+	if err != nil {
+		return nil, err
+	}
+	s.Words = words
 	return s, nil
 }
 
@@ -544,6 +551,15 @@ func MergeLocal(db *gorm.DB, memberId int, in LocalState) error {
 				return err
 			}
 		}
+		for k, it := range in.Words {
+			id, err := strconv.Atoi(k)
+			if err != nil || id <= 0 || it.Last <= 0 || it.Step < 0 || it.Step > 20 {
+				continue
+			}
+			if err := saveWordProgress(tx, memberId, id, it); err != nil {
+				return err
+			}
+		}
 		updates := map[string]interface{}{}
 		if in.Stage != "" {
 			updates["stage"] = truncate(in.Stage, 16)
@@ -570,9 +586,23 @@ func ClearProgress(db *gorm.DB, memberId int) error {
 		if err := tx.Where("member_id = ?", memberId).Delete(&models.WikiReview{}).Error; err != nil {
 			return err
 		}
+		if err := tx.Where("member_id = ?", memberId).Delete(&models.WikiWordProgress{}).Error; err != nil {
+			return err
+		}
 		return tx.Model(&models.WikiMember{}).Where("id = ?", memberId).
 			Updates(map[string]interface{}{"last_entry_id": 0, "last_name": ""}).Error
 	})
+}
+
+var remindRe = regexp.MustCompile(`^([01]\d|2[0-3]):[0-5]\d$`)
+
+// UpdateRemind 学习提醒的开关和时间
+func UpdateRemind(db *gorm.DB, memberId int, on bool, at string) error {
+	if !remindRe.MatchString(at) {
+		return userErr(422, "提醒时间格式不对")
+	}
+	return db.Model(&models.WikiMember{}).Where("id = ?", memberId).
+		Updates(map[string]interface{}{"remind_on": on, "remind_time": at}).Error
 }
 
 // UpdateMember 改昵称、学段(空字符串表示不改)

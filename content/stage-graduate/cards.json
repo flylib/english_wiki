@@ -1,0 +1,3724 @@
+{
+  "cards": [
+    {
+      "entryId": 63,
+      "entryTitle": "重音、节奏与连读",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "ph-stress.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "学术报告听不懂、自己汇报讲不清,\n常常不是词汇问题,而是重音和节奏。"
+            },
+            {
+              "type": "sentence",
+              "en": "We didn't **replicate** the effect; we **extended** it.",
+              "zh": "我们不是重复了这个效应,而是拓展了它。(对比重音:形成对比的两个动词读重)"
+            },
+            {
+              "type": "chips",
+              "title": "汇报、答辩时该读重的",
+              "items": [
+                {
+                  "en": "数据和结论词"
+                },
+                {
+                  "en": "对比的两边"
+                },
+                {
+                  "en": "否定词 not、never"
+                },
+                {
+                  "en": "转折词 however"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "学术词:加后缀,重音往后挪",
+              "items": [
+                {
+                  "en": "**a**nalyse, a**na**lysis, ana**ly**tical",
+                  "zh": "分析(动词、名词、形容词),重音一路往后挪"
+                },
+                {
+                  "en": "hy**po**thesis, hypo**the**tical",
+                  "zh": "假设 → 假设的"
+                },
+                {
+                  "en": "**the**ory, theo**re**tical",
+                  "zh": "理论 → 理论的"
+                },
+                {
+                  "en": "a**ca**demy, aca**de**mic",
+                  "zh": "学院 → 学术的"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "-ic、-ical、-ity、-ion 结尾的词,重音一般落在后缀前面那个音节。\n考研复试自我介绍里 academic 读错重音,很扎耳。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "以为 can 和 can't 只靠结尾的 t 区分",
+              "right": "靠重音区分:肯定的 can 弱读 /kən/,否定的 can't 重读 /kɑːnt/",
+              "why": "讲座和听力里 t 常被吞掉,结论正好相反时,只能听重音。"
+            },
+            {
+              "type": "examples",
+              "title": "意群停顿:长句按意思分组读",
+              "items": [
+                {
+                  "en": "The data we collected last year suggest that the effect is small.",
+                  "zh": "The data we collected last year | suggest that | the effect is small. 主语长,读完主语稍停"
+                },
+                {
+                  "en": "Previous studies, however, have reached different conclusions.",
+                  "zh": "插入语 however 两边各停一下,读轻读快"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "这句话里哪两个词带对比重音?",
+          "context": "The effect was found in adults, not in children.",
+          "options": [
+            "was 和 in",
+            "adults 和 children",
+            "the 和 found"
+          ],
+          "answer": 1,
+          "explanation": "说话人要强调“是成人,不是儿童”,形成对比的 adults 和 children 读重;was、in 这类虚词弱读。"
+        },
+        {
+          "type": "choice",
+          "prompt": "theoretical 的重音在哪?(大写表示重读)",
+          "context": "theoretical",
+          "options": [
+            "THEoretical",
+            "theoREtical",
+            "theoretiCAL"
+          ],
+          "answer": 1,
+          "explanation": "-ical 结尾,重音落在后缀前一个音节:theo-RE-tical。名词 theory 的重音在第一个音节,加后缀后挪了。"
+        },
+        {
+          "type": "choice",
+          "prompt": "讲座里听到 /kən/,说话人最可能说的是哪个词?",
+          "context": "We /kən/ draw a firm conclusion from these data.",
+          "options": [
+            "can",
+            "can't"
+          ],
+          "answer": 0,
+          "explanation": "肯定句里 can 弱读成 /kən/;can't 要重读,元音饱满,读作 /kɑːnt/。所以这里是“能得出结论”。"
+        }
+      ]
+    },
+    {
+      "entryId": 33,
+      "entryTitle": "连词 (Conjunction)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "wc-conjunction.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "论文的逻辑,全靠连接词撑着。\n分清“真连词”和“连接副词”,句子才不会连错。"
+            },
+            {
+              "type": "sentence",
+              "en": "**Although** the sample was small, the effect was consistent across all groups.",
+              "zh": "虽然样本量小,但效应在所有组中都一致。"
+            },
+            {
+              "type": "chips",
+              "title": "论文常用的从属连词",
+              "items": [
+                {
+                  "en": "whereas"
+                },
+                {
+                  "en": "given that"
+                },
+                {
+                  "en": "provided that"
+                },
+                {
+                  "en": "in that"
+                },
+                {
+                  "en": "insofar as"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "论文里怎么连",
+              "items": [
+                {
+                  "en": "Men tended to overestimate their ability, **whereas** women tended to underestimate it.",
+                  "zh": "男性倾向于高估自己的能力,而女性倾向于低估。(whereas 表对比)"
+                },
+                {
+                  "en": "**Given that** the data are self-reported, the results should be interpreted with caution.",
+                  "zh": "鉴于数据是自我报告的,结果需谨慎解读。"
+                },
+                {
+                  "en": "This study differs from previous work **in that** it uses longitudinal data.",
+                  "zh": "本研究与以往研究的不同在于使用了纵向数据。"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "真连词 vs 连接副词",
+              "items": [
+                {
+                  "en": "although, whereas, while",
+                  "zh": "连词:能直接把两个句子连起来"
+                },
+                {
+                  "en": "however, therefore, moreover",
+                  "zh": "副词:前面要用句号或分号"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "The sample was small, however, the results were significant.",
+              "right": "The sample was small; however, the results were significant.",
+              "why": "however 是副词,不能用逗号连接两个完整的句子;改用分号或句号,或换成 but、although。"
+            },
+            {
+              "type": "examples",
+              "title": "考研长难句:先找连词再断句",
+              "items": [
+                {
+                  "en": "**Not only** does the policy fail to reduce costs, **but** it **also** creates new problems.",
+                  "zh": "这项政策不仅没能降低成本,还带来了新问题。(not only 放句首,前半句倒装)"
+                },
+                {
+                  "en": "**While** technology brings convenience, it also raises concerns about privacy.",
+                  "zh": "虽然科技带来了便利,但也引发了对隐私的担忧。(句首的 while = 虽然)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "论文要写“样本量小,但结果显著”,哪句标点和连接都对?",
+          "context": "选出正确的一句",
+          "options": [
+            "The sample was small, however, the results were significant.",
+            "The sample was small; however, the results were significant.",
+            "Although the sample was small, but the results were significant."
+          ],
+          "answer": 1,
+          "explanation": "however 是副词,前面要用分号或句号;although 和 but 不能同时用。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Urban students performed better in English, ___ rural students performed better in maths.",
+          "options": [
+            "whereas",
+            "however",
+            "therefore",
+            "unless"
+          ],
+          "answer": 0,
+          "explanation": "前后两句是对比关系,用连词 whereas;however 是副词,不能用逗号连两个句子;therefore、unless 逻辑不对。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "鉴于样本量较小,这些结论只是初步的。",
+          "options": [
+            "Given that",
+            ",",
+            "these conclusions",
+            ".",
+            "preliminary",
+            "are",
+            "the sample was small"
+          ],
+          "answer": [
+            "Given that",
+            "the sample was small",
+            ",",
+            "these conclusions",
+            "are",
+            "preliminary",
+            "."
+          ],
+          "explanation": "Given that the sample was small, these conclusions are preliminary. —— given that = 鉴于,引出原因,论文里比 because 更正式。"
+        }
+      ]
+    },
+    {
+      "entryId": 57,
+      "entryTitle": "定语 (Attribute)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "se-attribute.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "学术英语爱用“名词 + 一长串后置定语”,\n一个名词短语就能装下一整句中文。"
+            },
+            {
+              "type": "sentence",
+              "en": "**Factors associated with** academic burnout remain poorly understood.",
+              "zh": "与学业倦怠相关的因素目前仍不太清楚。"
+            },
+            {
+              "type": "chips",
+              "title": "论文里最常见的后置定语",
+              "items": [
+                {
+                  "en": "factors associated with"
+                },
+                {
+                  "en": "the extent to which"
+                },
+                {
+                  "en": "studies conducted in"
+                },
+                {
+                  "en": "a method to measure"
+                },
+                {
+                  "en": "evidence that"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "一个名词挂好几层定语",
+              "items": [
+                {
+                  "en": "the **extent to which** students rely on AI tools",
+                  "zh": "学生依赖 AI 工具的程度(介词 + which 引导定语从句)"
+                },
+                {
+                  "en": "a **growing body of** research **suggesting that** sleep affects learning",
+                  "zh": "越来越多表明睡眠影响学习的研究"
+                },
+                {
+                  "en": "data **collected from** 2,000 participants in five provinces",
+                  "zh": "从五个省 2000 名参与者那里收集的数据"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "翻译时:短的定语提前,译成“……的”;\n太长的拆出来单独成句,别堆一长串“的的的”。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "the recently by Chinese scholars proposed model",
+              "right": "the model recently proposed by Chinese scholars",
+              "why": "分词带了状语和 by 短语,就必须放在名词后面;中文“的”字前置的习惯别带进英文。"
+            },
+            {
+              "type": "examples",
+              "title": "考研阅读:先找中心词",
+              "items": [
+                {
+                  "en": "The **number** of graduates who choose to work in small cities **has** risen sharply.",
+                  "zh": "选择去小城市工作的毕业生人数大幅上升。(中心词是 number,谓语用单数)"
+                },
+                {
+                  "en": "Few **studies** examining the long-term effects of online learning **have** been published.",
+                  "zh": "考察在线学习长期影响的研究发表得很少。(中心词是 studies)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The theory ___ in this paper was first put forward in the 1990s.",
+          "options": [
+            "discussing",
+            "discussed",
+            "discusses"
+          ],
+          "answer": 1,
+          "explanation": "理论是“被讨论的”,用过去分词 discussed 作后置定语 = which is discussed;discusses 会让句子出现两个谓语。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "影响学生学业表现的因素很复杂。",
+          "options": [
+            ".",
+            "academic performance",
+            "affecting",
+            "The factors",
+            "complex",
+            "students'",
+            "are"
+          ],
+          "answer": [
+            "The factors",
+            "affecting",
+            "students'",
+            "academic performance",
+            "are",
+            "complex",
+            "."
+          ],
+          "explanation": "The factors affecting students' academic performance are complex. —— affecting… 是后置定语,主语中心词 factors 是复数,谓语用 are。"
+        },
+        {
+          "type": "choice",
+          "prompt": "怎么翻译最准确?",
+          "context": "the extent to which online learning replaces classroom teaching",
+          "options": [
+            "在线学习在多大程度上取代课堂教学",
+            "在线学习取代课堂教学的地方",
+            "在线学习为什么取代课堂教学"
+          ],
+          "answer": 0,
+          "explanation": "the extent to which… = ……的程度,译成“在多大程度上……”最通顺,是考研翻译高频结构。"
+        }
+      ]
+    },
+    {
+      "entryId": 58,
+      "entryTitle": "状语 (Adverbial)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "se-adverbial.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "论文里的状语管三件事:\n交代条件、表达把握程度、衔接上下文。"
+            },
+            {
+              "type": "sentence",
+              "en": "**To some extent**, the findings support this hypothesis.",
+              "zh": "在某种程度上,研究结果支持这一假设。(用状语给结论留余地)"
+            },
+            {
+              "type": "chips",
+              "title": "表把握程度的状语(hedging)",
+              "items": [
+                {
+                  "en": "to some extent"
+                },
+                {
+                  "en": "arguably"
+                },
+                {
+                  "en": "in most cases"
+                },
+                {
+                  "en": "relatively"
+                },
+                {
+                  "en": "under certain conditions"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "论文里常见的状语",
+              "items": [
+                {
+                  "en": "**Under controlled conditions**, the effect was replicated twice.",
+                  "zh": "在受控条件下,该效应被重复验证了两次。(条件)"
+                },
+                {
+                  "en": "**Consistent with previous findings**, older participants responded more slowly.",
+                  "zh": "与以往发现一致,年长参与者反应更慢。(形容词短语作状语)"
+                },
+                {
+                  "en": "**Only when** the sample is large enough **can** we draw reliable conclusions.",
+                  "zh": "只有样本足够大,我们才能得出可靠的结论。(Only + 状语放句首,主句倒装)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "考研长难句里,状语常放句首或插在中间。\n先把逗号隔开的状语括起来,主干就露出来了。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Using a questionnaire, the data were collected from 500 students.",
+              "right": "Using a questionnaire, we collected data from 500 students.",
+              "why": "分词状语的逻辑主语必须是主句主语:用问卷的是“我们”,不是数据。"
+            },
+            {
+              "type": "compare",
+              "title": "状语放哪,语气就不同",
+              "items": [
+                {
+                  "en": "Researchers have only recently noticed this.",
+                  "zh": "正常语序,语气平"
+                },
+                {
+                  "en": "Only recently have researchers noticed this.",
+                  "zh": "Only + 状语放句首,主句倒装,强调“直到最近才”"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "___ a questionnaire, we collected data from 500 students.",
+          "options": [
+            "Using",
+            "Used",
+            "Having been used"
+          ],
+          "answer": 0,
+          "explanation": "主句主语 we 和 use 是主动关系,用现在分词 Using;Used 表被动,逻辑不通。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Only when the results are replicated ___ accept the conclusion.",
+          "options": [
+            "we can",
+            "can we",
+            "we will"
+          ],
+          "answer": 1,
+          "explanation": "Only + 状语从句放在句首,主句要部分倒装:can we accept。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "在大多数情况下,参与者更喜欢在线课程。",
+          "options": [
+            "online courses",
+            "In most cases",
+            ".",
+            "preferred",
+            ",",
+            "participants"
+          ],
+          "answer": [
+            "In most cases",
+            ",",
+            "participants",
+            "preferred",
+            "online courses",
+            "."
+          ],
+          "explanation": "In most cases, participants preferred online courses. —— in most cases 是表把握程度的状语,放句首加逗号,让结论不说死。"
+        }
+      ]
+    },
+    {
+      "entryId": 59,
+      "entryTitle": "补语 (Complement)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "se-complement.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "学术写作爱用被动的“主语补足语”:\n不说“我们认为它是…”,说“它被认为是…”。"
+            },
+            {
+              "type": "sentence",
+              "en": "This approach **is widely regarded as** the most reliable.",
+              "zh": "这种方法被普遍认为是最可靠的。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "**be considered / found**",
+                "(to be) + 补语"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "论文里的补语",
+              "items": [
+                {
+                  "en": "The intervention **was found to be** effective for younger learners.",
+                  "zh": "研究发现该干预对低龄学习者有效。"
+                },
+                {
+                  "en": "Small sample sizes may **render** the results **unreliable**.",
+                  "zh": "样本量太小可能使结果不可靠。(render + 宾语 + 形容词,比 make 正式)"
+                },
+                {
+                  "en": "New technologies have **made it possible to** track learning in real time.",
+                  "zh": "新技术使实时追踪学习成为可能。(it 是形式宾语,真正的宾语是后面的不定式)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "make、find、consider + it + 形容词 + to do:\nit 先占住宾语的位置,真正的宾语放到后面。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "This method makes possible to compare the two groups.",
+              "right": "This method makes it possible to compare the two groups.",
+              "why": "真正的宾语是不定式短语,太长,要先用 it 占位,补语 possible 放在 it 后面。"
+            },
+            {
+              "type": "compare",
+              "title": "regard 和 consider 别混",
+              "items": [
+                {
+                  "en": "regard it as a turning point",
+                  "zh": "regard 后面要加 as"
+                },
+                {
+                  "en": "consider it a turning point",
+                  "zh": "consider 后面一般不加 as,可以加 to be"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The method is generally ___ the most accurate one available.",
+          "options": [
+            "regarded",
+            "regarded as",
+            "regarded to"
+          ],
+          "answer": 1,
+          "explanation": "regard sb. / sth. as… 变被动是 be regarded as…,as 不能丢。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填一个词",
+          "stem": "Limited funding made ___ difficult to conduct a large-scale survey.",
+          "answer": [
+            "it"
+          ],
+          "explanation": "真正的宾语是 to conduct a large-scale survey,用 it 作形式宾语,difficult 是补语。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The results were found ___ consistent with the hypothesis.",
+          "options": [
+            "be",
+            "to be",
+            "being",
+            "been"
+          ],
+          "answer": 1,
+          "explanation": "find sth. to be… 变被动:sth. be found to be…,to 不能省。"
+        }
+      ]
+    },
+    {
+      "entryId": 65,
+      "entryTitle": "长句拆解",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "se-long-sentence.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "考研长难句 = 一个短主干 + 好几层修饰。\n先圈谓语数分句,再剥掉修饰找主干。"
+            },
+            {
+              "type": "sentence",
+              "en": "The **assumption** that economic growth will automatically reduce inequality, which has shaped policy for decades, **is** increasingly **being questioned**.",
+              "zh": "经济增长会自动减少不平等,这一假设影响了几十年的政策,如今正受到越来越多的质疑。(主干:The assumption is being questioned.)"
+            },
+            {
+              "type": "chips",
+              "title": "四步拆法",
+              "items": [
+                {
+                  "en": "1 圈谓语"
+                },
+                {
+                  "en": "2 找连词"
+                },
+                {
+                  "en": "3 定主干"
+                },
+                {
+                  "en": "4 挂修饰"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "一步步拆",
+              "items": [
+                {
+                  "en": "What researchers have largely overlooked **is** the role of family background.",
+                  "zh": "研究者大多忽视的是家庭背景的作用。(What… 是主语从句,主句谓语是 is)"
+                },
+                {
+                  "en": "Not until the data were reanalysed **did** the error **become** apparent.",
+                  "zh": "直到重新分析数据,这个错误才显现出来。(Not until 前置,主句倒装)"
+                },
+                {
+                  "en": "The proportion of students who report high stress **is** higher than **it was** a decade ago.",
+                  "zh": "报告压力大的学生比例比十年前更高。(it 指 the proportion)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "有几个谓语,就有几个分句;\nto do、doing、done 不算谓语,别数错。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "照英文语序直译:假设,即经济增长会自动减少不平等,它影响了几十年的政策,正在被越来越质疑。",
+              "right": "先说修饰再说主干,太长就拆句:经济增长会自动减少不平等,这一假设影响了几十年的政策,如今正受到越来越多的质疑。",
+              "why": "英语修饰语后置,中文前置;长定语从句拆成独立分句,被动常译成“受到……”。"
+            },
+            {
+              "type": "examples",
+              "title": "考研翻译常见处理",
+              "items": [
+                {
+                  "en": "**It is widely believed that** online education will replace traditional schools.",
+                  "zh": "人们普遍认为在线教育将取代传统学校。(It is believed that… 译成“人们认为”)"
+                },
+                {
+                  "en": "**Faced with** rising costs, many universities have cut research funding.",
+                  "zh": "面对不断上涨的成本,许多大学削减了科研经费。(过去分词短语作状语,译在前面)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "这句话的主句谓语是哪个?",
+          "context": "The students who participated in the experiment reported feeling less anxious after the training.",
+          "options": [
+            "participated",
+            "reported",
+            "feeling",
+            "training"
+          ],
+          "answer": 1,
+          "explanation": "participated 在 who 引导的定语从句里;feeling 是非谓语;不在从句里的谓语 reported 才是主句谓语。主干:The students reported feeling less anxious."
+        },
+        {
+          "type": "choice",
+          "prompt": "这句话的主干是?",
+          "context": "What matters most in academic writing is not the length of a sentence but the clarity of its logic.",
+          "options": [
+            "What matters most is not the length but the clarity.",
+            "Academic writing is the clarity.",
+            "The length of a sentence matters most."
+          ],
+          "answer": 0,
+          "explanation": "What matters most… 是主语从句,谓语 is,表语是 not… but… 结构;in academic writing、of a sentence 都是修饰。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "The number of papers that use this method ___ (have) doubled in the past five years.",
+          "answer": [
+            "has"
+          ],
+          "explanation": "主语中心词是 number(the number of… = ……的数量),谓语用单数 has;papers 和定语从句都是修饰。"
+        }
+      ]
+    },
+    {
+      "entryId": 40,
+      "entryTitle": "句型⑤ 复合宾语 (S + V + O + C)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "sp-svoc.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "主语 + 动词 + 宾语 + 补语:\n补语说的是宾语“成了什么样、被看作什么”。"
+            },
+            {
+              "type": "sentence",
+              "en": "The study **leaves** several key questions **unanswered**.",
+              "zh": "这项研究留下了几个关键问题没有回答。(questions = unanswered)"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "谓语(leave、keep、render)",
+                "宾语",
+                "**补语**"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "论文里的复合宾语",
+              "items": [
+                {
+                  "en": "All other variables **were held constant**.",
+                  "zh": "其他所有变量都保持不变。(hold + 宾语 + constant 的被动)"
+                },
+                {
+                  "en": "The committee **deemed it necessary** to revise the guidelines.",
+                  "zh": "委员会认为有必要修订指南。(deem 比 think 正式)"
+                },
+                {
+                  "en": "Critics **see** this policy **as** a short-term solution.",
+                  "zh": "批评者把这项政策看作权宜之计。(see、regard + 宾语 + as)"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "④ 双宾语 vs ⑤ 复合宾语",
+              "items": [
+                {
+                  "en": "The reviewers gave the authors useful feedback.",
+                  "zh": "authors 不等于 feedback:双宾语"
+                },
+                {
+                  "en": "The reviewers found the argument unconvincing.",
+                  "zh": "argument = unconvincing:复合宾语"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "We kept the room temperature constantly at 22°C.",
+              "right": "We kept the room temperature constant at 22°C.",
+              "why": "补语描述宾语的状态,要用形容词 constant,不用副词。"
+            },
+            {
+              "type": "chips",
+              "title": "论文里常用的 ⑤ 型搭配",
+              "items": [
+                {
+                  "en": "deem it necessary"
+                },
+                {
+                  "en": "hold sb. responsible"
+                },
+                {
+                  "en": "render sth. obsolete"
+                },
+                {
+                  "en": "leave sth. unexplained"
+                },
+                {
+                  "en": "keep sth. constant"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Rapid technological change may render existing skills ___.",
+          "options": [
+            "obsolete",
+            "obsoletely",
+            "to obsolete"
+          ],
+          "answer": 0,
+          "explanation": "render + 宾语 + 形容词,形容词 obsolete(过时的)描述 skills 的状态。"
+        },
+        {
+          "type": "choice",
+          "prompt": "哪句的宾语后面跟的是宾语补足语?",
+          "context": "选出复合宾语句(⑤)",
+          "options": [
+            "The supervisor sent me the revised draft.",
+            "The supervisor considered my draft too long.",
+            "The supervisor told me a story."
+          ],
+          "answer": 1,
+          "explanation": "my draft = too long,能画等号,是复合宾语;另外两句的 me 和后面的东西不是一回事,是双宾语。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "我们认为有必要进一步研究这个问题。",
+          "options": [
+            "it",
+            "necessary",
+            "consider",
+            "to study this issue further",
+            ".",
+            "We"
+          ],
+          "answer": [
+            "We",
+            "consider",
+            "it",
+            "necessary",
+            "to study this issue further",
+            "."
+          ],
+          "explanation": "We consider it necessary to study this issue further. —— it 是形式宾语,necessary 是补语,真正的宾语是后面的不定式。"
+        }
+      ]
+    },
+    {
+      "entryId": 11,
+      "entryTitle": "现在完成进行时 (Present Perfect Continuous)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-present-perfect-continuous.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "论文引言里说“学界一直在研究、争论”,\n用 have been doing:从过去延续到现在,还没完。"
+            },
+            {
+              "type": "sentence",
+              "en": "Scholars **have been debating** the causes of this decline for decades.",
+              "zh": "几十年来,学者们一直在争论这种下降的原因。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "**have / has been + doing**",
+                "(for 或 since + 时间)"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "引言、邮件里的用法",
+              "items": [
+                {
+                  "en": "Researchers **have been investigating** the link between sleep and memory since the 1990s.",
+                  "zh": "自 20 世纪 90 年代起,研究者一直在探究睡眠与记忆的关系。"
+                },
+                {
+                  "en": "I **have been working** on the literature review for the past two months.",
+                  "zh": "过去两个月我一直在写文献综述。(给导师的邮件:汇报进度)"
+                },
+                {
+                  "en": "Online learning **has been gaining** popularity in recent years.",
+                  "zh": "近年来在线学习越来越受欢迎。(持续的趋势)"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "进度怎么说",
+              "items": [
+                {
+                  "en": "We have been collecting data since March.",
+                  "zh": "一直在收集,还没完"
+                },
+                {
+                  "en": "We have collected 600 responses so far.",
+                  "zh": "说数量、成果,用现在完成时"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "So far we have been completing three experiments.",
+              "right": "So far we have completed three experiments.",
+              "why": "有具体数量、强调做完了几项,用现在完成时;完成进行时只强调持续的过程。"
+            },
+            {
+              "type": "chips",
+              "title": "这些动词用 have done,不用 have been doing",
+              "items": [
+                {
+                  "en": "have known"
+                },
+                {
+                  "en": "have believed"
+                },
+                {
+                  "en": "have belonged to"
+                },
+                {
+                  "en": "have consisted of"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Dear Professor Li, I ___ on the revisions all week, but they are not finished yet.",
+          "options": [
+            "have been working",
+            "had been working",
+            "work"
+          ],
+          "answer": 0,
+          "explanation": "从这周开始一直做到现在,还没做完,强调持续过程 → have been working。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "So far, the team ___ 1,200 questionnaires.",
+          "options": [
+            "has been collecting",
+            "has collected"
+          ],
+          "answer": 1,
+          "explanation": "so far + 具体数量,说的是已经取得的成果,用现在完成时 has collected。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "近年来,这个领域一直在快速发展。",
+          "options": [
+            "in recent years",
+            ".",
+            "The field",
+            "rapidly",
+            "has been developing"
+          ],
+          "answer": [
+            "The field",
+            "has been developing",
+            "rapidly",
+            "in recent years",
+            "."
+          ],
+          "explanation": "The field has been developing rapidly in recent years. —— 持续到现在的趋势,用现在完成进行时。"
+        }
+      ]
+    },
+    {
+      "entryId": 7,
+      "entryTitle": "过去完成时 (Past Perfect)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-past-perfect.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "在过去的时间线上再往前退一步:\n讲研究历史、转述别人的观点时最常用。"
+            },
+            {
+              "type": "sentence",
+              "en": "Before 2010, few studies **had examined** the long-term effects of screen time.",
+              "zh": "2010 年以前,很少有研究考察过屏幕时间的长期影响。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "**had + 过去分词**",
+                "(by 或 before + 过去时间)"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "论文里的过去完成时",
+              "items": [
+                {
+                  "en": "Smith (2015) argued that earlier studies **had overlooked** cultural factors.",
+                  "zh": "Smith(2015)认为,之前的研究忽视了文化因素。(转述:“忽视”比 argued 更早)"
+                },
+                {
+                  "en": "The researchers **had expected** a positive effect, but the results showed none.",
+                  "zh": "研究者原本预期有正面效果,但结果并没有显示。(had expected = 原以为,其实没有)"
+                },
+                {
+                  "en": "**No sooner had** the policy been introduced **than** it faced strong criticism.",
+                  "zh": "政策刚一推出就遭到了强烈批评。(考研常见倒装)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "两个过去动作的先后已经清楚(有 before、after、then)时,\n先发生的也可以直接用一般过去时,不必处处 had done。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Participants had completed a questionnaire and then had attended an interview.",
+              "right": "Participants completed a questionnaire and then attended an interview.",
+              "why": "方法部分按时间顺序叙述,then 已经交代了先后,一律用一般过去时。"
+            },
+            {
+              "type": "compare",
+              "title": "考研阅读里的 had hoped",
+              "items": [
+                {
+                  "en": "They hoped the reform would work.",
+                  "zh": "当时希望,结果没说"
+                },
+                {
+                  "en": "They had hoped the reform would work.",
+                  "zh": "原本希望,言下之意:落空了"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "By the time the vaccine was approved, the virus ___ to more than 50 countries.",
+          "options": [
+            "has spread",
+            "had spread",
+            "was spreading"
+          ],
+          "answer": 1,
+          "explanation": "by the time + 过去时间,在那之前已经发生 → 过去完成时 had spread。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "The authors noted that no previous study ___ (test) this hypothesis in rural areas.",
+          "answer": [
+            "had tested",
+            "had ever tested",
+            "has tested",
+            "has ever tested"
+          ],
+          "explanation": "转述过去的说法(noted),“检验”发生在 noted 之前 → had tested。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "No sooner ___ the results been published than other teams tried to replicate them.",
+          "options": [
+            "have",
+            "had",
+            "did",
+            "were"
+          ],
+          "answer": 1,
+          "explanation": "No sooner had… than… = 一……就……,前半句用过去完成时并倒装:had the results been published。"
+        }
+      ]
+    },
+    {
+      "entryId": 14,
+      "entryTitle": "过去完成进行时 (Past Perfect Continuous)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-past-perfect-continuous.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "站在过去某个时刻往回看:\n某件事在那之前已经持续了一段时间。"
+            },
+            {
+              "type": "sentence",
+              "en": "The team **had been tracking** the patients for ten years when the funding was cut.",
+              "zh": "经费被砍时,团队已经追踪这些患者十年了。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "**had been + doing**",
+                "(for + 时间段)"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "常见场景",
+              "items": [
+                {
+                  "en": "Scientists **had been warning** about the risk for years before the crisis broke out.",
+                  "zh": "危机爆发前,科学家们已经警告这个风险好多年了。"
+                },
+                {
+                  "en": "She told her supervisor that she **had been struggling** with the data analysis.",
+                  "zh": "她告诉导师,自己在数据分析上一直很吃力。(转述:have been doing 退成 had been doing)"
+                },
+                {
+                  "en": "By 2019, the two labs **had been collaborating** for over a decade.",
+                  "zh": "到 2019 年,两个实验室已经合作了十多年。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "论文正文里不常见,\n多出现在研究背景的叙述、新闻报道和考研阅读的叙事段落里。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "When the survey ended, they had been collecting 800 responses.",
+              "right": "When the survey ended, they had collected 800 responses.",
+              "why": "说结果和数量用 had done;had been doing 只说之前持续了多久。"
+            },
+            {
+              "type": "compare",
+              "title": "三种“过去”怎么选",
+              "items": [
+                {
+                  "en": "was analysing",
+                  "zh": "那一刻正在做"
+                },
+                {
+                  "en": "had analysed",
+                  "zh": "那之前已经做完"
+                },
+                {
+                  "en": "had been analysing",
+                  "zh": "那之前已经做了一段时间"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "By the time the paper was accepted, the authors ___ on it for almost three years.",
+          "options": [
+            "worked",
+            "have been working",
+            "had been working",
+            "were working"
+          ],
+          "answer": 2,
+          "explanation": "by the time + 过去时间,之前已经持续了三年 → had been working。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The professor looked exhausted; he ___ grant applications all night.",
+          "options": [
+            "has been reviewing",
+            "had been reviewing",
+            "is reviewing"
+          ],
+          "answer": 1,
+          "explanation": "looked 是过去,“审了一整夜”发生在那之前并持续,解释他为什么累 → had been reviewing。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "她说她一直在等审稿意见。",
+          "options": [
+            "had been waiting",
+            ".",
+            "she",
+            "for",
+            "She said",
+            "the reviewers' comments"
+          ],
+          "answer": [
+            "She said",
+            "she",
+            "had been waiting",
+            "for",
+            "the reviewers' comments",
+            "."
+          ],
+          "explanation": "She said she had been waiting for the reviewers' comments. —— 转述时,have been waiting 退成 had been waiting。"
+        }
+      ]
+    },
+    {
+      "entryId": 16,
+      "entryTitle": "过去将来进行时 (Past Future Continuous)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-past-future-continuous.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "will be doing 的过去版:站在过去,说“将来某一刻会正在做”。\n实际用得很少,主要出现在转述和叙事里。"
+            },
+            {
+              "type": "sentence",
+              "en": "The organisers said that the keynote speaker **would be presenting** at 9 a.m.",
+              "zh": "组织方说主旨演讲人会在上午 9 点做报告。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "过去时主句(said、knew)",
+                "主语",
+                "**would be + doing**"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "它会在哪儿出现",
+              "items": [
+                {
+                  "en": "Professor Wang mentioned that she **would be attending** a conference in Berlin that week.",
+                  "zh": "王教授提到那周她会在柏林参加会议。(转述邮件或谈话)"
+                },
+                {
+                  "en": "He imagined that a year later he **would be writing** his thesis in a quiet lab.",
+                  "zh": "他想象一年后自己会在安静的实验室里写论文。(叙事、回忆)"
+                },
+                {
+                  "en": "I knew the committee **would be reviewing** applications all week, so I didn't call.",
+                  "zh": "我知道委员会那一整周都在审申请,所以没打电话。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "转述时,如果那件事对现在来说还没发生,也可以保留 will:\nShe said she will be attending the conference next month."
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "The supervisor said she would be review my draft that afternoon.",
+              "right": "The supervisor said she would be reviewing my draft that afternoon.",
+              "why": "would be 后面接 -ing,别漏掉;不强调“正在做”时,直接用 would review 也可以。"
+            },
+            {
+              "type": "chips",
+              "title": "常和它一起出现",
+              "items": [
+                {
+                  "en": "said that"
+                },
+                {
+                  "en": "mentioned that"
+                },
+                {
+                  "en": "knew that"
+                },
+                {
+                  "en": "imagined that"
+                },
+                {
+                  "en": "that week"
+                },
+                {
+                  "en": "the next day"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The secretary told us that the dean ___ visitors at 3 p.m. that day, so we came back at four.",
+          "options": [
+            "would be receiving",
+            "would have received",
+            "had been receiving"
+          ],
+          "answer": 0,
+          "explanation": "站在“告诉我们”的过去时刻,说 3 点那一刻院长会正在接待来访者 → would be receiving。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "She said that this time the following year she ___ (do) fieldwork in Yunnan.",
+          "answer": [
+            "would be doing",
+            "'d be doing"
+          ],
+          "explanation": "this time the following year 是过去视角里“将来的某一刻”,当时说的是 will be doing,转述退成 would be doing。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "他说那天下午他会在实验室做实验。",
+          "options": [
+            "experiments in the lab that afternoon",
+            "He said",
+            ".",
+            "would be running",
+            "he"
+          ],
+          "answer": [
+            "He said",
+            "he",
+            "would be running",
+            "experiments in the lab that afternoon",
+            "."
+          ],
+          "explanation": "He said he would be running experiments in the lab that afternoon. —— 过去视角下将来某时正在做,用 would be doing。"
+        }
+      ]
+    },
+    {
+      "entryId": 17,
+      "entryTitle": "过去将来完成时 (Past Future Perfect)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-past-future-perfect.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "would have done 有两个身份:\n转述“到那时会已经完成”(少见),和虚拟“本来会……”(论文里常用)。"
+            },
+            {
+              "type": "sentence",
+              "en": "A larger sample **would have yielded** more reliable estimates.",
+              "zh": "样本更大的话,估计结果会更可靠。(局限性部分的经典写法)"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "**would have + 过去分词**"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "论文里的 would have done",
+              "items": [
+                {
+                  "en": "Without this funding, the project **would not have been** possible.",
+                  "zh": "没有这笔经费,这个项目不可能完成。(致谢)"
+                },
+                {
+                  "en": "It **would have been** preferable to collect data at more than one time point.",
+                  "zh": "要是能在多个时间点收集数据会更好。(局限性:委婉承认不足)"
+                },
+                {
+                  "en": "The report predicted that by 2020 emissions **would have fallen** by half.",
+                  "zh": "报告预测,到 2020 年排放量会减少一半。(时态呼应:过去预测的将来完成)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "考研里见到 would have done,先想虚拟:\n对过去的假设 = if 从句用 had done,主句用 would have done。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "If the authors would have controlled for age, the results would have been different.",
+              "right": "If the authors had controlled for age, the results would have been different.",
+              "why": "if 从句里用 had done,would have done 只放在主句。"
+            },
+            {
+              "type": "compare",
+              "title": "局限性的两种写法",
+              "items": [
+                {
+                  "en": "The sample was too small.",
+                  "zh": "直说,语气生硬"
+                },
+                {
+                  "en": "A larger sample would have strengthened the conclusions.",
+                  "zh": "用虚拟委婉承认不足,更学术"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Had the study included a control group, its conclusions ___ more convincing.",
+          "options": [
+            "would have been",
+            "will have been",
+            "had been"
+          ],
+          "answer": 0,
+          "explanation": "Had the study included… = If the study had included…,对过去的假设,主句用 would have done。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "The researchers estimated that by the end of the decade the population ___ (double).",
+          "answer": [
+            "would have doubled"
+          ],
+          "explanation": "过去(estimated)预测“到那时已经完成”,by + 时间提示完成 → would have doubled。"
+        },
+        {
+          "type": "choice",
+          "prompt": "致谢里的这句话,选哪个?",
+          "stem": "Without the support of my supervisor, this thesis ___ completed.",
+          "options": [
+            "would not have been",
+            "will not have been",
+            "had not been"
+          ],
+          "answer": 0,
+          "explanation": "without… 暗含对过去的假设(要是没有导师的支持),主句用 would not have been done。"
+        }
+      ]
+    },
+    {
+      "entryId": 18,
+      "entryTitle": "过去将来完成进行时 (Past Future Perfect Continuous)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-past-future-perfect-continuous.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "十六种时态里最少见的一个:站在过去,\n说“到将来某时为止已经持续了多久”。认得出就够了。"
+            },
+            {
+              "type": "sentence",
+              "en": "The director announced that by 2025 the observatory **would have been operating** for fifty years.",
+              "zh": "台长宣布,到 2025 年天文台将已运行五十年。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "**would have been + doing**",
+                "(by + 时间,for + 时间段)"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "只在这两种地方见到",
+              "items": [
+                {
+                  "en": "She noted that by June she **would have been teaching** at the university for two decades.",
+                  "zh": "她提到,到六月她在这所大学任教就满二十年了。(转述,时态呼应)"
+                },
+                {
+                  "en": "Had the trial not been stopped, patients **would have been receiving** the drug for two years by now.",
+                  "zh": "要不是试验被叫停,到现在患者本该已经连续用药两年了。(虚拟)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "写论文基本用不上;想表达同样的意思,\n用 would have done,或者直接说 for fifty years 就够清楚。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "By next year, I would have been studying here for five years.(说自己的将来)",
+              "right": "By next year, I will have been studying here for five years.",
+              "why": "从现在看将来,用 will;would 只出现在过去视角(转述)或虚拟里。"
+            },
+            {
+              "type": "chips",
+              "title": "拆开记",
+              "items": [
+                {
+                  "en": "would:过去视角的将来"
+                },
+                {
+                  "en": "have been:到那时为止"
+                },
+                {
+                  "en": "doing:一直在做"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "这句话是哪种用法?",
+          "context": "He said that by the time he retired, he would have been working in the lab for forty years.",
+          "options": [
+            "转述过去说的话(时态呼应)",
+            "对过去的虚拟假设",
+            "描述现在的习惯"
+          ],
+          "answer": 0,
+          "explanation": "主句是 He said,从句把 will have been working 退成 would have been working,是时态呼应。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The chair noted in 2015 that by the end of that year she ___ the department for a decade.",
+          "options": [
+            "will have been leading",
+            "would have been leading",
+            "has been leading"
+          ],
+          "answer": 1,
+          "explanation": "站在 2015 年(过去)说“到那年年底将已持续领导十年”,要用过去视角的 would have been leading。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "要不是卫星出了故障,到现在它本来已经连续传输数据十年了。",
+          "options": [
+            ",",
+            ".",
+            "If the satellite hadn't failed",
+            "for ten years",
+            "it",
+            "data",
+            "would have been transmitting",
+            "by now"
+          ],
+          "answer": [
+            "If the satellite hadn't failed",
+            ",",
+            "it",
+            "would have been transmitting",
+            "data",
+            "for ten years",
+            "by now",
+            "."
+          ],
+          "explanation": "If the satellite hadn't failed, it would have been transmitting data for ten years. —— 虚拟语气,强调“本来会一直在做”。"
+        }
+      ]
+    },
+    {
+      "entryId": 12,
+      "entryTitle": "将来进行时 (Future Continuous)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-future-progressive.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "学术场合里,它最常见于邮件和会议:\n说自己的安排、委婉地问对方的计划。"
+            },
+            {
+              "type": "sentence",
+              "en": "I **will be presenting** our preliminary findings at the conference next month.",
+              "zh": "下个月我会在会上报告我们的初步发现。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主语",
+                "**will be + doing**",
+                "将来某个时间"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "学术邮件里的将来进行时",
+              "items": [
+                {
+                  "en": "**Will** you **be attending** the seminar on Friday?",
+                  "zh": "周五的研讨会您会参加吗?(问安排,比 Will you attend 更客气)"
+                },
+                {
+                  "en": "I **will be** away from 3 to 10 May and **will be checking** email only occasionally.",
+                  "zh": "5 月 3 日至 10 日我不在,只会偶尔查看邮件。(自动回复)"
+                },
+                {
+                  "en": "Over the next decade, policymakers **will be facing** increasing pressure to cut emissions.",
+                  "zh": "未来十年,政策制定者将面临越来越大的减排压力。(展望:持续的过程)"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "问安排还是发邀请",
+              "items": [
+                {
+                  "en": "Will you be joining us for the reading group?",
+                  "zh": "只问安排,不给对方压力"
+                },
+                {
+                  "en": "Will you join us for the reading group?",
+                  "zh": "像在发出邀请,等对方表态"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Section 2 will be reviewing the relevant literature.",
+              "right": "Section 2 reviews the relevant literature.",
+              "why": "论文介绍结构是在描述文本本身,用一般现在时(或 will + 原形),不用进行时。"
+            },
+            {
+              "type": "chips",
+              "title": "会议、邮件里常见",
+              "items": [
+                {
+                  "en": "will be presenting"
+                },
+                {
+                  "en": "will be chairing"
+                },
+                {
+                  "en": "will be attending"
+                },
+                {
+                  "en": "will be away"
+                },
+                {
+                  "en": "will be checking email"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Dear Dr. Chen, ___ the workshop next Tuesday? If so, I would like to meet you there.",
+          "options": [
+            "Will you be attending",
+            "Have you attended",
+            "Did you attend"
+          ],
+          "answer": 0,
+          "explanation": "问对方下周二的安排,用将来进行时最客气;另外两个是在说过去。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "This time next month, I ___ fieldwork in a village in Guizhou.",
+          "options": [
+            "will be doing",
+            "will have done",
+            "am doing"
+          ],
+          "answer": 0,
+          "explanation": "this time next month = 将来那一刻,说那时正在做的事 → will be doing。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "明天上午十点,我正在给本科生上课。",
+          "options": [
+            "I",
+            ".",
+            ",",
+            "will be teaching",
+            "At 10 a.m. tomorrow",
+            "an undergraduate class"
+          ],
+          "answer": [
+            "At 10 a.m. tomorrow",
+            ",",
+            "I",
+            "will be teaching",
+            "an undergraduate class",
+            "."
+          ],
+          "explanation": "At 10 a.m. tomorrow, I will be teaching an undergraduate class. —— 将来某一刻正在做的事,用 will be doing;常用来说明“那时我没空”。"
+        }
+      ]
+    },
+    {
+      "entryId": 8,
+      "entryTitle": "将来完成时 (Future Perfect)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-future-perfect.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "站在将来某个截止点往回看:到那时已经完成了什么。\n研究计划、开题报告里最常用。"
+            },
+            {
+              "type": "sentence",
+              "en": "By the end of the second year, we **will have completed** all the interviews.",
+              "zh": "到第二年年底,我们将完成全部访谈。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "By + 将来时间",
+                "主语",
+                "**will have + 过去分词**"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "开题报告、项目申请里",
+              "items": [
+                {
+                  "en": "By 2030, the project **will have trained** over 200 rural teachers.",
+                  "zh": "到 2030 年,该项目将已培训 200 多名乡村教师。"
+                },
+                {
+                  "en": "By the time the results are published, the policy **will** already **have been revised**.",
+                  "zh": "等结果发表时,政策可能已经修改了。(被动:will have been done)"
+                },
+                {
+                  "en": "As readers **will have noticed**, the two models differ in one key respect.",
+                  "zh": "读者想必已经注意到,这两个模型在一个关键点上不同。(对现在的推测,正式)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "by the time 从句用一般现在时表将来:\nBy the time the results are published,不说 will be published。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "By the time the survey will end, we will have collected 1,000 responses.",
+              "right": "By the time the survey ends, we will have collected 1,000 responses.",
+              "why": "时间状语从句用一般现在时表将来,will 只留在主句。"
+            },
+            {
+              "type": "chips",
+              "title": "研究时间表常用",
+              "items": [
+                {
+                  "en": "by the end of Year 1"
+                },
+                {
+                  "en": "by the time…"
+                },
+                {
+                  "en": "by March 2027"
+                },
+                {
+                  "en": "before the final defence"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "By the end of this month, the team ___ the pilot study.",
+          "options": [
+            "will complete",
+            "will have completed",
+            "has completed",
+            "completes"
+          ],
+          "answer": 1,
+          "explanation": "by + 将来时间,到那时已经完成 → will have completed。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "By the time you receive this email, I ___ (submit) the final version.",
+          "answer": [
+            "will have submitted",
+            "shall have submitted",
+            "'ll have submitted"
+          ],
+          "explanation": "你收到邮件是将来某一刻,“提交”在那之前已经完成 → will have submitted。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "到明年六月,我们将完成数据收集。",
+          "options": [
+            "we",
+            "By next June",
+            ",",
+            ".",
+            "data collection",
+            "will have completed"
+          ],
+          "answer": [
+            "By next June",
+            ",",
+            "we",
+            "will have completed",
+            "data collection",
+            "."
+          ],
+          "explanation": "By next June, we will have completed data collection. —— by + 将来时间,搭配将来完成时。"
+        }
+      ]
+    },
+    {
+      "entryId": 15,
+      "entryTitle": "将来完成进行时 (Future Perfect Continuous)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-future-perfect-continuous.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "到将来某个时间点,动作已经持续了多久:\n用得不多,常见于项目介绍、致辞和展望。"
+            },
+            {
+              "type": "sentence",
+              "en": "By 2027, this longitudinal study **will have been running** for twenty years.",
+              "zh": "到 2027 年,这项纵向研究将已持续进行二十年。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "By + 将来时间",
+                "主语",
+                "**will have been + doing**",
+                "for + 时间段"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "常见场景",
+              "items": [
+                {
+                  "en": "When the programme ends, participants **will have been using** the app for six months.",
+                  "zh": "项目结束时,参与者将已连续使用这款应用六个月。"
+                },
+                {
+                  "en": "By the time I graduate, I **will have been living** on campus for seven years.",
+                  "zh": "到我毕业时,我将已在校园里住了七年。(本硕连读)"
+                },
+                {
+                  "en": "By next year, the two universities **will have been collaborating** for a decade.",
+                  "zh": "到明年,两所大学合作就满十年了。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "说“做完了多少”用 will have done;\n说“持续了多久”才用 will have been doing。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "By the end of the project, we will have been publishing ten papers.",
+              "right": "By the end of the project, we will have published ten papers.",
+              "why": "有数量、讲成果,用将来完成时;完成进行时只讲持续的时长。"
+            },
+            {
+              "type": "compare",
+              "title": "两种“到那时”",
+              "items": [
+                {
+                  "en": "will have analysed 500 samples",
+                  "zh": "做完了多少"
+                },
+                {
+                  "en": "will have been analysing samples for a year",
+                  "zh": "持续了多久"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "By next September, Dr. Liu ___ this course for fifteen years.",
+          "options": [
+            "will have been teaching",
+            "will be teaching",
+            "has been teaching"
+          ],
+          "answer": 0,
+          "explanation": "by + 将来时间 + for 十五年,强调到那时已经持续多久 → will have been teaching。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "By the end of the trial, researchers ___ 300 patients.",
+          "options": [
+            "will have been treating",
+            "will have treated"
+          ],
+          "answer": 1,
+          "explanation": "300 名患者是数量、成果,用将来完成时 will have treated。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "When the satellite is retired in 2030, it ___ (orbit) the Earth for 25 years.",
+          "answer": [
+            "will have been orbiting",
+            "will have orbited"
+          ],
+          "explanation": "到 2030 年为止已经持续 25 年,will have been orbiting 最能突出“一直在绕”;will have orbited 也对。"
+        }
+      ]
+    },
+    {
+      "entryId": 47,
+      "entryTitle": "不定式 (Infinitive)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "nonfinite-infinitive.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "论文里的不定式管两件大事:\n说研究目的,和委婉地下结论。"
+            },
+            {
+              "type": "sentence",
+              "en": "**To address** this gap, the present study **aims to examine** rural students' reading habits.",
+              "zh": "为填补这一空白,本研究旨在考察农村学生的阅读习惯。"
+            },
+            {
+              "type": "chips",
+              "title": "摘要、引言里的不定式",
+              "items": [
+                {
+                  "en": "aim to"
+                },
+                {
+                  "en": "seek to"
+                },
+                {
+                  "en": "attempt to"
+                },
+                {
+                  "en": "in order to"
+                },
+                {
+                  "en": "be likely to"
+                },
+                {
+                  "en": "appear to"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "用不定式表达委婉",
+              "items": [
+                {
+                  "en": "These findings **appear to support** the earlier model.",
+                  "zh": "这些结果似乎支持早期的模型。(appear to:不把话说死)"
+                },
+                {
+                  "en": "Bilingual children **tend to perform** better on attention tasks.",
+                  "zh": "双语儿童在注意力任务上往往表现更好。"
+                },
+                {
+                  "en": "The reform **is believed to have reduced** dropout rates.",
+                  "zh": "人们认为这项改革降低了辍学率。(to have done:动作发生在前)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "It is believed that… 也能改写成 sb. / sth. is believed to do…,\n考研翻译两种都要认得。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "This study aims to investigating how students use AI.",
+              "right": "This study aims to investigate how students use AI.",
+              "why": "aim to 的 to 是不定式符号,后面接动词原形;aim at 才接 doing。"
+            },
+            {
+              "type": "compare",
+              "title": "to do 还是 to have done",
+              "items": [
+                {
+                  "en": "The policy seems to work.",
+                  "zh": "现在似乎有效"
+                },
+                {
+                  "en": "The policy seems to have worked.",
+                  "zh": "过去似乎起了作用"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "This paper seeks ___ the relationship between social media use and loneliness.",
+          "options": [
+            "exploring",
+            "to explore",
+            "to exploring",
+            "explore"
+          ],
+          "answer": 1,
+          "explanation": "seek to do = 试图、旨在做某事,是论文引言高频说法。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The ancient manuscript is said ___ in the 12th century.",
+          "options": [
+            "to write",
+            "to be written",
+            "to have been written",
+            "having been written"
+          ],
+          "answer": 2,
+          "explanation": "手稿是被写的(被动),而且写在“据说”之前(完成)→ to have been written。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填一个表示“似乎”的动词",
+          "stem": "The results ___ to suggest that the intervention works, but more data are needed.",
+          "answer": [
+            "appear",
+            "seem"
+          ],
+          "explanation": "appear to / seem to 是论文里最常用的委婉说法,给结论留余地。"
+        }
+      ]
+    },
+    {
+      "entryId": 48,
+      "entryTitle": "动名词 (Gerund)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "nonfinite-gerund.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "动名词把动作变成“一件事”,\n学术英语爱用它当主语、跟在介词后面。"
+            },
+            {
+              "type": "sentence",
+              "en": "**Controlling for** family income substantially reduces the effect.",
+              "zh": "控制家庭收入这一变量后,效应大幅减弱。(动名词短语作主语)"
+            },
+            {
+              "type": "chips",
+              "title": "to 是介词的学术搭配",
+              "items": [
+                {
+                  "en": "contribute to doing"
+                },
+                {
+                  "en": "be committed to doing"
+                },
+                {
+                  "en": "with a view to doing"
+                },
+                {
+                  "en": "be conducive to doing"
+                },
+                {
+                  "en": "be devoted to doing"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "论文里的动名词",
+              "items": [
+                {
+                  "en": "**By comparing** the two cohorts, we identified a clear generational shift.",
+                  "zh": "通过对比两个群体,我们发现了明显的代际变化。"
+                },
+                {
+                  "en": "**Without taking** regional differences into account, researchers may draw misleading conclusions.",
+                  "zh": "如果不考虑地区差异,研究者可能得出有误导性的结论。"
+                },
+                {
+                  "en": "**Ignoring** these limitations would overstate the benefits of the programme.",
+                  "zh": "忽视这些局限性会夸大该项目的益处。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "介词 + doing 是铁律:\nby、without、in、through、after 后面都不能直接接原形。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "These measures contribute to improve students' writing.",
+              "right": "These measures contribute to improving students' writing.",
+              "why": "contribute to 的 to 是介词,后面接名词或动名词。"
+            },
+            {
+              "type": "compare",
+              "title": "动名词 vs 名词化",
+              "items": [
+                {
+                  "en": "Analysing the data took six months.",
+                  "zh": "动名词:强调做这件事的过程"
+                },
+                {
+                  "en": "The analysis of the data took six months.",
+                  "zh": "名词:更书面、更简洁"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The programme is committed to ___ educational inequality.",
+          "options": [
+            "reduce",
+            "reducing",
+            "be reduced",
+            "have reduced"
+          ],
+          "answer": 1,
+          "explanation": "be committed to 的 to 是介词,后面接动名词 reducing。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "___ (identify) the key variables is the first step in building the model.",
+          "answer": [
+            "Identifying"
+          ],
+          "explanation": "句子缺主语,用动名词 Identifying 把“找出关键变量”这件事当主语,谓语用单数 is。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The authors were criticised for ___ alternative explanations.",
+          "options": [
+            "not considering",
+            "not to consider",
+            "no considering"
+          ],
+          "answer": 0,
+          "explanation": "介词 for 后面接动名词,否定式把 not 放在 doing 前面:not considering。"
+        }
+      ]
+    },
+    {
+      "entryId": 49,
+      "entryTitle": "现在分词 (Present Participle)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "nonfinite-present-participle.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "论文里最常见的 -ing 分词放在句末,\n用“, suggesting that…”顺势引出结论。"
+            },
+            {
+              "type": "sentence",
+              "en": "The effect remained significant after controls were added, **suggesting that** it is robust.",
+              "zh": "加入控制变量后效应依然显著,说明它是稳健的。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "主句(发现)",
+                "**, suggesting / indicating**",
+                "that + 结论"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "论文里的现在分词",
+              "items": [
+                {
+                  "en": "Participants **reporting** high stress slept less than others.",
+                  "zh": "报告压力大的参与者比其他人睡得少。(后置定语 = who reported)"
+                },
+                {
+                  "en": "**Drawing on** interview data, this paper examines how students choose majors.",
+                  "zh": "本文借助访谈数据,考察学生如何选择专业。(drawing on:论文高频)"
+                },
+                {
+                  "en": "**Having reviewed** the literature, we now turn to the research design.",
+                  "zh": "回顾完文献后,我们转向研究设计。(having done:动作在前)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "句末 -ing 分词引出的结论,承接的是前面整句话;\n想用 which 就得写成 which suggests。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "The scores rose by 20%, it suggests that the method works.",
+              "right": "The scores rose by 20%, suggesting that the method works.",
+              "why": "两个完整句子不能只用逗号连;把后一句改成分词 suggesting,或写成 which suggests。"
+            },
+            {
+              "type": "chips",
+              "title": "句末引出结论的分词",
+              "items": [
+                {
+                  "en": "suggesting that"
+                },
+                {
+                  "en": "indicating that"
+                },
+                {
+                  "en": "implying that"
+                },
+                {
+                  "en": "highlighting the need for"
+                },
+                {
+                  "en": "resulting in"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Test scores rose by 15 percent, ___ that the new curriculum was effective.",
+          "options": [
+            "suggesting",
+            "suggested",
+            "to suggest",
+            "suggests"
+          ],
+          "answer": 0,
+          "explanation": "逗号后面接分词短语表结果;suggests 会让两个句子用逗号硬连;to suggest 表目的,逻辑不对。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "___ the literature, we now turn to the methodology.",
+          "options": [
+            "Reviewing",
+            "Having reviewed",
+            "Reviewed",
+            "To review"
+          ],
+          "answer": 1,
+          "explanation": "先回顾完文献,再转向方法,动作有先后 → Having reviewed。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "使用这个应用的教师反馈更积极。",
+          "options": [
+            ".",
+            "using",
+            "Teachers",
+            "more positive feedback",
+            "the app",
+            "gave"
+          ],
+          "answer": [
+            "Teachers",
+            "using",
+            "the app",
+            "gave",
+            "more positive feedback",
+            "."
+          ],
+          "explanation": "Teachers using the app gave more positive feedback. —— using the app 是后置定语,= who used the app。"
+        }
+      ]
+    },
+    {
+      "entryId": 50,
+      "entryTitle": "过去分词 (Past Participle)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "nonfinite-past-participle.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "过去分词 = 被动、已完成。\n论文里它常单独跟在名词后面:the methods used、the data obtained。"
+            },
+            {
+              "type": "sentence",
+              "en": "The data **obtained** in this study were analysed with SPSS.",
+              "zh": "本研究获得的数据用 SPSS 进行了分析。"
+            },
+            {
+              "type": "chips",
+              "title": "论文里的过去分词短语",
+              "items": [
+                {
+                  "en": "as shown in Table 2"
+                },
+                {
+                  "en": "compared with"
+                },
+                {
+                  "en": "based on"
+                },
+                {
+                  "en": "given"
+                },
+                {
+                  "en": "as discussed above"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "论文里的过去分词",
+              "items": [
+                {
+                  "en": "**As shown in** Figure 3, the gap widened after 2015.",
+                  "zh": "如图 3 所示,2015 年后差距扩大了。"
+                },
+                {
+                  "en": "**Compared with** urban schools, rural schools received less funding.",
+                  "zh": "与城市学校相比,农村学校获得的经费更少。"
+                },
+                {
+                  "en": "**Given** the small sample, these results should be treated as preliminary.",
+                  "zh": "考虑到样本量小,这些结果只能算初步结论。(given 已经像介词)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "involved 放名词后 = 涉及的:the people involved\n放名词前 = 复杂的:an involved argument"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "As showing in Table 2, the rate dropped.",
+              "right": "As shown in Table 2, the rate dropped.",
+              "why": "表格里的内容是“被展示”的,用过去分词;as shown in 是固定说法。"
+            },
+            {
+              "type": "compare",
+              "title": "doing 还是 done",
+              "items": [
+                {
+                  "en": "the factors affecting performance",
+                  "zh": "影响表现的因素(主动)"
+                },
+                {
+                  "en": "the factors affected by the policy",
+                  "zh": "受政策影响的因素(被动)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "___ in Table 3, the dropout rate fell sharply after 2018.",
+          "options": [
+            "As shown",
+            "As showing",
+            "As show",
+            "Showing"
+          ],
+          "answer": 0,
+          "explanation": "数据是“被表格展示”的,用过去分词:As shown in Table 3。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The methods ___ in this study have been widely tested.",
+          "options": [
+            "using",
+            "used",
+            "use"
+          ],
+          "answer": 1,
+          "explanation": "方法是“被使用的”,过去分词 used 单独放在名词后面作定语,论文里很常见。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "___ (give) its limitations, the study still offers useful insights.",
+          "answer": [
+            "Given"
+          ],
+          "explanation": "given = 考虑到,过去分词已经用得像介词,后面直接接名词。"
+        }
+      ]
+    },
+    {
+      "entryId": 51,
+      "entryTitle": "易混辨析:to do vs doing",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "nonfinite-compare.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "同一个动词,接 to do 指向“接下来、还没做”,\n接 doing 指向“已经做过或正在做”。"
+            },
+            {
+              "type": "sentence",
+              "en": "We **regret to inform** you that your manuscript has not been accepted.",
+              "zh": "很遗憾地通知您,您的稿件未被录用。(期刊拒稿信)"
+            },
+            {
+              "type": "chips",
+              "title": "学术场合常用",
+              "items": [
+                {
+                  "en": "regret to inform"
+                },
+                {
+                  "en": "go on to discuss"
+                },
+                {
+                  "en": "stop to consider"
+                },
+                {
+                  "en": "try to replicate"
+                },
+                {
+                  "en": "mean revising"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "论文和邮件里的辨析",
+              "items": [
+                {
+                  "en": "Having described the data, the paper **goes on to propose** a new model.",
+                  "zh": "描述完数据后,论文接着提出了一个新模型。(换到下一件事)"
+                },
+                {
+                  "en": "Let us **stop to consider** what these figures actually mean.",
+                  "zh": "我们停下来想一想这些数字到底意味着什么。"
+                },
+                {
+                  "en": "Adding a control group would **mean recruiting** another 200 participants.",
+                  "zh": "增加对照组就意味着要再招募 200 名参与者。(mean doing = 意味着)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "need、require + doing 表被动:\nThe questionnaire requires revising. = needs to be revised"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "The paper first reviews the literature and then goes on discussing the methods.",
+              "right": "The paper first reviews the literature and then goes on to discuss the methods.",
+              "why": "go on to do = 做完一件接着做另一件;go on doing = 继续做同一件事。"
+            },
+            {
+              "type": "compare",
+              "title": "try 的两种意思",
+              "items": [
+                {
+                  "en": "We tried to replicate the result.",
+                  "zh": "努力去重复(可能没成功)"
+                },
+                {
+                  "en": "We tried adding more data.",
+                  "zh": "试着加数据,看看效果"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "We regret ___ you that the conference has been postponed.",
+          "options": [
+            "informing",
+            "to inform",
+            "inform"
+          ],
+          "answer": 1,
+          "explanation": "regret to do = 遗憾地要做(通知坏消息);regret doing 是后悔做过,意思不对。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "After outlining the theory, the author goes on ___ its limitations.",
+          "options": [
+            "discussing",
+            "to discuss"
+          ],
+          "answer": 1,
+          "explanation": "先概述理论,再讨论局限,是换到另一件事 → goes on to discuss。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "I clearly remember ___ (send) the revised draft to my supervisor last Friday, but she says she never received it.",
+          "answer": [
+            "sending",
+            "having sent"
+          ],
+          "explanation": "记得“已经做过”的事,用 remember doing;last Friday 说明已经发出去了。"
+        }
+      ]
+    },
+    {
+      "entryId": 22,
+      "entryTitle": "名词性从句 (Noun Clause)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "clause-noun.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "学术写作靠名词性从句来“摆观点”:\n别人怎么说、哪些还不清楚、证据说明了什么。"
+            },
+            {
+              "type": "sentence",
+              "en": "**It has been argued that** standardised tests fail to measure creativity.",
+              "zh": "有观点认为,标准化考试无法衡量创造力。"
+            },
+            {
+              "type": "chips",
+              "title": "论文常用句型",
+              "items": [
+                {
+                  "en": "It has been argued that"
+                },
+                {
+                  "en": "It is widely accepted that"
+                },
+                {
+                  "en": "What remains unclear is whether"
+                },
+                {
+                  "en": "There is evidence that"
+                },
+                {
+                  "en": "the assumption that"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "论文里的名词性从句",
+              "items": [
+                {
+                  "en": "**What remains unclear is whether** these effects persist over time.",
+                  "zh": "尚不清楚的是这些效应能否长期持续。(主语从句 + 表语从句)"
+                },
+                {
+                  "en": "There is growing evidence **that** sleep deprivation impairs decision-making.",
+                  "zh": "越来越多的证据表明睡眠不足会影响决策。(同位语从句,解释 evidence)"
+                },
+                {
+                  "en": "**Whether** the findings generalise to other contexts depends on the sampling method.",
+                  "zh": "这些发现能否推广到其他情境,取决于抽样方法。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "同位语从句常跟在抽象名词后面:\nevidence、assumption、notion、claim、fact + that…"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "What remains unclear is that whether the effect lasts.",
+              "right": "What remains unclear is whether the effect lasts.",
+              "why": "一个从句只要一个引导词;表示“是否”用 whether,前面不能再加 that。"
+            },
+            {
+              "type": "compare",
+              "title": "同位语从句 vs 定语从句",
+              "items": [
+                {
+                  "en": "the claim that the method is biased",
+                  "zh": "that 不作成分:解释 claim 的内容"
+                },
+                {
+                  "en": "the claim that the authors made",
+                  "zh": "that 作 made 的宾语:定语从句"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "___ these effects are long-lasting remains an open question.",
+          "options": [
+            "That",
+            "Whether",
+            "What",
+            "If"
+          ],
+          "answer": 1,
+          "explanation": "“是否持久”还是个未解的问题,主语从句表“是否”用 whether;if 不能引导句首的主语从句。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "There is little evidence ___ the policy has improved student outcomes.",
+          "options": [
+            "that",
+            "which",
+            "what"
+          ],
+          "answer": 0,
+          "explanation": "that 引导同位语从句,说明 evidence 的内容;从句本身完整,不缺成分,所以不用 which、what。"
+        },
+        {
+          "type": "order",
+          "prompt": "连词成句",
+          "context": "人们普遍认为,早期教育非常重要。",
+          "options": [
+            "early education",
+            "It",
+            "crucial",
+            "is",
+            "is widely accepted",
+            ".",
+            "that"
+          ],
+          "answer": [
+            "It",
+            "is widely accepted",
+            "that",
+            "early education",
+            "is",
+            "crucial",
+            "."
+          ],
+          "explanation": "It is widely accepted that early education is crucial. —— it 作形式主语,真正的主语是 that 从句,论文里摆共识的标准句型。"
+        }
+      ]
+    },
+    {
+      "entryId": 20,
+      "entryTitle": "定语从句 (Attributive Clause)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "clause-attributive.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "论文里的定语从句更讲究:\n“介词 + which / whom”、“数量 + of whom”非常常见。"
+            },
+            {
+              "type": "sentence",
+              "en": "We surveyed 300 teachers, **most of whom** had over ten years of experience.",
+              "zh": "我们调查了 300 名教师,其中大多数有十年以上教龄。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "先行词",
+                "**介词 + which / whom**",
+                "完整的从句"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "论文里的定语从句",
+              "items": [
+                {
+                  "en": "This paper examines the **extent to which** teachers use AI in class.",
+                  "zh": "本文考察教师在课堂上使用 AI 的程度。"
+                },
+                {
+                  "en": "Researchers identified the **mechanism by which** the drug reduces inflammation.",
+                  "zh": "研究者找到了这种药减轻炎症的机制。"
+                },
+                {
+                  "en": "The sample was small, **which** limits the generalisability of the findings.",
+                  "zh": "样本量小,这限制了结论的可推广性。(which 指前面整句话)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "介词看固定搭配:to an extent → the extent to which;\nby a mechanism → the mechanism by which"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "This is the method which we analysed the data.",
+              "right": "This is the method by which we analysed the data.",
+              "why": "从句 we analysed the data 已经完整,缺的是“通过”这个意思,要用介词 + which。"
+            },
+            {
+              "type": "compare",
+              "title": "限制性 vs 非限制性:论文里意思会变",
+              "items": [
+                {
+                  "en": "The students who failed the pre-test received extra training.",
+                  "zh": "只有前测没通过的学生接受了额外培训"
+                },
+                {
+                  "en": "The students, who failed the pre-test, received extra training.",
+                  "zh": "这些学生都没通过前测,都接受了培训"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "This study explores the degree ___ online learning affects motivation.",
+          "options": [
+            "which",
+            "to which",
+            "in that",
+            "what"
+          ],
+          "answer": 1,
+          "explanation": "to a degree → the degree to which;从句 online learning affects motivation 已经完整,要用介词 + which。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "Fifty patients took part in the trial, ten of ___ later withdrew.",
+          "options": [
+            "them",
+            "whom",
+            "who",
+            "which"
+          ],
+          "answer": 1,
+          "explanation": "“数量 + of whom”引导非限制性定语从句;用 them 会变成两个句子用逗号硬连。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填一个关系词",
+          "stem": "The method by ___ the samples were selected is described in Section 2.",
+          "answer": [
+            "which"
+          ],
+          "explanation": "介词 by 后面指物只能用 which,不能用 that。"
+        }
+      ]
+    },
+    {
+      "entryId": 66,
+      "entryTitle": "条件句 (Conditional Sentences)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "clause-conditional.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "论文里的条件句多用来推理和留余地:\n“如果假设成立,就应该看到……”。"
+            },
+            {
+              "type": "sentence",
+              "en": "**Were** this hypothesis correct, we **would expect** a stronger effect in older students.",
+              "zh": "假如这个假设成立,我们会预期在年长学生中看到更强的效应。"
+            },
+            {
+              "type": "chips",
+              "title": "正式写作里的条件表达",
+              "items": [
+                {
+                  "en": "Should…"
+                },
+                {
+                  "en": "Were…"
+                },
+                {
+                  "en": "Had…"
+                },
+                {
+                  "en": "provided that"
+                },
+                {
+                  "en": "unless"
+                },
+                {
+                  "en": "if replicated"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "论文里的条件句",
+              "items": [
+                {
+                  "en": "**Should** further studies **confirm** these results, the guidelines may need revising.",
+                  "zh": "如果后续研究证实这些结果,指南可能需要修订。(Should 倒装,语气更不确定)"
+                },
+                {
+                  "en": "**Had** the authors **controlled** for income, the gap **might have disappeared**.",
+                  "zh": "如果作者控制了收入变量,差距可能就消失了。(第三条件的倒装)"
+                },
+                {
+                  "en": "**If replicated**, these findings **would have** important implications for teaching.",
+                  "zh": "如果能被重复验证,这些发现对教学会有重要意义。(省略的条件状语)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "主句用 may、might、could 比 will、would 更委婉,\n讨论部分推测原因时最常用。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Were the hypothesis correct, we will expect a stronger effect.",
+              "right": "Were the hypothesis correct, we would expect a stronger effect.",
+              "why": "Were 倒装是第二条件句(与现在事实相反或不太可能),主句要用 would + 原形。"
+            },
+            {
+              "type": "compare",
+              "title": "真实条件 vs 虚拟条件",
+              "items": [
+                {
+                  "en": "If the sample is representative, the results can be generalised.",
+                  "zh": "可能为真:还在检验"
+                },
+                {
+                  "en": "If the sample were representative, the results could be generalised.",
+                  "zh": "暗示样本其实不具代表性"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "___ the data been collected more carefully, the error could have been avoided.",
+          "options": [
+            "If",
+            "Had",
+            "Should",
+            "Were"
+          ],
+          "answer": 1,
+          "explanation": "省略 if 的倒装:Had the data been collected… = If the data had been collected…,主句 could have been 说明是对过去的假设。"
+        },
+        {
+          "type": "choice",
+          "prompt": "学术邮件的结尾,选哪个?",
+          "stem": "___ you require further information, please do not hesitate to contact me.",
+          "options": [
+            "Should",
+            "Had",
+            "Were",
+            "Unless"
+          ],
+          "answer": 0,
+          "explanation": "Should you require… = If you should require…,邮件结尾的正式客套话。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词填空",
+          "stem": "If the policy ___ (introduce) ten years earlier, the gap would be much smaller today.",
+          "answer": [
+            "had been introduced"
+          ],
+          "explanation": "混合条件:条件是过去(十年前),结果在现在(today)。if 从句用 had done,政策是被推出的,用被动 had been introduced。"
+        }
+      ]
+    },
+    {
+      "entryId": 70,
+      "entryTitle": "构词法 (Word Formation)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "vo-word-formation.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "考研阅读的生词,很多能拆:\n前缀定方向,词根给意思,后缀定词性。"
+            },
+            {
+              "type": "sentence",
+              "en": "The results were **counterintuitive** and **unprecedented**.",
+              "zh": "这些结果既违反直觉,又前所未有。(counter 反 + intuitive 直觉的;un 不 + precedented 有先例的)"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "前缀(方向)",
+                "词根(意思)",
+                "后缀(词性)"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "拆一拆考研高频词",
+              "items": [
+                {
+                  "en": "**ir**reversible",
+                  "zh": "ir 不 + reverse 逆转 + ible 能……的 = 不可逆的"
+                },
+                {
+                  "en": "**inter**disciplinary",
+                  "zh": "inter 之间 + discipline 学科 + ary = 跨学科的"
+                },
+                {
+                  "en": "**multi**lingual**ism**",
+                  "zh": "multi 多 + lingual 语言的 + ism 名词 = 多语现象"
+                },
+                {
+                  "en": "**de**centralization",
+                  "zh": "de 去 + central 中心 + ize 动词 + ation 名词 = 去中心化"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "学术写作爱名词化:investigate → investigation,\nanalyse → analysis,论文里名词往往比动词多。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "把 disinterested 猜成“不感兴趣的”",
+              "right": "disinterested = 公正的、没有私心的;“不感兴趣的”是 uninterested",
+              "why": "dis- 在这里是“去掉”:去掉利益关系,就是“无私的、公正的”。猜完一定要结合上下文。"
+            },
+            {
+              "type": "chips",
+              "title": "学术高频词缀",
+              "items": [
+                {
+                  "en": "-ology 学科"
+                },
+                {
+                  "en": "-ism 主义、现象"
+                },
+                {
+                  "en": "trans- 跨越"
+                },
+                {
+                  "en": "counter- 反"
+                },
+                {
+                  "en": "pseudo- 伪"
+                },
+                {
+                  "en": "-ity 性质"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "interdisciplinary 最可能的意思是?",
+          "context": "The study takes an interdisciplinary approach.",
+          "options": [
+            "跨学科的",
+            "学科内部的",
+            "不守纪律的"
+          ],
+          "answer": 0,
+          "explanation": "inter- = 之间,discipline = 学科,-ary 变形容词 → 跨学科的。"
+        },
+        {
+          "type": "fill",
+          "prompt": "用括号里的词的适当形式填空(不可逆的)",
+          "stem": "Some effects of climate change may be ___ (reverse) if no action is taken.",
+          "answer": [
+            "irreversible"
+          ],
+          "explanation": "reverse 加 -ible 变形容词 reversible(可逆的),r 开头的词否定前缀用 ir- → irreversible。"
+        },
+        {
+          "type": "choice",
+          "prompt": "pseudoscientific 的意思是?",
+          "context": "Some critics dismissed the theory as pseudoscientific.",
+          "options": [
+            "伪科学的",
+            "超科学的",
+            "前科学的"
+          ],
+          "answer": 0,
+          "explanation": "pseudo- = 假的、伪的,scientific = 科学的 → 伪科学的。"
+        }
+      ]
+    },
+    {
+      "entryId": 71,
+      "entryTitle": "词块与搭配 (Collocations)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "vo-collocations.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "论文读起来地不地道,靠的是学术词块:\n动词和名词谁跟谁搭,是约定俗成的。"
+            },
+            {
+              "type": "sentence",
+              "en": "This study **sheds light on** how students **cope with** academic pressure.",
+              "zh": "本研究揭示了学生如何应对学业压力。"
+            },
+            {
+              "type": "chips",
+              "title": "学术动词 + 名词",
+              "items": [
+                {
+                  "en": "conduct research"
+                },
+                {
+                  "en": "draw a conclusion"
+                },
+                {
+                  "en": "pose a challenge"
+                },
+                {
+                  "en": "fill a gap"
+                },
+                {
+                  "en": "raise concerns"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "论文各部分的现成词块",
+              "items": [
+                {
+                  "en": "**A growing body of research** suggests that exercise improves cognition.",
+                  "zh": "越来越多的研究表明运动能改善认知。(引言)"
+                },
+                {
+                  "en": "**Little is known about** how this process unfolds in adolescents.",
+                  "zh": "这一过程在青少年中如何展开,目前所知甚少。(指出空白)"
+                },
+                {
+                  "en": "These findings should be **interpreted with caution**.",
+                  "zh": "这些发现需要谨慎解读。(局限性)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "写作时整块搬用,比逐词拼凑更准:\n把读到的好词块按引言、方法、结果、讨论分类记下来。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "We did a research on online learning and made a conclusion.",
+              "right": "We conducted research on online learning and drew a conclusion.",
+              "why": "research 不可数,搭 conduct 或 carry out;“得出结论”是 draw / reach a conclusion。"
+            },
+            {
+              "type": "chips",
+              "title": "副词 + 形容词的固定搭配",
+              "items": [
+                {
+                  "en": "significantly higher"
+                },
+                {
+                  "en": "widely used"
+                },
+                {
+                  "en": "closely related"
+                },
+                {
+                  "en": "highly correlated"
+                },
+                {
+                  "en": "largely ignored"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "It is difficult to ___ a firm conclusion from such a small sample.",
+          "options": [
+            "draw",
+            "do",
+            "take",
+            "say"
+          ],
+          "answer": 0,
+          "explanation": "“得出结论”的固定搭配是 draw a conclusion(也可以 reach)。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "The rapid ageing of the population ___ a serious challenge to the pension system.",
+          "options": [
+            "poses",
+            "makes",
+            "does",
+            "puts"
+          ],
+          "answer": 0,
+          "explanation": "“带来挑战”是 pose a challenge,不说 make a challenge。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填一个词",
+          "stem": "Researchers have ___ out a series of experiments to test the theory.",
+          "answer": [
+            "carried"
+          ],
+          "explanation": "carry out an experiment / research = 开展实验、研究,学术写作高频搭配。"
+        }
+      ]
+    },
+    {
+      "entryId": 72,
+      "entryTitle": "短语动词 (Phrasal Verbs)",
+      "stage": "graduate",
+      "title": "",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "vo-phrasal-verbs.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "论文里的短语动词分两种:\n口语味重的换成正式单词,学术常用的照用。"
+            },
+            {
+              "type": "sentence",
+              "en": "These factors **account for** nearly half of the variation in scores.",
+              "zh": "这些因素解释了分数差异的近一半。(account for = 解释、占)"
+            },
+            {
+              "type": "chips",
+              "title": "论文里放心用的短语动词",
+              "items": [
+                {
+                  "en": "carry out"
+                },
+                {
+                  "en": "account for"
+                },
+                {
+                  "en": "rule out"
+                },
+                {
+                  "en": "point out"
+                },
+                {
+                  "en": "draw on"
+                },
+                {
+                  "en": "set out to"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "考研阅读里的学术短语动词",
+              "items": [
+                {
+                  "en": "Women **account for** 60% of the participants.",
+                  "zh": "女性占参与者的 60%。(account for = 占)"
+                },
+                {
+                  "en": "We cannot **rule out** the possibility of measurement error.",
+                  "zh": "我们不能排除测量误差的可能。"
+                },
+                {
+                  "en": "The study **sets out to** test three competing theories.",
+                  "zh": "本研究旨在检验三种相互竞争的理论。"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "口语短语动词 → 正式单词",
+              "items": [
+                {
+                  "en": "look into",
+                  "zh": "investigate 调查"
+                },
+                {
+                  "en": "get rid of",
+                  "zh": "eliminate 消除"
+                },
+                {
+                  "en": "go up",
+                  "zh": "increase 上升"
+                },
+                {
+                  "en": "find out",
+                  "zh": "discover 或 determine 查明"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "We looked into how the policy got rid of inequality.",
+              "right": "We investigated how the policy eliminated inequality.",
+              "why": "论文里口语味重的短语动词尽量换成单个正式动词;carry out、account for 这类学术短语动词可以留。"
+            },
+            {
+              "type": "examples",
+              "title": "动词 + 小词,意思要整体记",
+              "items": [
+                {
+                  "en": "The author **draws on** data from three national surveys.",
+                  "zh": "作者借助三项全国调查的数据。(draw on = 利用)"
+                },
+                {
+                  "en": "The results were **broken down** by gender and age.",
+                  "zh": "结果按性别和年龄做了细分。(break down = 细分)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选出最合适的一项",
+          "stem": "We cannot ___ the possibility that the results were affected by seasonal factors.",
+          "options": [
+            "rule out",
+            "put out",
+            "give out",
+            "carry out"
+          ],
+          "answer": 0,
+          "explanation": "rule out = 排除(可能性),论文讨论部分常用。"
+        },
+        {
+          "type": "choice",
+          "prompt": "论文里要写“我们调查了这一现象”,哪句最正式?",
+          "context": "选出最正式的一句",
+          "options": [
+            "We looked into this phenomenon.",
+            "We investigated this phenomenon.",
+            "We checked out this phenomenon."
+          ],
+          "answer": 1,
+          "explanation": "look into、check out 口语味重,论文里用单个正式动词 investigate。"
+        },
+        {
+          "type": "fill",
+          "prompt": "填一个词",
+          "stem": "Students from rural areas account ___ about 40% of the sample.",
+          "answer": [
+            "for"
+          ],
+          "explanation": "account for = 占(比例),描述样本构成的常用说法。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4884 @@
+{
+  "words": [
+    {
+      "word": "red",
+      "phonetic": "/red/",
+      "pos": "adj.&n.",
+      "meaning": "红色的;红色",
+      "example": "I have a red schoolbag.",
+      "exampleZh": "我有一个红色的书包。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "blue",
+      "phonetic": "/bluː/",
+      "pos": "adj.&n.",
+      "meaning": "蓝色的;蓝色",
+      "example": "The sky is blue today.",
+      "exampleZh": "今天天空是蓝色的。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "green",
+      "phonetic": "/ɡriːn/",
+      "pos": "adj.&n.",
+      "meaning": "绿色的;绿色",
+      "example": "The leaves are green in summer.",
+      "exampleZh": "夏天树叶是绿色的。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "yellow",
+      "phonetic": "/ˈjeləʊ/",
+      "pos": "adj.&n.",
+      "meaning": "黄色的;黄色",
+      "example": "Bananas are yellow.",
+      "exampleZh": "香蕉是黄色的。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "black",
+      "phonetic": "/blæk/",
+      "pos": "adj.&n.",
+      "meaning": "黑色的;黑色",
+      "example": "My cat is black.",
+      "exampleZh": "我的猫是黑色的。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "white",
+      "phonetic": "/waɪt/",
+      "pos": "adj.&n.",
+      "meaning": "白色的;白色",
+      "example": "Snow is white.",
+      "exampleZh": "雪是白色的。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "pink",
+      "phonetic": "/pɪŋk/",
+      "pos": "adj.&n.",
+      "meaning": "粉色的;粉色",
+      "example": "She likes pink flowers.",
+      "exampleZh": "她喜欢粉色的花。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "one",
+      "phonetic": "/wʌn/",
+      "pos": "num.",
+      "meaning": "一",
+      "example": "I have one brother.",
+      "exampleZh": "我有一个哥哥。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "two",
+      "phonetic": "/tuː/",
+      "pos": "num.",
+      "meaning": "二",
+      "example": "I have two eyes.",
+      "exampleZh": "我有两只眼睛。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "three",
+      "phonetic": "/θriː/",
+      "pos": "num.",
+      "meaning": "三",
+      "example": "There are three apples on the table.",
+      "exampleZh": "桌子上有三个苹果。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "five",
+      "phonetic": "/faɪv/",
+      "pos": "num.",
+      "meaning": "五",
+      "example": "My little sister is five years old.",
+      "exampleZh": "我妹妹五岁了。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "ten",
+      "phonetic": "/ten/",
+      "pos": "num.",
+      "meaning": "十",
+      "example": "Let's count from one to ten.",
+      "exampleZh": "我们从一数到十吧。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "twelve",
+      "phonetic": "/twelv/",
+      "pos": "num.",
+      "meaning": "十二",
+      "example": "There are twelve months in a year.",
+      "exampleZh": "一年有十二个月。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "twenty",
+      "phonetic": "/ˈtwenti/",
+      "pos": "num.",
+      "meaning": "二十",
+      "example": "There are twenty students in our class.",
+      "exampleZh": "我们班有二十个学生。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "hundred",
+      "phonetic": "/ˈhʌndrəd/",
+      "pos": "num.",
+      "meaning": "百",
+      "example": "There are one hundred books in the box.",
+      "exampleZh": "箱子里有一百本书。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "friend",
+      "phonetic": "/frend/",
+      "pos": "n.",
+      "meaning": "朋友",
+      "example": "Tom is my good friend.",
+      "exampleZh": "汤姆是我的好朋友。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "run",
+      "phonetic": "/rʌn/",
+      "pos": "v.",
+      "meaning": "跑",
+      "example": "I can run fast.",
+      "exampleZh": "我能跑得很快。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "jump",
+      "phonetic": "/dʒʌmp/",
+      "pos": "v.",
+      "meaning": "跳",
+      "example": "Can you jump high?",
+      "exampleZh": "你能跳得高吗?",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "swim",
+      "phonetic": "/swɪm/",
+      "pos": "v.",
+      "meaning": "游泳",
+      "example": "I like to swim in summer.",
+      "exampleZh": "我喜欢在夏天游泳。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "sing",
+      "phonetic": "/sɪŋ/",
+      "pos": "v.",
+      "meaning": "唱歌",
+      "example": "Let's sing a song together.",
+      "exampleZh": "我们一起唱首歌吧。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "dance",
+      "phonetic": "/dɑːns/",
+      "pos": "v.&n.",
+      "meaning": "跳舞;舞蹈",
+      "example": "She can dance very well.",
+      "exampleZh": "她舞跳得很好。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "read",
+      "phonetic": "/riːd/",
+      "pos": "v.",
+      "meaning": "读;阅读",
+      "example": "I read books before bed.",
+      "exampleZh": "我睡前看书。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "write",
+      "phonetic": "/raɪt/",
+      "pos": "v.",
+      "meaning": "写",
+      "example": "Please write your name here.",
+      "exampleZh": "请在这里写上你的名字。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "draw",
+      "phonetic": "/drɔː/",
+      "pos": "v.",
+      "meaning": "画",
+      "example": "I like to draw pictures.",
+      "exampleZh": "我喜欢画画。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "sleep",
+      "phonetic": "/sliːp/",
+      "pos": "v.&n.",
+      "meaning": "睡觉;睡眠",
+      "example": "I go to sleep at nine.",
+      "exampleZh": "我九点睡觉。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "wash",
+      "phonetic": "/wɒʃ/",
+      "pos": "v.",
+      "meaning": "洗",
+      "example": "Wash your hands before dinner.",
+      "exampleZh": "饭前要洗手。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "play",
+      "phonetic": "/pleɪ/",
+      "pos": "v.",
+      "meaning": "玩;踢(球);弹奏",
+      "example": "Let's play football after school.",
+      "exampleZh": "放学后我们去踢足球吧。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "get up",
+      "phonetic": "/ɡet ʌp/",
+      "pos": "phr.",
+      "meaning": "起床",
+      "example": "I get up at six thirty.",
+      "exampleZh": "我六点半起床。",
+      "stage": "primary",
+      "theme": "daily"
+    },
+    {
+      "word": "father",
+      "phonetic": "/ˈfɑːðə/",
+      "pos": "n.",
+      "meaning": "父亲;爸爸",
+      "example": "My father is a doctor.",
+      "exampleZh": "我爸爸是医生。",
+      "stage": "primary",
+      "theme": "family"
+    },
+    {
+      "word": "mother",
+      "phonetic": "/ˈmʌðə/",
+      "pos": "n.",
+      "meaning": "母亲;妈妈",
+      "example": "My mother cooks dinner every day.",
+      "exampleZh": "我妈妈每天做晚饭。",
+      "stage": "primary",
+      "theme": "family"
+    },
+    {
+      "word": "brother",
+      "phonetic": "/ˈbrʌðə/",
+      "pos": "n.",
+      "meaning": "哥哥;弟弟",
+      "example": "My brother is taller than me.",
+      "exampleZh": "我哥哥比我高。",
+      "stage": "primary",
+      "theme": "family"
+    },
+    {
+      "word": "sister",
+      "phonetic": "/ˈsɪstə/",
+      "pos": "n.",
+      "meaning": "姐姐;妹妹",
+      "example": "My sister is in Grade 3.",
+      "exampleZh": "我妹妹上三年级。",
+      "stage": "primary",
+      "theme": "family"
+    },
+    {
+      "word": "grandma",
+      "phonetic": "/ˈɡrænmɑː/",
+      "pos": "n.",
+      "meaning": "奶奶;外婆",
+      "example": "My grandma tells me stories.",
+      "exampleZh": "奶奶给我讲故事。",
+      "stage": "primary",
+      "theme": "family"
+    },
+    {
+      "word": "grandpa",
+      "phonetic": "/ˈɡrænpɑː/",
+      "pos": "n.",
+      "meaning": "爷爷;外公",
+      "example": "My grandpa likes to drink tea.",
+      "exampleZh": "我爷爷喜欢喝茶。",
+      "stage": "primary",
+      "theme": "family"
+    },
+    {
+      "word": "baby",
+      "phonetic": "/ˈbeɪbi/",
+      "pos": "n.",
+      "meaning": "婴儿;宝宝",
+      "example": "The baby is crying.",
+      "exampleZh": "宝宝在哭。",
+      "stage": "primary",
+      "theme": "family"
+    },
+    {
+      "word": "family",
+      "phonetic": "/ˈfæməli/",
+      "pos": "n.",
+      "meaning": "家;家庭",
+      "example": "There are four people in my family.",
+      "exampleZh": "我家有四口人。",
+      "stage": "primary",
+      "theme": "family"
+    },
+    {
+      "word": "head",
+      "phonetic": "/hed/",
+      "pos": "n.",
+      "meaning": "头",
+      "example": "Touch your head.",
+      "exampleZh": "摸摸你的头。",
+      "stage": "primary",
+      "theme": "body"
+    },
+    {
+      "word": "face",
+      "phonetic": "/feɪs/",
+      "pos": "n.",
+      "meaning": "脸",
+      "example": "Wash your face, please.",
+      "exampleZh": "请洗洗脸。",
+      "stage": "primary",
+      "theme": "body"
+    },
+    {
+      "word": "eye",
+      "phonetic": "/aɪ/",
+      "pos": "n.",
+      "meaning": "眼睛",
+      "example": "Close your eyes.",
+      "exampleZh": "闭上眼睛。",
+      "stage": "primary",
+      "theme": "body"
+    },
+    {
+      "word": "ear",
+      "phonetic": "/ɪə/",
+      "pos": "n.",
+      "meaning": "耳朵",
+      "example": "A rabbit has long ears.",
+      "exampleZh": "兔子有长长的耳朵。",
+      "stage": "primary",
+      "theme": "body"
+    },
+    {
+      "word": "nose",
+      "phonetic": "/nəʊz/",
+      "pos": "n.",
+      "meaning": "鼻子",
+      "example": "An elephant has a long nose.",
+      "exampleZh": "大象有长长的鼻子。",
+      "stage": "primary",
+      "theme": "body"
+    },
+    {
+      "word": "mouth",
+      "phonetic": "/maʊθ/",
+      "pos": "n.",
+      "meaning": "嘴",
+      "example": "Open your mouth, please.",
+      "exampleZh": "请张开嘴。",
+      "stage": "primary",
+      "theme": "body"
+    },
+    {
+      "word": "hand",
+      "phonetic": "/hænd/",
+      "pos": "n.",
+      "meaning": "手",
+      "example": "Put up your hand.",
+      "exampleZh": "举起你的手。",
+      "stage": "primary",
+      "theme": "body"
+    },
+    {
+      "word": "foot",
+      "phonetic": "/fʊt/",
+      "pos": "n.",
+      "meaning": "脚",
+      "example": "I go to school on foot.",
+      "exampleZh": "我走路去上学。",
+      "stage": "primary",
+      "theme": "body"
+    },
+    {
+      "word": "leg",
+      "phonetic": "/leɡ/",
+      "pos": "n.",
+      "meaning": "腿",
+      "example": "A spider has eight legs.",
+      "exampleZh": "蜘蛛有八条腿。",
+      "stage": "primary",
+      "theme": "body"
+    },
+    {
+      "word": "apple",
+      "phonetic": "/ˈæpl/",
+      "pos": "n.",
+      "meaning": "苹果",
+      "example": "An apple a day keeps the doctor away.",
+      "exampleZh": "一天一苹果,医生远离我。",
+      "stage": "primary",
+      "theme": "food"
+    },
+    {
+      "word": "banana",
+      "phonetic": "/bəˈnɑːnə/",
+      "pos": "n.",
+      "meaning": "香蕉",
+      "example": "Monkeys like bananas.",
+      "exampleZh": "猴子喜欢香蕉。",
+      "stage": "primary",
+      "theme": "food"
+    },
+    {
+      "word": "egg",
+      "phonetic": "/eɡ/",
+      "pos": "n.",
+      "meaning": "蛋;鸡蛋",
+      "example": "I have an egg for breakfast.",
+      "exampleZh": "我早饭吃一个鸡蛋。",
+      "stage": "primary",
+      "theme": "food"
+    },
+    {
+      "word": "milk",
+      "phonetic": "/mɪlk/",
+      "pos": "n.",
+      "meaning": "牛奶",
+      "example": "I drink a glass of milk every morning.",
+      "exampleZh": "我每天早上喝一杯牛奶。",
+      "stage": "primary",
+      "theme": "food"
+    },
+    {
+      "word": "rice",
+      "phonetic": "/raɪs/",
+      "pos": "n.",
+      "meaning": "米饭;大米",
+      "example": "We eat rice every day.",
+      "exampleZh": "我们每天吃米饭。",
+      "stage": "primary",
+      "theme": "food"
+    },
+    {
+      "word": "noodles",
+      "phonetic": "/ˈnuːdlz/",
+      "pos": "n.",
+      "meaning": "面条",
+      "example": "I like beef noodles.",
+      "exampleZh": "我喜欢牛肉面。",
+      "stage": "primary",
+      "theme": "food"
+    },
+    {
+      "word": "bread",
+      "phonetic": "/bred/",
+      "pos": "n.",
+      "meaning": "面包",
+      "example": "I want some bread, please.",
+      "exampleZh": "我想要点面包。",
+      "stage": "primary",
+      "theme": "food"
+    },
+    {
+      "word": "water",
+      "phonetic": "/ˈwɔːtə/",
+      "pos": "n.",
+      "meaning": "水",
+      "example": "Drink more water.",
+      "exampleZh": "多喝水。",
+      "stage": "primary",
+      "theme": "food"
+    },
+    {
+      "word": "juice",
+      "phonetic": "/dʒuːs/",
+      "pos": "n.",
+      "meaning": "果汁",
+      "example": "Would you like some orange juice?",
+      "exampleZh": "你想喝点橙汁吗?",
+      "stage": "primary",
+      "theme": "food"
+    },
+    {
+      "word": "breakfast",
+      "phonetic": "/ˈbrekfəst/",
+      "pos": "n.",
+      "meaning": "早饭",
+      "example": "I have breakfast at seven.",
+      "exampleZh": "我七点吃早饭。",
+      "stage": "primary",
+      "theme": "food"
+    },
+    {
+      "word": "school",
+      "phonetic": "/skuːl/",
+      "pos": "n.",
+      "meaning": "学校",
+      "example": "I go to school at seven thirty.",
+      "exampleZh": "我七点半去上学。",
+      "stage": "primary",
+      "theme": "school"
+    },
+    {
+      "word": "teacher",
+      "phonetic": "/ˈtiːtʃə/",
+      "pos": "n.",
+      "meaning": "老师",
+      "example": "Our English teacher is very kind.",
+      "exampleZh": "我们的英语老师很和蔼。",
+      "stage": "primary",
+      "theme": "school"
+    },
+    {
+      "word": "student",
+      "phonetic": "/ˈstjuːdnt/",
+      "pos": "n.",
+      "meaning": "学生",
+      "example": "I am a student.",
+      "exampleZh": "我是一名学生。",
+      "stage": "primary",
+      "theme": "school"
+    },
+    {
+      "word": "book",
+      "phonetic": "/bʊk/",
+      "pos": "n.",
+      "meaning": "书",
+      "example": "This is my English book.",
+      "exampleZh": "这是我的英语书。",
+      "stage": "primary",
+      "theme": "school"
+    },
+    {
+      "word": "pen",
+      "phonetic": "/pen/",
+      "pos": "n.",
+      "meaning": "钢笔",
+      "example": "May I use your pen?",
+      "exampleZh": "我可以用一下你的钢笔吗?",
+      "stage": "primary",
+      "theme": "school"
+    },
+    {
+      "word": "pencil",
+      "phonetic": "/ˈpensl/",
+      "pos": "n.",
+      "meaning": "铅笔",
+      "example": "I have three pencils.",
+      "exampleZh": "我有三支铅笔。",
+      "stage": "primary",
+      "theme": "school"
+    },
+    {
+      "word": "ruler",
+      "phonetic": "/ˈruːlə/",
+      "pos": "n.",
+      "meaning": "尺子",
+      "example": "Can I borrow your ruler?",
+      "exampleZh": "我能借一下你的尺子吗?",
+      "stage": "primary",
+      "theme": "school"
+    },
+    {
+      "word": "schoolbag",
+      "phonetic": "/ˈskuːlbæɡ/",
+      "pos": "n.",
+      "meaning": "书包",
+      "example": "My schoolbag is heavy.",
+      "exampleZh": "我的书包很重。",
+      "stage": "primary",
+      "theme": "school"
+    },
+    {
+      "word": "desk",
+      "phonetic": "/desk/",
+      "pos": "n.",
+      "meaning": "书桌;课桌",
+      "example": "Put your books on the desk.",
+      "exampleZh": "把书放在课桌上。",
+      "stage": "primary",
+      "theme": "school"
+    },
+    {
+      "word": "classroom",
+      "phonetic": "/ˈklɑːsruːm/",
+      "pos": "n.",
+      "meaning": "教室",
+      "example": "Our classroom is big and bright.",
+      "exampleZh": "我们的教室又大又亮。",
+      "stage": "primary",
+      "theme": "school"
+    },
+    {
+      "word": "cat",
+      "phonetic": "/kæt/",
+      "pos": "n.",
+      "meaning": "猫",
+      "example": "The cat is sleeping on the bed.",
+      "exampleZh": "猫在床上睡觉。",
+      "stage": "primary",
+      "theme": "animal"
+    },
+    {
+      "word": "dog",
+      "phonetic": "/dɒɡ/",
+      "pos": "n.",
+      "meaning": "狗",
+      "example": "My dog likes to run in the park.",
+      "exampleZh": "我的狗喜欢在公园里跑。",
+      "stage": "primary",
+      "theme": "animal"
+    },
+    {
+      "word": "bird",
+      "phonetic": "/bɜːd/",
+      "pos": "n.",
+      "meaning": "鸟",
+      "example": "A bird is singing in the tree.",
+      "exampleZh": "一只鸟在树上唱歌。",
+      "stage": "primary",
+      "theme": "animal"
+    },
+    {
+      "word": "fish",
+      "phonetic": "/fɪʃ/",
+      "pos": "n.",
+      "meaning": "鱼;鱼肉",
+      "example": "There are many fish in the river.",
+      "exampleZh": "河里有很多鱼。",
+      "stage": "primary",
+      "theme": "animal"
+    },
+    {
+      "word": "panda",
+      "phonetic": "/ˈpændə/",
+      "pos": "n.",
+      "meaning": "熊猫",
+      "example": "Pandas eat bamboo.",
+      "exampleZh": "熊猫吃竹子。",
+      "stage": "primary",
+      "theme": "animal"
+    },
+    {
+      "word": "monkey",
+      "phonetic": "/ˈmʌŋki/",
+      "pos": "n.",
+      "meaning": "猴子",
+      "example": "The monkey is climbing the tree.",
+      "exampleZh": "猴子在爬树。",
+      "stage": "primary",
+      "theme": "animal"
+    },
+    {
+      "word": "rabbit",
+      "phonetic": "/ˈræbɪt/",
+      "pos": "n.",
+      "meaning": "兔子",
+      "example": "The white rabbit has red eyes.",
+      "exampleZh": "这只白兔有红眼睛。",
+      "stage": "primary",
+      "theme": "animal"
+    },
+    {
+      "word": "elephant",
+      "phonetic": "/ˈelɪfənt/",
+      "pos": "n.",
+      "meaning": "大象",
+      "example": "The elephant is very big.",
+      "exampleZh": "大象很大。",
+      "stage": "primary",
+      "theme": "animal"
+    },
+    {
+      "word": "tiger",
+      "phonetic": "/ˈtaɪɡə/",
+      "pos": "n.",
+      "meaning": "老虎",
+      "example": "The tiger is strong.",
+      "exampleZh": "老虎很强壮。",
+      "stage": "primary",
+      "theme": "animal"
+    },
+    {
+      "word": "weather",
+      "phonetic": "/ˈweðə/",
+      "pos": "n.",
+      "meaning": "天气",
+      "example": "What's the weather like today?",
+      "exampleZh": "今天天气怎么样?",
+      "stage": "primary",
+      "theme": "weather"
+    },
+    {
+      "word": "sunny",
+      "phonetic": "/ˈsʌni/",
+      "pos": "adj.",
+      "meaning": "晴朗的",
+      "example": "It's sunny today.",
+      "exampleZh": "今天是晴天。",
+      "stage": "primary",
+      "theme": "weather"
+    },
+    {
+      "word": "rainy",
+      "phonetic": "/ˈreɪni/",
+      "pos": "adj.",
+      "meaning": "下雨的",
+      "example": "It's rainy. Take an umbrella.",
+      "exampleZh": "下雨了,带把伞吧。",
+      "stage": "primary",
+      "theme": "weather"
+    },
+    {
+      "word": "windy",
+      "phonetic": "/ˈwɪndi/",
+      "pos": "adj.",
+      "meaning": "刮风的",
+      "example": "It's windy outside.",
+      "exampleZh": "外面在刮风。",
+      "stage": "primary",
+      "theme": "weather"
+    },
+    {
+      "word": "snow",
+      "phonetic": "/snəʊ/",
+      "pos": "n.&v.",
+      "meaning": "雪;下雪",
+      "example": "It often snows in Harbin in winter.",
+      "exampleZh": "哈尔滨冬天常下雪。",
+      "stage": "primary",
+      "theme": "weather"
+    },
+    {
+      "word": "hot",
+      "phonetic": "/hɒt/",
+      "pos": "adj.",
+      "meaning": "热的",
+      "example": "It's very hot in summer.",
+      "exampleZh": "夏天很热。",
+      "stage": "primary",
+      "theme": "weather"
+    },
+    {
+      "word": "cold",
+      "phonetic": "/kəʊld/",
+      "pos": "adj.&n.",
+      "meaning": "冷的;感冒",
+      "example": "It's cold. Put on your coat.",
+      "exampleZh": "天冷了,穿上外套。",
+      "stage": "primary",
+      "theme": "weather"
+    },
+    {
+      "word": "spring",
+      "phonetic": "/sprɪŋ/",
+      "pos": "n.",
+      "meaning": "春天",
+      "example": "Flowers come out in spring.",
+      "exampleZh": "春天花开了。",
+      "stage": "primary",
+      "theme": "time"
+    },
+    {
+      "word": "summer",
+      "phonetic": "/ˈsʌmə/",
+      "pos": "n.",
+      "meaning": "夏天",
+      "example": "We swim in summer.",
+      "exampleZh": "我们夏天游泳。",
+      "stage": "primary",
+      "theme": "time"
+    },
+    {
+      "word": "winter",
+      "phonetic": "/ˈwɪntə/",
+      "pos": "n.",
+      "meaning": "冬天",
+      "example": "It's cold in winter.",
+      "exampleZh": "冬天很冷。",
+      "stage": "primary",
+      "theme": "time"
+    },
+    {
+      "word": "morning",
+      "phonetic": "/ˈmɔːnɪŋ/",
+      "pos": "n.",
+      "meaning": "早上;上午",
+      "example": "Good morning, Miss Li!",
+      "exampleZh": "李老师,早上好!",
+      "stage": "primary",
+      "theme": "time"
+    },
+    {
+      "word": "Monday",
+      "phonetic": "/ˈmʌndeɪ/",
+      "pos": "n.",
+      "meaning": "星期一",
+      "example": "We have English on Monday.",
+      "exampleZh": "我们星期一有英语课。",
+      "stage": "primary",
+      "theme": "time"
+    },
+    {
+      "word": "home",
+      "phonetic": "/həʊm/",
+      "pos": "n.&adv.",
+      "meaning": "家;回家",
+      "example": "Let's go home.",
+      "exampleZh": "我们回家吧。",
+      "stage": "primary",
+      "theme": "place"
+    },
+    {
+      "word": "park",
+      "phonetic": "/pɑːk/",
+      "pos": "n.",
+      "meaning": "公园",
+      "example": "We fly kites in the park.",
+      "exampleZh": "我们在公园里放风筝。",
+      "stage": "primary",
+      "theme": "place"
+    },
+    {
+      "word": "zoo",
+      "phonetic": "/zuː/",
+      "pos": "n.",
+      "meaning": "动物园",
+      "example": "We saw pandas at the zoo.",
+      "exampleZh": "我们在动物园看到了熊猫。",
+      "stage": "primary",
+      "theme": "place"
+    },
+    {
+      "word": "happy",
+      "phonetic": "/ˈhæpi/",
+      "pos": "adj.",
+      "meaning": "快乐的;高兴的",
+      "example": "I'm happy to see you.",
+      "exampleZh": "见到你我很高兴。",
+      "stage": "primary",
+      "theme": "feeling"
+    },
+    {
+      "word": "sad",
+      "phonetic": "/sæd/",
+      "pos": "adj.",
+      "meaning": "难过的",
+      "example": "Don't be sad.",
+      "exampleZh": "别难过。",
+      "stage": "primary",
+      "theme": "feeling"
+    },
+    {
+      "word": "football",
+      "phonetic": "/ˈfʊtbɔːl/",
+      "pos": "n.",
+      "meaning": "足球",
+      "example": "He plays football every day.",
+      "exampleZh": "他每天踢足球。",
+      "stage": "primary",
+      "theme": "hobby"
+    },
+    {
+      "word": "subject",
+      "phonetic": "/ˈsʌbdʒɪkt/",
+      "pos": "n.",
+      "meaning": "学科;主题",
+      "example": "Math is my favorite subject.",
+      "exampleZh": "数学是我最喜欢的科目。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "exam",
+      "phonetic": "/ɪɡˈzæm/",
+      "pos": "n.",
+      "meaning": "考试",
+      "example": "I have a math exam tomorrow.",
+      "exampleZh": "我明天有数学考试。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "homework",
+      "phonetic": "/ˈhəʊmwɜːk/",
+      "pos": "n.",
+      "meaning": "家庭作业",
+      "example": "I finish my homework before dinner.",
+      "exampleZh": "我在晚饭前写完作业。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "library",
+      "phonetic": "/ˈlaɪbrəri/",
+      "pos": "n.",
+      "meaning": "图书馆",
+      "example": "Let's go to the library after class.",
+      "exampleZh": "下课后我们去图书馆吧。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "lesson",
+      "phonetic": "/ˈlesn/",
+      "pos": "n.",
+      "meaning": "课;一节课",
+      "example": "We have four lessons in the morning.",
+      "exampleZh": "我们上午有四节课。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "grade",
+      "phonetic": "/ɡreɪd/",
+      "pos": "n.",
+      "meaning": "年级;成绩",
+      "example": "I'm in Grade 8.",
+      "exampleZh": "我上八年级。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "practice",
+      "phonetic": "/ˈpræktɪs/",
+      "pos": "n.&v.",
+      "meaning": "练习",
+      "example": "Practice makes perfect.",
+      "exampleZh": "熟能生巧。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "science",
+      "phonetic": "/ˈsaɪəns/",
+      "pos": "n.",
+      "meaning": "科学",
+      "example": "We do experiments in science class.",
+      "exampleZh": "我们在科学课上做实验。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "history",
+      "phonetic": "/ˈhɪstri/",
+      "pos": "n.",
+      "meaning": "历史",
+      "example": "I'm interested in Chinese history.",
+      "exampleZh": "我对中国历史感兴趣。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "geography",
+      "phonetic": "/dʒiˈɒɡrəfi/",
+      "pos": "n.",
+      "meaning": "地理",
+      "example": "Geography helps us learn about the world.",
+      "exampleZh": "地理帮助我们了解世界。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "uniform",
+      "phonetic": "/ˈjuːnɪfɔːm/",
+      "pos": "n.",
+      "meaning": "制服;校服",
+      "example": "We wear school uniforms on Mondays.",
+      "exampleZh": "我们星期一穿校服。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "rule",
+      "phonetic": "/ruːl/",
+      "pos": "n.",
+      "meaning": "规则",
+      "example": "We must follow the school rules.",
+      "exampleZh": "我们必须遵守校规。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "remember",
+      "phonetic": "/rɪˈmembə/",
+      "pos": "v.",
+      "meaning": "记得;记住",
+      "example": "Remember to bring your notebook.",
+      "exampleZh": "记得带笔记本。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "forget",
+      "phonetic": "/fəˈɡet/",
+      "pos": "v.",
+      "meaning": "忘记",
+      "example": "Don't forget to do your homework.",
+      "exampleZh": "别忘了写作业。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "explain",
+      "phonetic": "/ɪkˈspleɪn/",
+      "pos": "v.",
+      "meaning": "解释",
+      "example": "Can you explain this word to me?",
+      "exampleZh": "你能给我解释一下这个词吗?",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "mistake",
+      "phonetic": "/mɪˈsteɪk/",
+      "pos": "n.",
+      "meaning": "错误",
+      "example": "Everyone makes mistakes.",
+      "exampleZh": "人人都会犯错。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "improve",
+      "phonetic": "/ɪmˈpruːv/",
+      "pos": "v.",
+      "meaning": "提高;改进",
+      "example": "I want to improve my English.",
+      "exampleZh": "我想提高我的英语。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "understand",
+      "phonetic": "/ˌʌndəˈstænd/",
+      "pos": "v.",
+      "meaning": "理解;懂",
+      "example": "I don't understand this question.",
+      "exampleZh": "我不懂这道题。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "borrow",
+      "phonetic": "/ˈbɒrəʊ/",
+      "pos": "v.",
+      "meaning": "借(入)",
+      "example": "Can I borrow your dictionary?",
+      "exampleZh": "我能借你的词典吗?",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "dictionary",
+      "phonetic": "/ˈdɪkʃənri/",
+      "pos": "n.",
+      "meaning": "词典",
+      "example": "Look up the word in the dictionary.",
+      "exampleZh": "在词典里查这个词。",
+      "stage": "junior",
+      "theme": "school"
+    },
+    {
+      "word": "hobby",
+      "phonetic": "/ˈhɒbi/",
+      "pos": "n.",
+      "meaning": "爱好",
+      "example": "My hobby is collecting stamps.",
+      "exampleZh": "我的爱好是集邮。",
+      "stage": "junior",
+      "theme": "hobby"
+    },
+    {
+      "word": "collect",
+      "phonetic": "/kəˈlekt/",
+      "pos": "v.",
+      "meaning": "收集",
+      "example": "He collects old coins.",
+      "exampleZh": "他收集旧硬币。",
+      "stage": "junior",
+      "theme": "hobby"
+    },
+    {
+      "word": "piano",
+      "phonetic": "/piˈænəʊ/",
+      "pos": "n.",
+      "meaning": "钢琴",
+      "example": "She plays the piano every evening.",
+      "exampleZh": "她每天晚上弹钢琴。",
+      "stage": "junior",
+      "theme": "hobby"
+    },
+    {
+      "word": "guitar",
+      "phonetic": "/ɡɪˈtɑː/",
+      "pos": "n.",
+      "meaning": "吉他",
+      "example": "My brother can play the guitar.",
+      "exampleZh": "我哥哥会弹吉他。",
+      "stage": "junior",
+      "theme": "hobby"
+    },
+    {
+      "word": "basketball",
+      "phonetic": "/ˈbɑːskɪtbɔːl/",
+      "pos": "n.",
+      "meaning": "篮球",
+      "example": "We play basketball after school.",
+      "exampleZh": "我们放学后打篮球。",
+      "stage": "junior",
+      "theme": "hobby"
+    },
+    {
+      "word": "movie",
+      "phonetic": "/ˈmuːvi/",
+      "pos": "n.",
+      "meaning": "电影",
+      "example": "Let's watch a movie this weekend.",
+      "exampleZh": "这周末我们去看电影吧。",
+      "stage": "junior",
+      "theme": "hobby"
+    },
+    {
+      "word": "photo",
+      "phonetic": "/ˈfəʊtəʊ/",
+      "pos": "n.",
+      "meaning": "照片",
+      "example": "Let me take a photo of you.",
+      "exampleZh": "我给你拍张照片吧。",
+      "stage": "junior",
+      "theme": "hobby"
+    },
+    {
+      "word": "chess",
+      "phonetic": "/tʃes/",
+      "pos": "n.",
+      "meaning": "国际象棋",
+      "example": "My grandpa taught me to play chess.",
+      "exampleZh": "爷爷教我下国际象棋。",
+      "stage": "junior",
+      "theme": "hobby"
+    },
+    {
+      "word": "interested",
+      "phonetic": "/ˈɪntrəstɪd/",
+      "pos": "adj.",
+      "meaning": "感兴趣的",
+      "example": "I'm interested in drawing.",
+      "exampleZh": "我对画画感兴趣。",
+      "stage": "junior",
+      "theme": "hobby"
+    },
+    {
+      "word": "competition",
+      "phonetic": "/ˌkɒmpəˈtɪʃn/",
+      "pos": "n.",
+      "meaning": "比赛;竞争",
+      "example": "She won first prize in the singing competition.",
+      "exampleZh": "她在歌唱比赛中得了一等奖。",
+      "stage": "junior",
+      "theme": "hobby"
+    },
+    {
+      "word": "team",
+      "phonetic": "/tiːm/",
+      "pos": "n.",
+      "meaning": "队;团队",
+      "example": "Our team won the game.",
+      "exampleZh": "我们队赢了比赛。",
+      "stage": "junior",
+      "theme": "hobby"
+    },
+    {
+      "word": "travel",
+      "phonetic": "/ˈtrævl/",
+      "pos": "v.&n.",
+      "meaning": "旅行",
+      "example": "I want to travel around China.",
+      "exampleZh": "我想在中国各地旅行。",
+      "stage": "junior",
+      "theme": "travel"
+    },
+    {
+      "word": "trip",
+      "phonetic": "/trɪp/",
+      "pos": "n.",
+      "meaning": "旅行;出行",
+      "example": "We went on a school trip to Xi'an.",
+      "exampleZh": "我们去西安参加了学校组织的旅行。",
+      "stage": "junior",
+      "theme": "travel"
+    },
+    {
+      "word": "ticket",
+      "phonetic": "/ˈtɪkɪt/",
+      "pos": "n.",
+      "meaning": "票",
+      "example": "How much is the ticket?",
+      "exampleZh": "票多少钱?",
+      "stage": "junior",
+      "theme": "travel"
+    },
+    {
+      "word": "airport",
+      "phonetic": "/ˈeəpɔːt/",
+      "pos": "n.",
+      "meaning": "机场",
+      "example": "We arrived at the airport at eight.",
+      "exampleZh": "我们八点到了机场。",
+      "stage": "junior",
+      "theme": "travel"
+    },
+    {
+      "word": "station",
+      "phonetic": "/ˈsteɪʃn/",
+      "pos": "n.",
+      "meaning": "车站",
+      "example": "The train station is near here.",
+      "exampleZh": "火车站就在附近。",
+      "stage": "junior",
+      "theme": "travel"
+    },
+    {
+      "word": "subway",
+      "phonetic": "/ˈsʌbweɪ/",
+      "pos": "n.",
+      "meaning": "地铁",
+      "example": "I take the subway to school.",
+      "exampleZh": "我坐地铁上学。",
+      "stage": "junior",
+      "theme": "travel"
+    },
+    {
+      "word": "hotel",
+      "phonetic": "/həʊˈtel/",
+      "pos": "n.",
+      "meaning": "酒店;旅馆",
+      "example": "We stayed in a hotel near the sea.",
+      "exampleZh": "我们住在海边的一家酒店。",
+      "stage": "junior",
+      "theme": "travel"
+    },
+    {
+      "word": "map",
+      "phonetic": "/mæp/",
+      "pos": "n.",
+      "meaning": "地图",
+      "example": "Let's check the map first.",
+      "exampleZh": "我们先看看地图。",
+      "stage": "junior",
+      "theme": "travel"
+    },
+    {
+      "word": "visit",
+      "phonetic": "/ˈvɪzɪt/",
+      "pos": "v.&n.",
+      "meaning": "参观;拜访",
+      "example": "We visited the Great Wall last summer.",
+      "exampleZh": "去年夏天我们参观了长城。",
+      "stage": "junior",
+      "theme": "travel"
+    },
+    {
+      "word": "abroad",
+      "phonetic": "/əˈbrɔːd/",
+      "pos": "adv.",
+      "meaning": "在国外;到国外",
+      "example": "She wants to study abroad.",
+      "exampleZh": "她想出国留学。",
+      "stage": "junior",
+      "theme": "travel"
+    },
+    {
+      "word": "passport",
+      "phonetic": "/ˈpɑːspɔːt/",
+      "pos": "n.",
+      "meaning": "护照",
+      "example": "Don't forget your passport.",
+      "exampleZh": "别忘了你的护照。",
+      "stage": "junior",
+      "theme": "travel"
+    },
+    {
+      "word": "arrive",
+      "phonetic": "/əˈraɪv/",
+      "pos": "v.",
+      "meaning": "到达",
+      "example": "What time will the train arrive?",
+      "exampleZh": "火车几点到?",
+      "stage": "junior",
+      "theme": "travel"
+    },
+    {
+      "word": "leave",
+      "phonetic": "/liːv/",
+      "pos": "v.",
+      "meaning": "离开;留下",
+      "example": "The bus leaves at seven.",
+      "exampleZh": "公交车七点出发。",
+      "stage": "junior",
+      "theme": "travel"
+    },
+    {
+      "word": "health",
+      "phonetic": "/helθ/",
+      "pos": "n.",
+      "meaning": "健康",
+      "example": "Exercise is good for your health.",
+      "exampleZh": "锻炼对健康有好处。",
+      "stage": "junior",
+      "theme": "health"
+    },
+    {
+      "word": "healthy",
+      "phonetic": "/ˈhelθi/",
+      "pos": "adj.",
+      "meaning": "健康的",
+      "example": "Eat more vegetables to stay healthy.",
+      "exampleZh": "多吃蔬菜保持健康。",
+      "stage": "junior",
+      "theme": "health"
+    },
+    {
+      "word": "exercise",
+      "phonetic": "/ˈeksəsaɪz/",
+      "pos": "n.&v.",
+      "meaning": "锻炼;练习",
+      "example": "I exercise for an hour every day.",
+      "exampleZh": "我每天锻炼一小时。",
+      "stage": "junior",
+      "theme": "health"
+    },
+    {
+      "word": "fever",
+      "phonetic": "/ˈfiːvə/",
+      "pos": "n.",
+      "meaning": "发烧",
+      "example": "I have a fever today.",
+      "exampleZh": "我今天发烧了。",
+      "stage": "junior",
+      "theme": "health"
+    },
+    {
+      "word": "headache",
+      "phonetic": "/ˈhedeɪk/",
+      "pos": "n.",
+      "meaning": "头痛",
+      "example": "I have a headache.",
+      "exampleZh": "我头疼。",
+      "stage": "junior",
+      "theme": "health"
+    },
+    {
+      "word": "medicine",
+      "phonetic": "/ˈmedsn/",
+      "pos": "n.",
+      "meaning": "药;医学",
+      "example": "Take this medicine three times a day.",
+      "exampleZh": "这个药一天吃三次。",
+      "stage": "junior",
+      "theme": "health"
+    },
+    {
+      "word": "hospital",
+      "phonetic": "/ˈhɒspɪtl/",
+      "pos": "n.",
+      "meaning": "医院",
+      "example": "My uncle works in a hospital.",
+      "exampleZh": "我叔叔在医院工作。",
+      "stage": "junior",
+      "theme": "health"
+    },
+    {
+      "word": "rest",
+      "phonetic": "/rest/",
+      "pos": "n.&v.",
+      "meaning": "休息",
+      "example": "You should have a good rest.",
+      "exampleZh": "你应该好好休息。",
+      "stage": "junior",
+      "theme": "health"
+    },
+    {
+      "word": "habit",
+      "phonetic": "/ˈhæbɪt/",
+      "pos": "n.",
+      "meaning": "习惯",
+      "example": "Getting up early is a good habit.",
+      "exampleZh": "早起是个好习惯。",
+      "stage": "junior",
+      "theme": "health"
+    },
+    {
+      "word": "diet",
+      "phonetic": "/ˈdaɪət/",
+      "pos": "n.",
+      "meaning": "饮食",
+      "example": "A balanced diet is important.",
+      "exampleZh": "均衡的饮食很重要。",
+      "stage": "junior",
+      "theme": "health"
+    },
+    {
+      "word": "ill",
+      "phonetic": "/ɪl/",
+      "pos": "adj.",
+      "meaning": "生病的",
+      "example": "She is ill in bed.",
+      "exampleZh": "她生病卧床了。",
+      "stage": "junior",
+      "theme": "health"
+    },
+    {
+      "word": "cough",
+      "phonetic": "/kɒf/",
+      "pos": "n.&v.",
+      "meaning": "咳嗽",
+      "example": "He has a bad cough.",
+      "exampleZh": "他咳得很厉害。",
+      "stage": "junior",
+      "theme": "health"
+    },
+    {
+      "word": "stress",
+      "phonetic": "/stres/",
+      "pos": "n.",
+      "meaning": "压力",
+      "example": "Exams can cause a lot of stress.",
+      "exampleZh": "考试会带来很大压力。",
+      "stage": "junior",
+      "theme": "health"
+    },
+    {
+      "word": "excited",
+      "phonetic": "/ɪkˈsaɪtɪd/",
+      "pos": "adj.",
+      "meaning": "兴奋的;激动的",
+      "example": "I'm excited about the trip.",
+      "exampleZh": "我对这次旅行很兴奋。",
+      "stage": "junior",
+      "theme": "feeling"
+    },
+    {
+      "word": "nervous",
+      "phonetic": "/ˈnɜːvəs/",
+      "pos": "adj.",
+      "meaning": "紧张的",
+      "example": "I was nervous before the exam.",
+      "exampleZh": "考试前我很紧张。",
+      "stage": "junior",
+      "theme": "feeling"
+    },
+    {
+      "word": "worried",
+      "phonetic": "/ˈwʌrid/",
+      "pos": "adj.",
+      "meaning": "担心的",
+      "example": "My mom is worried about my health.",
+      "exampleZh": "妈妈担心我的健康。",
+      "stage": "junior",
+      "theme": "feeling"
+    },
+    {
+      "word": "angry",
+      "phonetic": "/ˈæŋɡri/",
+      "pos": "adj.",
+      "meaning": "生气的",
+      "example": "Why are you angry?",
+      "exampleZh": "你为什么生气?",
+      "stage": "junior",
+      "theme": "feeling"
+    },
+    {
+      "word": "surprised",
+      "phonetic": "/səˈpraɪzd/",
+      "pos": "adj.",
+      "meaning": "惊讶的",
+      "example": "I was surprised to see him there.",
+      "exampleZh": "在那儿见到他我很惊讶。",
+      "stage": "junior",
+      "theme": "feeling"
+    },
+    {
+      "word": "proud",
+      "phonetic": "/praʊd/",
+      "pos": "adj.",
+      "meaning": "自豪的",
+      "example": "My parents are proud of me.",
+      "exampleZh": "我爸妈为我感到骄傲。",
+      "stage": "junior",
+      "theme": "feeling"
+    },
+    {
+      "word": "afraid",
+      "phonetic": "/əˈfreɪd/",
+      "pos": "adj.",
+      "meaning": "害怕的",
+      "example": "I'm afraid of big dogs.",
+      "exampleZh": "我害怕大狗。",
+      "stage": "junior",
+      "theme": "feeling"
+    },
+    {
+      "word": "lonely",
+      "phonetic": "/ˈləʊnli/",
+      "pos": "adj.",
+      "meaning": "孤独的",
+      "example": "He felt lonely in the new city.",
+      "exampleZh": "在新城市里他感到孤独。",
+      "stage": "junior",
+      "theme": "feeling"
+    },
+    {
+      "word": "bored",
+      "phonetic": "/bɔːd/",
+      "pos": "adj.",
+      "meaning": "无聊的;厌烦的",
+      "example": "I'm bored at home.",
+      "exampleZh": "我在家待得很无聊。",
+      "stage": "junior",
+      "theme": "feeling"
+    },
+    {
+      "word": "relaxed",
+      "phonetic": "/rɪˈlækst/",
+      "pos": "adj.",
+      "meaning": "放松的",
+      "example": "I feel relaxed when I listen to music.",
+      "exampleZh": "听音乐时我感到放松。",
+      "stage": "junior",
+      "theme": "feeling"
+    },
+    {
+      "word": "confident",
+      "phonetic": "/ˈkɒnfɪdənt/",
+      "pos": "adj.",
+      "meaning": "自信的",
+      "example": "Be confident in yourself.",
+      "exampleZh": "对自己要有信心。",
+      "stage": "junior",
+      "theme": "feeling"
+    },
+    {
+      "word": "glad",
+      "phonetic": "/ɡlæd/",
+      "pos": "adj.",
+      "meaning": "高兴的",
+      "example": "I'm glad to hear that.",
+      "exampleZh": "听到这个消息我很高兴。",
+      "stage": "junior",
+      "theme": "feeling"
+    },
+    {
+      "word": "tired",
+      "phonetic": "/ˈtaɪəd/",
+      "pos": "adj.",
+      "meaning": "累的;疲倦的",
+      "example": "I'm tired after the long walk.",
+      "exampleZh": "走了很久我很累。",
+      "stage": "junior",
+      "theme": "feeling"
+    },
+    {
+      "word": "usually",
+      "phonetic": "/ˈjuːʒuəli/",
+      "pos": "adv.",
+      "meaning": "通常",
+      "example": "I usually walk to school.",
+      "exampleZh": "我通常走路上学。",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "always",
+      "phonetic": "/ˈɔːlweɪz/",
+      "pos": "adv.",
+      "meaning": "总是",
+      "example": "She always helps others.",
+      "exampleZh": "她总是帮助别人。",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "often",
+      "phonetic": "/ˈɒfn/",
+      "pos": "adv.",
+      "meaning": "经常",
+      "example": "How often do you exercise?",
+      "exampleZh": "你多久锻炼一次?",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "never",
+      "phonetic": "/ˈnevə/",
+      "pos": "adv.",
+      "meaning": "从不",
+      "example": "I never eat junk food.",
+      "exampleZh": "我从不吃垃圾食品。",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "clean",
+      "phonetic": "/kliːn/",
+      "pos": "v.&adj.",
+      "meaning": "打扫;干净的",
+      "example": "Let's clean the classroom.",
+      "exampleZh": "我们来打扫教室吧。",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "housework",
+      "phonetic": "/ˈhaʊswɜːk/",
+      "pos": "n.",
+      "meaning": "家务",
+      "example": "I help my parents with housework.",
+      "exampleZh": "我帮爸妈做家务。",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "cook",
+      "phonetic": "/kʊk/",
+      "pos": "v.&n.",
+      "meaning": "做饭;厨师",
+      "example": "My dad cooks very well.",
+      "exampleZh": "我爸爸做饭很好吃。",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "shopping",
+      "phonetic": "/ˈʃɒpɪŋ/",
+      "pos": "n.",
+      "meaning": "购物",
+      "example": "Let's go shopping on Sunday.",
+      "exampleZh": "我们星期天去购物吧。",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "pay",
+      "phonetic": "/peɪ/",
+      "pos": "v.",
+      "meaning": "付钱",
+      "example": "I'll pay for the drinks.",
+      "exampleZh": "饮料我来付钱。",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "cheap",
+      "phonetic": "/tʃiːp/",
+      "pos": "adj.",
+      "meaning": "便宜的",
+      "example": "This T-shirt is cheap.",
+      "exampleZh": "这件T恤很便宜。",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "expensive",
+      "phonetic": "/ɪkˈspensɪv/",
+      "pos": "adj.",
+      "meaning": "昂贵的",
+      "example": "The phone is too expensive.",
+      "exampleZh": "这部手机太贵了。",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "invite",
+      "phonetic": "/ɪnˈvaɪt/",
+      "pos": "v.",
+      "meaning": "邀请",
+      "example": "Thanks for inviting me to your party.",
+      "exampleZh": "谢谢你邀请我参加你的聚会。",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "decide",
+      "phonetic": "/dɪˈsaɪd/",
+      "pos": "v.",
+      "meaning": "决定",
+      "example": "I decided to learn swimming.",
+      "exampleZh": "我决定学游泳。",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "choose",
+      "phonetic": "/tʃuːz/",
+      "pos": "v.",
+      "meaning": "选择",
+      "example": "You can choose any book you like.",
+      "exampleZh": "你可以挑任何一本你喜欢的书。",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "prepare",
+      "phonetic": "/prɪˈpeə/",
+      "pos": "v.",
+      "meaning": "准备",
+      "example": "Mom is preparing dinner.",
+      "exampleZh": "妈妈在准备晚饭。",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "turn off",
+      "phonetic": "/tɜːn ɒf/",
+      "pos": "phr.",
+      "meaning": "关掉(电器等)",
+      "example": "Please turn off the lights.",
+      "exampleZh": "请把灯关掉。",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "look after",
+      "phonetic": "/lʊk ˈɑːftə/",
+      "pos": "phr.",
+      "meaning": "照顾",
+      "example": "Can you look after my cat?",
+      "exampleZh": "你能帮我照顾一下猫吗?",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "give up",
+      "phonetic": "/ɡɪv ʌp/",
+      "pos": "phr.",
+      "meaning": "放弃",
+      "example": "Never give up!",
+      "exampleZh": "永不放弃!",
+      "stage": "junior",
+      "theme": "daily"
+    },
+    {
+      "word": "weekend",
+      "phonetic": "/ˌwiːkˈend/",
+      "pos": "n.",
+      "meaning": "周末",
+      "example": "What did you do last weekend?",
+      "exampleZh": "你上周末做了什么?",
+      "stage": "junior",
+      "theme": "time"
+    },
+    {
+      "word": "minute",
+      "phonetic": "/ˈmɪnɪt/",
+      "pos": "n.",
+      "meaning": "分钟",
+      "example": "Wait a minute, please.",
+      "exampleZh": "请稍等一下。",
+      "stage": "junior",
+      "theme": "time"
+    },
+    {
+      "word": "hour",
+      "phonetic": "/ˈaʊə/",
+      "pos": "n.",
+      "meaning": "小时",
+      "example": "I sleep eight hours a day.",
+      "exampleZh": "我每天睡八个小时。",
+      "stage": "junior",
+      "theme": "time"
+    },
+    {
+      "word": "early",
+      "phonetic": "/ˈɜːli/",
+      "pos": "adj.&adv.",
+      "meaning": "早的;早地",
+      "example": "I get up early every day.",
+      "exampleZh": "我每天起得很早。",
+      "stage": "junior",
+      "theme": "time"
+    },
+    {
+      "word": "late",
+      "phonetic": "/leɪt/",
+      "pos": "adj.&adv.",
+      "meaning": "迟的;晚地",
+      "example": "Don't be late for school.",
+      "exampleZh": "上学别迟到。",
+      "stage": "junior",
+      "theme": "time"
+    },
+    {
+      "word": "future",
+      "phonetic": "/ˈfjuːtʃə/",
+      "pos": "n.",
+      "meaning": "将来;未来",
+      "example": "What do you want to be in the future?",
+      "exampleZh": "你将来想做什么?",
+      "stage": "junior",
+      "theme": "time"
+    },
+    {
+      "word": "ago",
+      "phonetic": "/əˈɡəʊ/",
+      "pos": "adv.",
+      "meaning": "以前",
+      "example": "I met him two years ago.",
+      "exampleZh": "我两年前认识了他。",
+      "stage": "junior",
+      "theme": "time"
+    },
+    {
+      "word": "city",
+      "phonetic": "/ˈsɪti/",
+      "pos": "n.",
+      "meaning": "城市",
+      "example": "Beijing is a big city.",
+      "exampleZh": "北京是个大城市。",
+      "stage": "junior",
+      "theme": "place"
+    },
+    {
+      "word": "village",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "pos": "n.",
+      "meaning": "村庄",
+      "example": "My grandparents live in a small village.",
+      "exampleZh": "我爷爷奶奶住在一个小村子里。",
+      "stage": "junior",
+      "theme": "place"
+    },
+    {
+      "word": "museum",
+      "phonetic": "/mjuˈziːəm/",
+      "pos": "n.",
+      "meaning": "博物馆",
+      "example": "We visited the science museum.",
+      "exampleZh": "我们参观了科技馆。",
+      "stage": "junior",
+      "theme": "place"
+    },
+    {
+      "word": "restaurant",
+      "phonetic": "/ˈrestrɒnt/",
+      "pos": "n.",
+      "meaning": "餐馆",
+      "example": "Let's eat at that restaurant.",
+      "exampleZh": "我们去那家餐馆吃吧。",
+      "stage": "junior",
+      "theme": "place"
+    },
+    {
+      "word": "street",
+      "phonetic": "/striːt/",
+      "pos": "n.",
+      "meaning": "街道",
+      "example": "Walk along the street and turn left.",
+      "exampleZh": "沿着这条街走,然后左转。",
+      "stage": "junior",
+      "theme": "place"
+    },
+    {
+      "word": "supermarket",
+      "phonetic": "/ˈsuːpəmɑːkɪt/",
+      "pos": "n.",
+      "meaning": "超市",
+      "example": "I buy fruit at the supermarket.",
+      "exampleZh": "我在超市买水果。",
+      "stage": "junior",
+      "theme": "place"
+    },
+    {
+      "word": "cinema",
+      "phonetic": "/ˈsɪnəmə/",
+      "pos": "n.",
+      "meaning": "电影院",
+      "example": "Let's meet at the cinema.",
+      "exampleZh": "我们在电影院见吧。",
+      "stage": "junior",
+      "theme": "place"
+    },
+    {
+      "word": "country",
+      "phonetic": "/ˈkʌntri/",
+      "pos": "n.",
+      "meaning": "国家;乡村",
+      "example": "China is a big country.",
+      "exampleZh": "中国是个大国。",
+      "stage": "junior",
+      "theme": "place"
+    },
+    {
+      "word": "vegetable",
+      "phonetic": "/ˈvedʒtəbl/",
+      "pos": "n.",
+      "meaning": "蔬菜",
+      "example": "Eat more vegetables.",
+      "exampleZh": "多吃蔬菜。",
+      "stage": "junior",
+      "theme": "food"
+    },
+    {
+      "word": "delicious",
+      "phonetic": "/dɪˈlɪʃəs/",
+      "pos": "adj.",
+      "meaning": "美味的",
+      "example": "The dumplings are delicious.",
+      "exampleZh": "饺子很好吃。",
+      "stage": "junior",
+      "theme": "food"
+    },
+    {
+      "word": "hungry",
+      "phonetic": "/ˈhʌŋɡri/",
+      "pos": "adj.",
+      "meaning": "饿的",
+      "example": "I'm hungry. Let's eat.",
+      "exampleZh": "我饿了,吃饭吧。",
+      "stage": "junior",
+      "theme": "food"
+    },
+    {
+      "word": "dumpling",
+      "phonetic": "/ˈdʌmplɪŋ/",
+      "pos": "n.",
+      "meaning": "饺子",
+      "example": "We eat dumplings at the Spring Festival.",
+      "exampleZh": "我们春节吃饺子。",
+      "stage": "junior",
+      "theme": "food"
+    },
+    {
+      "word": "meal",
+      "phonetic": "/miːl/",
+      "pos": "n.",
+      "meaning": "一餐;饭",
+      "example": "Breakfast is the most important meal of the day.",
+      "exampleZh": "早餐是一天中最重要的一顿饭。",
+      "stage": "junior",
+      "theme": "food"
+    },
+    {
+      "word": "sugar",
+      "phonetic": "/ˈʃʊɡə/",
+      "pos": "n.",
+      "meaning": "糖",
+      "example": "Don't put too much sugar in your milk.",
+      "exampleZh": "别往牛奶里放太多糖。",
+      "stage": "junior",
+      "theme": "food"
+    },
+    {
+      "word": "menu",
+      "phonetic": "/ˈmenjuː/",
+      "pos": "n.",
+      "meaning": "菜单",
+      "example": "Can I see the menu, please?",
+      "exampleZh": "能给我看看菜单吗?",
+      "stage": "junior",
+      "theme": "food"
+    },
+    {
+      "word": "mountain",
+      "phonetic": "/ˈmaʊntən/",
+      "pos": "n.",
+      "meaning": "山",
+      "example": "We climbed the mountain last Sunday.",
+      "exampleZh": "上周日我们去爬山了。",
+      "stage": "junior",
+      "theme": "nature"
+    },
+    {
+      "word": "river",
+      "phonetic": "/ˈrɪvə/",
+      "pos": "n.",
+      "meaning": "河",
+      "example": "The Yangtze River is very long.",
+      "exampleZh": "长江很长。",
+      "stage": "junior",
+      "theme": "nature"
+    },
+    {
+      "word": "ocean",
+      "phonetic": "/ˈəʊʃn/",
+      "pos": "n.",
+      "meaning": "海洋",
+      "example": "Whales live in the ocean.",
+      "exampleZh": "鲸生活在海洋里。",
+      "stage": "junior",
+      "theme": "nature"
+    },
+    {
+      "word": "forest",
+      "phonetic": "/ˈfɒrɪst/",
+      "pos": "n.",
+      "meaning": "森林",
+      "example": "Many animals live in the forest.",
+      "exampleZh": "很多动物生活在森林里。",
+      "stage": "junior",
+      "theme": "nature"
+    },
+    {
+      "word": "plant",
+      "phonetic": "/plɑːnt/",
+      "pos": "n.&v.",
+      "meaning": "植物;种植",
+      "example": "We plant trees in spring.",
+      "exampleZh": "我们春天种树。",
+      "stage": "junior",
+      "theme": "nature"
+    },
+    {
+      "word": "earth",
+      "phonetic": "/ɜːθ/",
+      "pos": "n.",
+      "meaning": "地球;土地",
+      "example": "The earth goes around the sun.",
+      "exampleZh": "地球绕着太阳转。",
+      "stage": "junior",
+      "theme": "nature"
+    },
+    {
+      "word": "job",
+      "phonetic": "/dʒɒb/",
+      "pos": "n.",
+      "meaning": "工作",
+      "example": "My dream job is to be a doctor.",
+      "exampleZh": "我的理想工作是当医生。",
+      "stage": "junior",
+      "theme": "work"
+    },
+    {
+      "word": "engineer",
+      "phonetic": "/ˌendʒɪˈnɪə/",
+      "pos": "n.",
+      "meaning": "工程师",
+      "example": "He wants to be an engineer.",
+      "exampleZh": "他想当工程师。",
+      "stage": "junior",
+      "theme": "work"
+    },
+    {
+      "word": "scientist",
+      "phonetic": "/ˈsaɪəntɪst/",
+      "pos": "n.",
+      "meaning": "科学家",
+      "example": "I want to be a scientist.",
+      "exampleZh": "我想当科学家。",
+      "stage": "junior",
+      "theme": "work"
+    },
+    {
+      "word": "volunteer",
+      "phonetic": "/ˌvɒlənˈtɪə/",
+      "pos": "n.&v.",
+      "meaning": "志愿者;自愿做",
+      "example": "He volunteers at the library on weekends.",
+      "exampleZh": "他周末在图书馆做志愿者。",
+      "stage": "junior",
+      "theme": "society"
+    },
+    {
+      "word": "polite",
+      "phonetic": "/pəˈlaɪt/",
+      "pos": "adj.",
+      "meaning": "有礼貌的",
+      "example": "It's polite to say thank you.",
+      "exampleZh": "说谢谢是有礼貌的。",
+      "stage": "junior",
+      "theme": "society"
+    },
+    {
+      "word": "festival",
+      "phonetic": "/ˈfestɪvl/",
+      "pos": "n.",
+      "meaning": "节日",
+      "example": "The Spring Festival is the most important festival in China.",
+      "exampleZh": "春节是中国最重要的节日。",
+      "stage": "junior",
+      "theme": "culture"
+    },
+    {
+      "word": "internet",
+      "phonetic": "/ˈɪntənet/",
+      "pos": "n.",
+      "meaning": "互联网",
+      "example": "I use the internet to look up words.",
+      "exampleZh": "我用网络查单词。",
+      "stage": "junior",
+      "theme": "technology"
+    },
+    {
+      "word": "message",
+      "phonetic": "/ˈmesɪdʒ/",
+      "pos": "n.",
+      "meaning": "消息;信息",
+      "example": "I'll send you a message later.",
+      "exampleZh": "我待会儿给你发消息。",
+      "stage": "junior",
+      "theme": "technology"
+    },
+    {
+      "word": "parent",
+      "phonetic": "/ˈpeərənt/",
+      "pos": "n.",
+      "meaning": "父亲或母亲",
+      "example": "My parents work in Shanghai.",
+      "exampleZh": "我爸妈在上海工作。",
+      "stage": "junior",
+      "theme": "family"
+    },
+    {
+      "word": "cousin",
+      "phonetic": "/ˈkʌzn/",
+      "pos": "n.",
+      "meaning": "堂(表)兄弟姐妹",
+      "example": "My cousin is coming to visit us.",
+      "exampleZh": "我表哥要来看我们。",
+      "stage": "junior",
+      "theme": "family"
+    },
+    {
+      "word": "environment",
+      "phonetic": "/ɪnˈvaɪrənmənt/",
+      "pos": "n.",
+      "meaning": "环境",
+      "example": "We should protect the environment.",
+      "exampleZh": "我们应该保护环境。",
+      "stage": "senior",
+      "theme": "nature"
+    },
+    {
+      "word": "protect",
+      "phonetic": "/prəˈtekt/",
+      "pos": "v.",
+      "meaning": "保护",
+      "example": "We must protect wild animals.",
+      "exampleZh": "我们必须保护野生动物。",
+      "stage": "senior",
+      "theme": "nature"
+    },
+    {
+      "word": "pollution",
+      "phonetic": "/pəˈluːʃn/",
+      "pos": "n.",
+      "meaning": "污染",
+      "example": "Air pollution is a serious problem.",
+      "exampleZh": "空气污染是个严重的问题。",
+      "stage": "senior",
+      "theme": "nature"
+    },
+    {
+      "word": "resource",
+      "phonetic": "/rɪˈsɔːs/",
+      "pos": "n.",
+      "meaning": "资源",
+      "example": "Water is a precious resource.",
+      "exampleZh": "水是宝贵的资源。",
+      "stage": "senior",
+      "theme": "nature"
+    },
+    {
+      "word": "climate",
+      "phonetic": "/ˈklaɪmət/",
+      "pos": "n.",
+      "meaning": "气候",
+      "example": "Climate change affects everyone.",
+      "exampleZh": "气候变化影响每一个人。",
+      "stage": "senior",
+      "theme": "nature"
+    },
+    {
+      "word": "species",
+      "phonetic": "/ˈspiːʃiːz/",
+      "pos": "n.",
+      "meaning": "物种",
+      "example": "Many species are in danger.",
+      "exampleZh": "许多物种濒临灭绝。",
+      "stage": "senior",
+      "theme": "nature"
+    },
+    {
+      "word": "wildlife",
+      "phonetic": "/ˈwaɪldlaɪf/",
+      "pos": "n.",
+      "meaning": "野生动物",
+      "example": "The reserve protects local wildlife.",
+      "exampleZh": "这个保护区保护当地的野生动物。",
+      "stage": "senior",
+      "theme": "nature"
+    },
+    {
+      "word": "recycle",
+      "phonetic": "/ˌriːˈsaɪkl/",
+      "pos": "v.",
+      "meaning": "回收利用",
+      "example": "We recycle paper and plastic bottles.",
+      "exampleZh": "我们回收纸和塑料瓶。",
+      "stage": "senior",
+      "theme": "nature"
+    },
+    {
+      "word": "waste",
+      "phonetic": "/weɪst/",
+      "pos": "v.&n.",
+      "meaning": "浪费;废物",
+      "example": "Don't waste food.",
+      "exampleZh": "不要浪费食物。",
+      "stage": "senior",
+      "theme": "nature"
+    },
+    {
+      "word": "disaster",
+      "phonetic": "/dɪˈzɑːstə/",
+      "pos": "n.",
+      "meaning": "灾难",
+      "example": "The flood was a terrible disaster.",
+      "exampleZh": "这场洪水是一场可怕的灾难。",
+      "stage": "senior",
+      "theme": "nature"
+    },
+    {
+      "word": "earthquake",
+      "phonetic": "/ˈɜːθkweɪk/",
+      "pos": "n.",
+      "meaning": "地震",
+      "example": "Everyone helped after the earthquake.",
+      "exampleZh": "地震后大家都伸出了援手。",
+      "stage": "senior",
+      "theme": "nature"
+    },
+    {
+      "word": "energy",
+      "phonetic": "/ˈenədʒi/",
+      "pos": "n.",
+      "meaning": "能源;精力",
+      "example": "Solar energy is clean.",
+      "exampleZh": "太阳能是清洁能源。",
+      "stage": "senior",
+      "theme": "nature"
+    },
+    {
+      "word": "temperature",
+      "phonetic": "/ˈtemprətʃə/",
+      "pos": "n.",
+      "meaning": "温度;体温",
+      "example": "The temperature dropped suddenly.",
+      "exampleZh": "气温突然下降了。",
+      "stage": "senior",
+      "theme": "nature"
+    },
+    {
+      "word": "extinct",
+      "phonetic": "/ɪkˈstɪŋkt/",
+      "pos": "adj.",
+      "meaning": "灭绝的",
+      "example": "Dinosaurs became extinct long ago.",
+      "exampleZh": "恐龙很久以前就灭绝了。",
+      "stage": "senior",
+      "theme": "nature"
+    },
+    {
+      "word": "global",
+      "phonetic": "/ˈɡləʊbl/",
+      "pos": "adj.",
+      "meaning": "全球的",
+      "example": "Global warming is a big problem.",
+      "exampleZh": "全球变暖是个大问题。",
+      "stage": "senior",
+      "theme": "nature"
+    },
+    {
+      "word": "technology",
+      "phonetic": "/tekˈnɒlədʒi/",
+      "pos": "n.",
+      "meaning": "技术;科技",
+      "example": "Technology has changed our lives.",
+      "exampleZh": "科技改变了我们的生活。",
+      "stage": "senior",
+      "theme": "technology"
+    },
+    {
+      "word": "invent",
+      "phonetic": "/ɪnˈvent/",
+      "pos": "v.",
+      "meaning": "发明",
+      "example": "Who invented paper?",
+      "exampleZh": "谁发明了纸?",
+      "stage": "senior",
+      "theme": "technology"
+    },
+    {
+      "word": "digital",
+      "phonetic": "/ˈdɪdʒɪtl/",
+      "pos": "adj.",
+      "meaning": "数字的",
+      "example": "We live in a digital age.",
+      "exampleZh": "我们生活在数字时代。",
+      "stage": "senior",
+      "theme": "technology"
+    },
+    {
+      "word": "device",
+      "phonetic": "/dɪˈvaɪs/",
+      "pos": "n.",
+      "meaning": "设备;装置",
+      "example": "Smartphones are useful devices.",
+      "exampleZh": "智能手机是很有用的设备。",
+      "stage": "senior",
+      "theme": "technology"
+    },
+    {
+      "word": "download",
+      "phonetic": "/ˌdaʊnˈləʊd/",
+      "pos": "v.",
+      "meaning": "下载",
+      "example": "You can download the app for free.",
+      "exampleZh": "你可以免费下载这个应用。",
+      "stage": "senior",
+      "theme": "technology"
+    },
+    {
+      "word": "online",
+      "phonetic": "/ˌɒnˈlaɪn/",
+      "pos": "adj.&adv.",
+      "meaning": "在线的;在网上",
+      "example": "I take an online English class.",
+      "exampleZh": "我上一门网上英语课。",
+      "stage": "senior",
+      "theme": "technology"
+    },
+    {
+      "word": "information",
+      "phonetic": "/ˌɪnfəˈmeɪʃn/",
+      "pos": "n.",
+      "meaning": "信息",
+      "example": "You can find more information online.",
+      "exampleZh": "你可以在网上找到更多信息。",
+      "stage": "senior",
+      "theme": "technology"
+    },
+    {
+      "word": "robot",
+      "phonetic": "/ˈrəʊbɒt/",
+      "pos": "n.",
+      "meaning": "机器人",
+      "example": "Robots can do many jobs.",
+      "exampleZh": "机器人能做很多工作。",
+      "stage": "senior",
+      "theme": "technology"
+    },
+    {
+      "word": "experiment",
+      "phonetic": "/ɪkˈsperɪmənt/",
+      "pos": "n.",
+      "meaning": "实验",
+      "example": "We did an experiment in the lab.",
+      "exampleZh": "我们在实验室做了个实验。",
+      "stage": "senior",
+      "theme": "technology"
+    },
+    {
+      "word": "discover",
+      "phonetic": "/dɪˈskʌvə/",
+      "pos": "v.",
+      "meaning": "发现",
+      "example": "Scientists discovered a new planet.",
+      "exampleZh": "科学家发现了一颗新行星。",
+      "stage": "senior",
+      "theme": "technology"
+    },
+    {
+      "word": "scientific",
+      "phonetic": "/ˌsaɪənˈtɪfɪk/",
+      "pos": "adj.",
+      "meaning": "科学的",
+      "example": "We need a scientific way to solve it.",
+      "exampleZh": "我们需要用科学的方法解决它。",
+      "stage": "senior",
+      "theme": "technology"
+    },
+    {
+      "word": "culture",
+      "phonetic": "/ˈkʌltʃə/",
+      "pos": "n.",
+      "meaning": "文化",
+      "example": "Chinese culture has a long history.",
+      "exampleZh": "中国文化历史悠久。",
+      "stage": "senior",
+      "theme": "culture"
+    },
+    {
+      "word": "tradition",
+      "phonetic": "/trəˈdɪʃn/",
+      "pos": "n.",
+      "meaning": "传统",
+      "example": "Eating mooncakes is a Mid-Autumn tradition.",
+      "exampleZh": "吃月饼是中秋节的传统。",
+      "stage": "senior",
+      "theme": "culture"
+    },
+    {
+      "word": "custom",
+      "phonetic": "/ˈkʌstəm/",
+      "pos": "n.",
+      "meaning": "风俗;习惯",
+      "example": "Different countries have different customs.",
+      "exampleZh": "不同国家有不同的风俗。",
+      "stage": "senior",
+      "theme": "culture"
+    },
+    {
+      "word": "ancient",
+      "phonetic": "/ˈeɪnʃənt/",
+      "pos": "adj.",
+      "meaning": "古代的",
+      "example": "Xi'an is an ancient city.",
+      "exampleZh": "西安是一座古城。",
+      "stage": "senior",
+      "theme": "culture"
+    },
+    {
+      "word": "heritage",
+      "phonetic": "/ˈherɪtɪdʒ/",
+      "pos": "n.",
+      "meaning": "遗产",
+      "example": "The Great Wall is a world heritage site.",
+      "exampleZh": "长城是世界遗产。",
+      "stage": "senior",
+      "theme": "culture"
+    },
+    {
+      "word": "celebrate",
+      "phonetic": "/ˈselɪbreɪt/",
+      "pos": "v.",
+      "meaning": "庆祝",
+      "example": "We celebrate the Spring Festival with our family.",
+      "exampleZh": "我们和家人一起过春节。",
+      "stage": "senior",
+      "theme": "culture"
+    },
+    {
+      "word": "literature",
+      "phonetic": "/ˈlɪtrətʃə/",
+      "pos": "n.",
+      "meaning": "文学;文献",
+      "example": "I enjoy reading Chinese literature.",
+      "exampleZh": "我喜欢读中国文学作品。",
+      "stage": "senior",
+      "theme": "culture"
+    },
+    {
+      "word": "poem",
+      "phonetic": "/ˈpəʊɪm/",
+      "pos": "n.",
+      "meaning": "诗",
+      "example": "Li Bai wrote many famous poems.",
+      "exampleZh": "李白写了很多名诗。",
+      "stage": "senior",
+      "theme": "culture"
+    },
+    {
+      "word": "architecture",
+      "phonetic": "/ˈɑːkɪtektʃə/",
+      "pos": "n.",
+      "meaning": "建筑;建筑学",
+      "example": "I love the architecture of old Beijing.",
+      "exampleZh": "我喜欢老北京的建筑。",
+      "stage": "senior",
+      "theme": "culture"
+    },
+    {
+      "word": "symbol",
+      "phonetic": "/ˈsɪmbl/",
+      "pos": "n.",
+      "meaning": "象征;符号",
+      "example": "The panda is a symbol of China.",
+      "exampleZh": "熊猫是中国的象征。",
+      "stage": "senior",
+      "theme": "culture"
+    },
+    {
+      "word": "exhibition",
+      "phonetic": "/ˌeksɪˈbɪʃn/",
+      "pos": "n.",
+      "meaning": "展览",
+      "example": "We went to an art exhibition.",
+      "exampleZh": "我们去看了一个艺术展。",
+      "stage": "senior",
+      "theme": "culture"
+    },
+    {
+      "word": "society",
+      "phonetic": "/səˈsaɪəti/",
+      "pos": "n.",
+      "meaning": "社会",
+      "example": "Everyone plays a role in society.",
+      "exampleZh": "每个人在社会中都有自己的角色。",
+      "stage": "senior",
+      "theme": "society"
+    },
+    {
+      "word": "community",
+      "phonetic": "/kəˈmjuːnəti/",
+      "pos": "n.",
+      "meaning": "社区",
+      "example": "We clean the streets in our community.",
+      "exampleZh": "我们打扫社区的街道。",
+      "stage": "senior",
+      "theme": "society"
+    },
+    {
+      "word": "population",
+      "phonetic": "/ˌpɒpjuˈleɪʃn/",
+      "pos": "n.",
+      "meaning": "人口",
+      "example": "China has a large population.",
+      "exampleZh": "中国人口众多。",
+      "stage": "senior",
+      "theme": "society"
+    },
+    {
+      "word": "government",
+      "phonetic": "/ˈɡʌvənmənt/",
+      "pos": "n.",
+      "meaning": "政府",
+      "example": "The government built a new hospital.",
+      "exampleZh": "政府新建了一所医院。",
+      "stage": "senior",
+      "theme": "society"
+    },
+    {
+      "word": "equal",
+      "phonetic": "/ˈiːkwəl/",
+      "pos": "adj.",
+      "meaning": "平等的;相等的",
+      "example": "All people are equal.",
+      "exampleZh": "人人平等。",
+      "stage": "senior",
+      "theme": "society"
+    },
+    {
+      "word": "responsibility",
+      "phonetic": "/rɪˌspɒnsəˈbɪləti/",
+      "pos": "n.",
+      "meaning": "责任",
+      "example": "Protecting the earth is our responsibility.",
+      "exampleZh": "保护地球是我们的责任。",
+      "stage": "senior",
+      "theme": "society"
+    },
+    {
+      "word": "charity",
+      "phonetic": "/ˈtʃærəti/",
+      "pos": "n.",
+      "meaning": "慈善;慈善机构",
+      "example": "They raised money for charity.",
+      "exampleZh": "他们为慈善事业筹款。",
+      "stage": "senior",
+      "theme": "society"
+    },
+    {
+      "word": "respect",
+      "phonetic": "/rɪˈspekt/",
+      "pos": "n.&v.",
+      "meaning": "尊重",
+      "example": "We should respect our teachers.",
+      "exampleZh": "我们应该尊敬老师。",
+      "stage": "senior",
+      "theme": "society"
+    },
+    {
+      "word": "citizen",
+      "phonetic": "/ˈsɪtɪzn/",
+      "pos": "n.",
+      "meaning": "公民;市民",
+      "example": "Every citizen should obey the law.",
+      "exampleZh": "每个公民都应该遵守法律。",
+      "stage": "senior",
+      "theme": "society"
+    },
+    {
+      "word": "poverty",
+      "phonetic": "/ˈpɒvəti/",
+      "pos": "n.",
+      "meaning": "贫困",
+      "example": "Education helps people out of poverty.",
+      "exampleZh": "教育帮助人们摆脱贫困。",
+      "stage": "senior",
+      "theme": "society"
+    },
+    {
+      "word": "generation",
+      "phonetic": "/ˌdʒenəˈreɪʃn/",
+      "pos": "n.",
+      "meaning": "一代人;产生",
+      "example": "The young generation grows up with the internet.",
+      "exampleZh": "年轻一代伴随着互联网长大。",
+      "stage": "senior",
+      "theme": "society"
+    },
+    {
+      "word": "public",
+      "phonetic": "/ˈpʌblɪk/",
+      "pos": "adj.&n.",
+      "meaning": "公共的;公众",
+      "example": "Don't smoke in public places.",
+      "exampleZh": "不要在公共场所吸烟。",
+      "stage": "senior",
+      "theme": "society"
+    },
+    {
+      "word": "organization",
+      "phonetic": "/ˌɔːɡənaɪˈzeɪʃn/",
+      "pos": "n.",
+      "meaning": "组织;机构",
+      "example": "He works for an international organization.",
+      "exampleZh": "他在一个国际组织工作。",
+      "stage": "senior",
+      "theme": "society"
+    },
+    {
+      "word": "contribute",
+      "phonetic": "/kənˈtrɪbjuːt/",
+      "pos": "v.",
+      "meaning": "贡献;捐献",
+      "example": "Everyone can contribute to a cleaner city.",
+      "exampleZh": "每个人都能为城市更干净出一份力。",
+      "stage": "senior",
+      "theme": "society"
+    },
+    {
+      "word": "communicate",
+      "phonetic": "/kəˈmjuːnɪkeɪt/",
+      "pos": "v.",
+      "meaning": "交流;沟通",
+      "example": "We communicate with friends online.",
+      "exampleZh": "我们在网上和朋友交流。",
+      "stage": "senior",
+      "theme": "society"
+    },
+    {
+      "word": "relationship",
+      "phonetic": "/rɪˈleɪʃnʃɪp/",
+      "pos": "n.",
+      "meaning": "关系",
+      "example": "I have a good relationship with my classmates.",
+      "exampleZh": "我和同学关系很好。",
+      "stage": "senior",
+      "theme": "society"
+    },
+    {
+      "word": "career",
+      "phonetic": "/kəˈrɪə/",
+      "pos": "n.",
+      "meaning": "职业;事业",
+      "example": "She wants a career in medicine.",
+      "exampleZh": "她想从事医学工作。",
+      "stage": "senior",
+      "theme": "work"
+    },
+    {
+      "word": "interview",
+      "phonetic": "/ˈɪntəvjuː/",
+      "pos": "n.&v.",
+      "meaning": "面试;采访",
+      "example": "My sister has a job interview tomorrow.",
+      "exampleZh": "我姐姐明天有个工作面试。",
+      "stage": "senior",
+      "theme": "work"
+    },
+    {
+      "word": "manager",
+      "phonetic": "/ˈmænɪdʒə/",
+      "pos": "n.",
+      "meaning": "经理",
+      "example": "He is the manager of a hotel.",
+      "exampleZh": "他是一家酒店的经理。",
+      "stage": "senior",
+      "theme": "work"
+    },
+    {
+      "word": "experience",
+      "phonetic": "/ɪkˈspɪəriəns/",
+      "pos": "n.&v.",
+      "meaning": "经验;经历",
+      "example": "Do you have any work experience?",
+      "exampleZh": "你有工作经验吗?",
+      "stage": "senior",
+      "theme": "work"
+    },
+    {
+      "word": "skill",
+      "phonetic": "/skɪl/",
+      "pos": "n.",
+      "meaning": "技能",
+      "example": "Communication is an important skill.",
+      "exampleZh": "沟通是一项重要的技能。",
+      "stage": "senior",
+      "theme": "work"
+    },
+    {
+      "word": "earn",
+      "phonetic": "/ɜːn/",
+      "pos": "v.",
+      "meaning": "挣得;赢得",
+      "example": "She earns money by teaching piano.",
+      "exampleZh": "她靠教钢琴挣钱。",
+      "stage": "senior",
+      "theme": "work"
+    },
+    {
+      "word": "succeed",
+      "phonetic": "/səkˈsiːd/",
+      "pos": "v.",
+      "meaning": "成功",
+      "example": "If you work hard, you will succeed.",
+      "exampleZh": "只要努力,你就会成功。",
+      "stage": "senior",
+      "theme": "work"
+    },
+    {
+      "word": "success",
+      "phonetic": "/səkˈses/",
+      "pos": "n.",
+      "meaning": "成功",
+      "example": "Hard work is the key to success.",
+      "exampleZh": "努力是成功的关键。",
+      "stage": "senior",
+      "theme": "work"
+    },
+    {
+      "word": "challenge",
+      "phonetic": "/ˈtʃælɪndʒ/",
+      "pos": "n.&v.",
+      "meaning": "挑战",
+      "example": "Learning a new language is a challenge.",
+      "exampleZh": "学一门新语言是个挑战。",
+      "stage": "senior",
+      "theme": "work"
+    },
+    {
+      "word": "goal",
+      "phonetic": "/ɡəʊl/",
+      "pos": "n.",
+      "meaning": "目标;进球",
+      "example": "My goal is to get into a good university.",
+      "exampleZh": "我的目标是考上一所好大学。",
+      "stage": "senior",
+      "theme": "work"
+    },
+    {
+      "word": "achieve",
+      "phonetic": "/əˈtʃiːv/",
+      "pos": "v.",
+      "meaning": "实现;达到",
+      "example": "Work hard and you will achieve your dream.",
+      "exampleZh": "努力学习,你就能实现梦想。",
+      "stage": "senior",
+      "theme": "work"
+    },
+    {
+      "word": "opportunity",
+      "phonetic": "/ˌɒpəˈtjuːnəti/",
+      "pos": "n.",
+      "meaning": "机会",
+      "example": "Don't miss this great opportunity.",
+      "exampleZh": "别错过这个好机会。",
+      "stage": "senior",
+      "theme": "work"
+    },
+    {
+      "word": "effort",
+      "phonetic": "/ˈefət/",
+      "pos": "n.",
+      "meaning": "努力",
+      "example": "Success takes a lot of effort.",
+      "exampleZh": "成功需要付出很多努力。",
+      "stage": "senior",
+      "theme": "work"
+    },
+    {
+      "word": "knowledge",
+      "phonetic": "/ˈnɒlɪdʒ/",
+      "pos": "n.",
+      "meaning": "知识",
+      "example": "Reading increases our knowledge.",
+      "exampleZh": "阅读增长我们的知识。",
+      "stage": "senior",
+      "theme": "study"
+    },
+    {
+      "word": "university",
+      "phonetic": "/ˌjuːnɪˈvɜːsəti/",
+      "pos": "n.",
+      "meaning": "大学",
+      "example": "My sister studies at Peking University.",
+      "exampleZh": "我姐姐在北京大学读书。",
+      "stage": "senior",
+      "theme": "study"
+    },
+    {
+      "word": "course",
+      "phonetic": "/kɔːs/",
+      "pos": "n.",
+      "meaning": "课程",
+      "example": "This course is very useful.",
+      "exampleZh": "这门课程很有用。",
+      "stage": "senior",
+      "theme": "study"
+    },
+    {
+      "word": "research",
+      "phonetic": "/rɪˈsɜːtʃ/",
+      "pos": "n.&v.",
+      "meaning": "研究",
+      "example": "He does research on rice.",
+      "exampleZh": "他从事水稻研究。",
+      "stage": "senior",
+      "theme": "study"
+    },
+    {
+      "word": "concentrate",
+      "phonetic": "/ˈkɒnsntreɪt/",
+      "pos": "v.",
+      "meaning": "集中(注意力)",
+      "example": "I can't concentrate when it's noisy.",
+      "exampleZh": "吵的时候我没法集中注意力。",
+      "stage": "senior",
+      "theme": "study"
+    },
+    {
+      "word": "revise",
+      "phonetic": "/rɪˈvaɪz/",
+      "pos": "v.",
+      "meaning": "复习;修改",
+      "example": "I need to revise for the exam.",
+      "exampleZh": "我需要为考试复习。",
+      "stage": "senior",
+      "theme": "study"
+    },
+    {
+      "word": "memory",
+      "phonetic": "/ˈmeməri/",
+      "pos": "n.",
+      "meaning": "记忆;记忆力",
+      "example": "She has a good memory.",
+      "exampleZh": "她记性很好。",
+      "stage": "senior",
+      "theme": "study"
+    },
+    {
+      "word": "method",
+      "phonetic": "/ˈmeθəd/",
+      "pos": "n.",
+      "meaning": "方法",
+      "example": "Find a good method of learning English.",
+      "exampleZh": "找到一个学英语的好方法。",
+      "stage": "senior",
+      "theme": "study"
+    },
+    {
+      "word": "progress",
+      "phonetic": "/ˈprəʊɡres/",
+      "pos": "n.",
+      "meaning": "进步;进展",
+      "example": "You've made great progress this term.",
+      "exampleZh": "这学期你进步很大。",
+      "stage": "senior",
+      "theme": "study"
+    },
+    {
+      "word": "vocabulary",
+      "phonetic": "/vəˈkæbjələri/",
+      "pos": "n.",
+      "meaning": "词汇;词汇量",
+      "example": "Reading helps build your vocabulary.",
+      "exampleZh": "阅读有助于扩大词汇量。",
+      "stage": "senior",
+      "theme": "study"
+    },
+    {
+      "word": "grammar",
+      "phonetic": "/ˈɡræmə/",
+      "pos": "n.",
+      "meaning": "语法",
+      "example": "English grammar is not that hard.",
+      "exampleZh": "英语语法没那么难。",
+      "stage": "senior",
+      "theme": "study"
+    },
+    {
+      "word": "essay",
+      "phonetic": "/ˈeseɪ/",
+      "pos": "n.",
+      "meaning": "文章;论文",
+      "example": "Write an essay about your hometown.",
+      "exampleZh": "写一篇关于你家乡的文章。",
+      "stage": "senior",
+      "theme": "study"
+    },
+    {
+      "word": "pronunciation",
+      "phonetic": "/prəˌnʌnsiˈeɪʃn/",
+      "pos": "n.",
+      "meaning": "发音",
+      "example": "Her pronunciation is very good.",
+      "exampleZh": "她的发音很好。",
+      "stage": "senior",
+      "theme": "study"
+    },
+    {
+      "word": "attitude",
+      "phonetic": "/ˈætɪtjuːd/",
+      "pos": "n.",
+      "meaning": "态度",
+      "example": "A positive attitude is important.",
+      "exampleZh": "积极的态度很重要。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "positive",
+      "phonetic": "/ˈpɒzətɪv/",
+      "pos": "adj.",
+      "meaning": "积极的;肯定的",
+      "example": "Try to stay positive.",
+      "exampleZh": "尽量保持积极。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "negative",
+      "phonetic": "/ˈneɡətɪv/",
+      "pos": "adj.",
+      "meaning": "消极的;否定的",
+      "example": "Don't let negative thoughts stop you.",
+      "exampleZh": "别让消极的想法阻挡你。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "advantage",
+      "phonetic": "/ədˈvɑːntɪdʒ/",
+      "pos": "n.",
+      "meaning": "优势;好处",
+      "example": "Living near school has many advantages.",
+      "exampleZh": "住得离学校近有很多好处。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "influence",
+      "phonetic": "/ˈɪnfluəns/",
+      "pos": "n.&v.",
+      "meaning": "影响",
+      "example": "My teacher had a great influence on me.",
+      "exampleZh": "我的老师对我影响很大。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "situation",
+      "phonetic": "/ˌsɪtʃuˈeɪʃn/",
+      "pos": "n.",
+      "meaning": "情况;形势",
+      "example": "Stay calm in a difficult situation.",
+      "exampleZh": "在困难的情况下要保持冷静。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "purpose",
+      "phonetic": "/ˈpɜːpəs/",
+      "pos": "n.",
+      "meaning": "目的",
+      "example": "What's the purpose of your visit?",
+      "exampleZh": "你此行的目的是什么?",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "condition",
+      "phonetic": "/kənˈdɪʃn/",
+      "pos": "n.",
+      "meaning": "条件;状况",
+      "example": "The car is in good condition.",
+      "exampleZh": "这辆车车况很好。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "quality",
+      "phonetic": "/ˈkwɒləti/",
+      "pos": "n.",
+      "meaning": "质量;品质",
+      "example": "Honesty is a good quality.",
+      "exampleZh": "诚实是一种好品质。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "value",
+      "phonetic": "/ˈvæljuː/",
+      "pos": "n.&v.",
+      "meaning": "价值;重视",
+      "example": "I value our friendship.",
+      "exampleZh": "我很珍惜我们的友谊。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "balance",
+      "phonetic": "/ˈbæləns/",
+      "pos": "n.&v.",
+      "meaning": "平衡",
+      "example": "Keep a balance between study and rest.",
+      "exampleZh": "在学习和休息之间保持平衡。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "independent",
+      "phonetic": "/ˌɪndɪˈpendənt/",
+      "pos": "adj.",
+      "meaning": "独立的",
+      "example": "Living at school makes me more independent.",
+      "exampleZh": "住校让我更独立了。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "effective",
+      "phonetic": "/ɪˈfektɪv/",
+      "pos": "adj.",
+      "meaning": "有效的",
+      "example": "This is an effective way to remember words.",
+      "exampleZh": "这是记单词的有效方法。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "necessary",
+      "phonetic": "/ˈnesəsəri/",
+      "pos": "adj.",
+      "meaning": "必要的",
+      "example": "Is it necessary to bring a dictionary?",
+      "exampleZh": "有必要带词典吗?",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "available",
+      "phonetic": "/əˈveɪləbl/",
+      "pos": "adj.",
+      "meaning": "可获得的;有空的",
+      "example": "The book is available in the library.",
+      "exampleZh": "图书馆里有这本书。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "determine",
+      "phonetic": "/dɪˈtɜːmɪn/",
+      "pos": "v.",
+      "meaning": "决定;确定",
+      "example": "Your attitude determines your success.",
+      "exampleZh": "你的态度决定你的成功。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "consider",
+      "phonetic": "/kənˈsɪdə/",
+      "pos": "v.",
+      "meaning": "考虑;认为",
+      "example": "Please consider my advice.",
+      "exampleZh": "请考虑一下我的建议。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "encourage",
+      "phonetic": "/ɪnˈkʌrɪdʒ/",
+      "pos": "v.",
+      "meaning": "鼓励",
+      "example": "My parents encourage me to read more.",
+      "exampleZh": "爸妈鼓励我多读书。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "suggest",
+      "phonetic": "/səˈdʒest/",
+      "pos": "v.",
+      "meaning": "建议;表明",
+      "example": "I suggest that we go by subway.",
+      "exampleZh": "我建议我们坐地铁去。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "ability",
+      "phonetic": "/əˈbɪləti/",
+      "pos": "n.",
+      "meaning": "能力",
+      "example": "She has the ability to solve hard problems.",
+      "exampleZh": "她有能力解决难题。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "especially",
+      "phonetic": "/ɪˈspeʃəli/",
+      "pos": "adv.",
+      "meaning": "尤其;特别",
+      "example": "I like fruit, especially apples.",
+      "exampleZh": "我喜欢水果,尤其是苹果。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "however",
+      "phonetic": "/haʊˈevə/",
+      "pos": "adv.",
+      "meaning": "然而",
+      "example": "It was raining. However, we still went out.",
+      "exampleZh": "下着雨,但我们还是出去了。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "therefore",
+      "phonetic": "/ˈðeəfɔː/",
+      "pos": "adv.",
+      "meaning": "因此",
+      "example": "He worked hard; therefore, he passed the exam.",
+      "exampleZh": "他很努力,因此通过了考试。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "instead",
+      "phonetic": "/ɪnˈsted/",
+      "pos": "adv.",
+      "meaning": "代替;反而",
+      "example": "Let's walk instead of taking a taxi.",
+      "exampleZh": "我们走路去吧,别打车了。",
+      "stage": "senior",
+      "theme": "abstract"
+    },
+    {
+      "word": "anxious",
+      "phonetic": "/ˈæŋkʃəs/",
+      "pos": "adj.",
+      "meaning": "焦虑的;渴望的",
+      "example": "She felt anxious about the exam results.",
+      "exampleZh": "她为考试成绩感到焦虑。",
+      "stage": "senior",
+      "theme": "feeling"
+    },
+    {
+      "word": "grateful",
+      "phonetic": "/ˈɡreɪtfl/",
+      "pos": "adj.",
+      "meaning": "感激的",
+      "example": "I'm grateful for your help.",
+      "exampleZh": "我很感激你的帮助。",
+      "stage": "senior",
+      "theme": "feeling"
+    },
+    {
+      "word": "disappointed",
+      "phonetic": "/ˌdɪsəˈpɔɪntɪd/",
+      "pos": "adj.",
+      "meaning": "失望的",
+      "example": "I was disappointed with my score.",
+      "exampleZh": "我对自己的分数很失望。",
+      "stage": "senior",
+      "theme": "feeling"
+    },
+    {
+      "word": "embarrassed",
+      "phonetic": "/ɪmˈbærəst/",
+      "pos": "adj.",
+      "meaning": "尴尬的",
+      "example": "I felt embarrassed when I forgot his name.",
+      "exampleZh": "忘了他的名字时我很尴尬。",
+      "stage": "senior",
+      "theme": "feeling"
+    },
+    {
+      "word": "frustrated",
+      "phonetic": "/frʌˈstreɪtɪd/",
+      "pos": "adj.",
+      "meaning": "沮丧的",
+      "example": "He felt frustrated after failing again.",
+      "exampleZh": "又一次失败后他很沮丧。",
+      "stage": "senior",
+      "theme": "feeling"
+    },
+    {
+      "word": "curious",
+      "phonetic": "/ˈkjʊəriəs/",
+      "pos": "adj.",
+      "meaning": "好奇的",
+      "example": "Children are curious about everything.",
+      "exampleZh": "孩子们对一切都很好奇。",
+      "stage": "senior",
+      "theme": "feeling"
+    },
+    {
+      "word": "calm",
+      "phonetic": "/kɑːm/",
+      "pos": "adj.&v.",
+      "meaning": "平静的;使平静",
+      "example": "Stay calm in an emergency.",
+      "exampleZh": "遇到紧急情况要保持冷静。",
+      "stage": "senior",
+      "theme": "feeling"
+    },
+    {
+      "word": "satisfied",
+      "phonetic": "/ˈsætɪsfaɪd/",
+      "pos": "adj.",
+      "meaning": "满意的",
+      "example": "Are you satisfied with the result?",
+      "exampleZh": "你对结果满意吗?",
+      "stage": "senior",
+      "theme": "feeling"
+    },
+    {
+      "word": "mental",
+      "phonetic": "/ˈmentl/",
+      "pos": "adj.",
+      "meaning": "心理的;精神的",
+      "example": "Mental health is as important as physical health.",
+      "exampleZh": "心理健康和身体健康一样重要。",
+      "stage": "senior",
+      "theme": "health"
+    },
+    {
+      "word": "physical",
+      "phonetic": "/ˈfɪzɪkl/",
+      "pos": "adj.",
+      "meaning": "身体的;物理的",
+      "example": "Physical exercise keeps us strong.",
+      "exampleZh": "体育锻炼让我们强壮。",
+      "stage": "senior",
+      "theme": "health"
+    },
+    {
+      "word": "disease",
+      "phonetic": "/dɪˈziːz/",
+      "pos": "n.",
+      "meaning": "疾病",
+      "example": "Smoking can cause heart disease.",
+      "exampleZh": "吸烟会导致心脏病。",
+      "stage": "senior",
+      "theme": "health"
+    },
+    {
+      "word": "recover",
+      "phonetic": "/rɪˈkʌvə/",
+      "pos": "v.",
+      "meaning": "恢复;康复",
+      "example": "He recovered quickly from the cold.",
+      "exampleZh": "他感冒很快就好了。",
+      "stage": "senior",
+      "theme": "health"
+    },
+    {
+      "word": "injury",
+      "phonetic": "/ˈɪndʒəri/",
+      "pos": "n.",
+      "meaning": "伤害;受伤",
+      "example": "He missed the game because of a knee injury.",
+      "exampleZh": "他因膝盖受伤错过了比赛。",
+      "stage": "senior",
+      "theme": "health"
+    },
+    {
+      "word": "pressure",
+      "phonetic": "/ˈpreʃə/",
+      "pos": "n.",
+      "meaning": "压力",
+      "example": "Senior three students are under a lot of pressure.",
+      "exampleZh": "高三学生压力很大。",
+      "stage": "senior",
+      "theme": "health"
+    },
+    {
+      "word": "destination",
+      "phonetic": "/ˌdestɪˈneɪʃn/",
+      "pos": "n.",
+      "meaning": "目的地",
+      "example": "Sanya is a popular holiday destination.",
+      "exampleZh": "三亚是热门的度假目的地。",
+      "stage": "senior",
+      "theme": "travel"
+    },
+    {
+      "word": "journey",
+      "phonetic": "/ˈdʒɜːni/",
+      "pos": "n.",
+      "meaning": "旅程",
+      "example": "The journey took ten hours.",
+      "exampleZh": "这段旅程花了十个小时。",
+      "stage": "senior",
+      "theme": "travel"
+    },
+    {
+      "word": "transport",
+      "phonetic": "/ˈtrænspɔːt/",
+      "pos": "n.",
+      "meaning": "交通;运输",
+      "example": "Public transport is convenient in Shanghai.",
+      "exampleZh": "上海的公共交通很方便。",
+      "stage": "senior",
+      "theme": "travel"
+    },
+    {
+      "word": "scenery",
+      "phonetic": "/ˈsiːnəri/",
+      "pos": "n.",
+      "meaning": "风景",
+      "example": "The scenery in Guilin is beautiful.",
+      "exampleZh": "桂林的风景很美。",
+      "stage": "senior",
+      "theme": "travel"
+    },
+    {
+      "word": "explore",
+      "phonetic": "/ɪkˈsplɔː/",
+      "pos": "v.",
+      "meaning": "探索;探究",
+      "example": "We explored the old town on foot.",
+      "exampleZh": "我们步行游览了古镇。",
+      "stage": "senior",
+      "theme": "travel"
+    },
+    {
+      "word": "innovation",
+      "phonetic": "/ˌɪnəˈveɪʃn/",
+      "pos": "n.",
+      "meaning": "创新;新发明",
+      "example": "Innovation drives economic growth.",
+      "exampleZh": "创新推动经济增长。",
+      "stage": "college",
+      "theme": "technology"
+    },
+    {
+      "word": "artificial",
+      "phonetic": "/ˌɑːtɪˈfɪʃl/",
+      "pos": "adj.",
+      "meaning": "人工的;人造的",
+      "example": "Artificial intelligence is changing education.",
+      "exampleZh": "人工智能正在改变教育。",
+      "stage": "college",
+      "theme": "technology"
+    },
+    {
+      "word": "intelligence",
+      "phonetic": "/ɪnˈtelɪdʒəns/",
+      "pos": "n.",
+      "meaning": "智力;智能",
+      "example": "Intelligence is not the only key to success.",
+      "exampleZh": "智力不是成功的唯一关键。",
+      "stage": "college",
+      "theme": "technology"
+    },
+    {
+      "word": "virtual",
+      "phonetic": "/ˈvɜːtʃuəl/",
+      "pos": "adj.",
+      "meaning": "虚拟的",
+      "example": "Students can visit the museum through virtual tours.",
+      "exampleZh": "学生可以通过虚拟游览参观博物馆。",
+      "stage": "college",
+      "theme": "technology"
+    },
+    {
+      "word": "data",
+      "phonetic": "/ˈdeɪtə/",
+      "pos": "n.",
+      "meaning": "数据",
+      "example": "We collected data from 500 students.",
+      "exampleZh": "我们收集了500名学生的数据。",
+      "stage": "college",
+      "theme": "technology"
+    },
+    {
+      "word": "platform",
+      "phonetic": "/ˈplætfɔːm/",
+      "pos": "n.",
+      "meaning": "平台;站台",
+      "example": "The platform offers free online courses.",
+      "exampleZh": "这个平台提供免费网课。",
+      "stage": "college",
+      "theme": "technology"
+    },
+    {
+      "word": "privacy",
+      "phonetic": "/ˈprɪvəsi/",
+      "pos": "n.",
+      "meaning": "隐私",
+      "example": "Apps should protect users' privacy.",
+      "exampleZh": "应用应该保护用户隐私。",
+      "stage": "college",
+      "theme": "technology"
+    },
+    {
+      "word": "access",
+      "phonetic": "/ˈækses/",
+      "pos": "n.&v.",
+      "meaning": "使用权;进入;访问",
+      "example": "All students have access to the library database.",
+      "exampleZh": "所有学生都可以使用图书馆数据库。",
+      "stage": "college",
+      "theme": "technology"
+    },
+    {
+      "word": "efficient",
+      "phonetic": "/ɪˈfɪʃnt/",
+      "pos": "adj.",
+      "meaning": "高效的",
+      "example": "Making a plan helps you be more efficient.",
+      "exampleZh": "做计划能让你更高效。",
+      "stage": "college",
+      "theme": "technology"
+    },
+    {
+      "word": "application",
+      "phonetic": "/ˌæplɪˈkeɪʃn/",
+      "pos": "n.",
+      "meaning": "申请;应用",
+      "example": "I sent my application to three companies.",
+      "exampleZh": "我向三家公司投了申请。",
+      "stage": "college",
+      "theme": "technology"
+    },
+    {
+      "word": "automatic",
+      "phonetic": "/ˌɔːtəˈmætɪk/",
+      "pos": "adj.",
+      "meaning": "自动的",
+      "example": "The door is automatic.",
+      "exampleZh": "这扇门是自动的。",
+      "stage": "college",
+      "theme": "technology"
+    },
+    {
+      "word": "sustainable",
+      "phonetic": "/səˈsteɪnəbl/",
+      "pos": "adj.",
+      "meaning": "可持续的",
+      "example": "We need sustainable ways to use energy.",
+      "exampleZh": "我们需要可持续的能源使用方式。",
+      "stage": "college",
+      "theme": "nature"
+    },
+    {
+      "word": "emission",
+      "phonetic": "/iˈmɪʃn/",
+      "pos": "n.",
+      "meaning": "排放;排放物",
+      "example": "Cities are trying to cut carbon emissions.",
+      "exampleZh": "各城市都在努力减少碳排放。",
+      "stage": "college",
+      "theme": "nature"
+    },
+    {
+      "word": "renewable",
+      "phonetic": "/rɪˈnjuːəbl/",
+      "pos": "adj.",
+      "meaning": "可再生的",
+      "example": "Wind power is a renewable energy source.",
+      "exampleZh": "风能是可再生能源。",
+      "stage": "college",
+      "theme": "nature"
+    },
+    {
+      "word": "ecosystem",
+      "phonetic": "/ˈiːkəʊsɪstəm/",
+      "pos": "n.",
+      "meaning": "生态系统",
+      "example": "Pollution can damage the whole ecosystem.",
+      "exampleZh": "污染会破坏整个生态系统。",
+      "stage": "college",
+      "theme": "nature"
+    },
+    {
+      "word": "conservation",
+      "phonetic": "/ˌkɒnsəˈveɪʃn/",
+      "pos": "n.",
+      "meaning": "保护;节约",
+      "example": "Water conservation is everyone's duty.",
+      "exampleZh": "节约用水是每个人的责任。",
+      "stage": "college",
+      "theme": "nature"
+    },
+    {
+      "word": "consumption",
+      "phonetic": "/kənˈsʌmpʃn/",
+      "pos": "n.",
+      "meaning": "消耗;消费",
+      "example": "Energy consumption rises in winter.",
+      "exampleZh": "冬天能源消耗会增加。",
+      "stage": "college",
+      "theme": "nature"
+    },
+    {
+      "word": "carbon",
+      "phonetic": "/ˈkɑːbən/",
+      "pos": "n.",
+      "meaning": "碳",
+      "example": "Trees absorb carbon dioxide.",
+      "exampleZh": "树木吸收二氧化碳。",
+      "stage": "college",
+      "theme": "nature"
+    },
+    {
+      "word": "urban",
+      "phonetic": "/ˈɜːbən/",
+      "pos": "adj.",
+      "meaning": "城市的",
+      "example": "Urban life is fast-paced.",
+      "exampleZh": "城市生活节奏很快。",
+      "stage": "college",
+      "theme": "society"
+    },
+    {
+      "word": "rural",
+      "phonetic": "/ˈrʊərəl/",
+      "pos": "adj.",
+      "meaning": "农村的",
+      "example": "Many young people leave rural areas for work.",
+      "exampleZh": "许多年轻人离开农村外出打工。",
+      "stage": "college",
+      "theme": "society"
+    },
+    {
+      "word": "welfare",
+      "phonetic": "/ˈwelfeə/",
+      "pos": "n.",
+      "meaning": "福利;幸福",
+      "example": "The city spends more on public welfare.",
+      "exampleZh": "这座城市在公共福利上投入更多。",
+      "stage": "college",
+      "theme": "society"
+    },
+    {
+      "word": "unemployment",
+      "phonetic": "/ˌʌnɪmˈplɔɪmənt/",
+      "pos": "n.",
+      "meaning": "失业;失业率",
+      "example": "Unemployment among graduates is a hot topic.",
+      "exampleZh": "毕业生失业是个热门话题。",
+      "stage": "college",
+      "theme": "society"
+    },
+    {
+      "word": "inequality",
+      "phonetic": "/ˌɪnɪˈkwɒləti/",
+      "pos": "n.",
+      "meaning": "不平等",
+      "example": "Education can reduce inequality.",
+      "exampleZh": "教育可以减少不平等。",
+      "stage": "college",
+      "theme": "society"
+    },
+    {
+      "word": "elderly",
+      "phonetic": "/ˈeldəli/",
+      "pos": "adj.",
+      "meaning": "年长的",
+      "example": "We visited elderly people in the community.",
+      "exampleZh": "我们看望了社区里的老人。",
+      "stage": "college",
+      "theme": "society"
+    },
+    {
+      "word": "consumer",
+      "phonetic": "/kənˈsjuːmə/",
+      "pos": "n.",
+      "meaning": "消费者",
+      "example": "Consumers like to compare prices online.",
+      "exampleZh": "消费者喜欢在网上比价。",
+      "stage": "college",
+      "theme": "society"
+    },
+    {
+      "word": "advertisement",
+      "phonetic": "/ədˈvɜːtɪsmənt/",
+      "pos": "n.",
+      "meaning": "广告",
+      "example": "I saw an advertisement for a part-time job.",
+      "exampleZh": "我看到一则兼职招聘广告。",
+      "stage": "college",
+      "theme": "society"
+    },
+    {
+      "word": "regulation",
+      "phonetic": "/ˌreɡjuˈleɪʃn/",
+      "pos": "n.",
+      "meaning": "规定;管理",
+      "example": "Follow the safety regulations in the lab.",
+      "exampleZh": "在实验室要遵守安全规定。",
+      "stage": "college",
+      "theme": "society"
+    },
+    {
+      "word": "authority",
+      "phonetic": "/ɔːˈθɒrəti/",
+      "pos": "n.",
+      "meaning": "权威;当局",
+      "example": "He is an authority on Chinese history.",
+      "exampleZh": "他是中国历史方面的权威。",
+      "stage": "college",
+      "theme": "society"
+    },
+    {
+      "word": "diversity",
+      "phonetic": "/daɪˈvɜːsəti/",
+      "pos": "n.",
+      "meaning": "多样性",
+      "example": "Our campus is known for its cultural diversity.",
+      "exampleZh": "我们学校以文化多样性著称。",
+      "stage": "college",
+      "theme": "culture"
+    },
+    {
+      "word": "globalization",
+      "phonetic": "/ˌɡləʊbəlaɪˈzeɪʃn/",
+      "pos": "n.",
+      "meaning": "全球化",
+      "example": "Globalization brings both chances and challenges.",
+      "exampleZh": "全球化既带来机遇也带来挑战。",
+      "stage": "college",
+      "theme": "culture"
+    },
+    {
+      "word": "civilization",
+      "phonetic": "/ˌsɪvəlaɪˈzeɪʃn/",
+      "pos": "n.",
+      "meaning": "文明",
+      "example": "China has one of the oldest civilizations in the world.",
+      "exampleZh": "中国拥有世界上最古老的文明之一。",
+      "stage": "college",
+      "theme": "culture"
+    },
+    {
+      "word": "identity",
+      "phonetic": "/aɪˈdentəti/",
+      "pos": "n.",
+      "meaning": "身份;认同",
+      "example": "Language is part of our cultural identity.",
+      "exampleZh": "语言是我们文化认同的一部分。",
+      "stage": "college",
+      "theme": "culture"
+    },
+    {
+      "word": "employee",
+      "phonetic": "/ɪmˈplɔɪiː/",
+      "pos": "n.",
+      "meaning": "雇员;员工",
+      "example": "The company has over 200 employees.",
+      "exampleZh": "这家公司有200多名员工。",
+      "stage": "college",
+      "theme": "work"
+    },
+    {
+      "word": "employer",
+      "phonetic": "/ɪmˈplɔɪə/",
+      "pos": "n.",
+      "meaning": "雇主",
+      "example": "Employers value teamwork.",
+      "exampleZh": "雇主看重团队合作。",
+      "stage": "college",
+      "theme": "work"
+    },
+    {
+      "word": "salary",
+      "phonetic": "/ˈsæləri/",
+      "pos": "n.",
+      "meaning": "薪水",
+      "example": "The starting salary is not very high.",
+      "exampleZh": "起薪不算很高。",
+      "stage": "college",
+      "theme": "work"
+    },
+    {
+      "word": "promotion",
+      "phonetic": "/prəˈməʊʃn/",
+      "pos": "n.",
+      "meaning": "晋升;促销",
+      "example": "She got a promotion last year.",
+      "exampleZh": "她去年升职了。",
+      "stage": "college",
+      "theme": "work"
+    },
+    {
+      "word": "colleague",
+      "phonetic": "/ˈkɒliːɡ/",
+      "pos": "n.",
+      "meaning": "同事",
+      "example": "My colleagues are very friendly.",
+      "exampleZh": "我的同事都很友好。",
+      "stage": "college",
+      "theme": "work"
+    },
+    {
+      "word": "internship",
+      "phonetic": "/ˈɪntɜːnʃɪp/",
+      "pos": "n.",
+      "meaning": "实习;实习期",
+      "example": "I did an internship at a bank last summer.",
+      "exampleZh": "去年夏天我在一家银行实习。",
+      "stage": "college",
+      "theme": "work"
+    },
+    {
+      "word": "entrepreneur",
+      "phonetic": "/ˌɒntrəprəˈnɜː/",
+      "pos": "n.",
+      "meaning": "企业家;创业者",
+      "example": "He became an entrepreneur after graduation.",
+      "exampleZh": "他毕业后开始创业。",
+      "stage": "college",
+      "theme": "work"
+    },
+    {
+      "word": "competitive",
+      "phonetic": "/kəmˈpetətɪv/",
+      "pos": "adj.",
+      "meaning": "竞争的;有竞争力的",
+      "example": "The job market is very competitive.",
+      "exampleZh": "就业市场竞争很激烈。",
+      "stage": "college",
+      "theme": "work"
+    },
+    {
+      "word": "negotiate",
+      "phonetic": "/nɪˈɡəʊʃieɪt/",
+      "pos": "v.",
+      "meaning": "谈判;协商",
+      "example": "They negotiated a new contract.",
+      "exampleZh": "他们谈成了一份新合同。",
+      "stage": "college",
+      "theme": "work"
+    },
+    {
+      "word": "qualification",
+      "phonetic": "/ˌkwɒlɪfɪˈkeɪʃn/",
+      "pos": "n.",
+      "meaning": "资格;学历",
+      "example": "What qualifications do you need for this job?",
+      "exampleZh": "这份工作需要什么资格?",
+      "stage": "college",
+      "theme": "work"
+    },
+    {
+      "word": "deadline",
+      "phonetic": "/ˈdedlaɪn/",
+      "pos": "n.",
+      "meaning": "截止日期",
+      "example": "The deadline for the report is Friday.",
+      "exampleZh": "报告的截止日期是周五。",
+      "stage": "college",
+      "theme": "work"
+    },
+    {
+      "word": "cooperation",
+      "phonetic": "/kəʊˌɒpəˈreɪʃn/",
+      "pos": "n.",
+      "meaning": "合作",
+      "example": "The project needs close cooperation.",
+      "exampleZh": "这个项目需要紧密合作。",
+      "stage": "college",
+      "theme": "work"
+    },
+    {
+      "word": "academic",
+      "phonetic": "/ˌækəˈdemɪk/",
+      "pos": "adj.",
+      "meaning": "学术的;学业的",
+      "example": "Her academic performance is excellent.",
+      "exampleZh": "她的学业成绩很优秀。",
+      "stage": "college",
+      "theme": "study"
+    },
+    {
+      "word": "campus",
+      "phonetic": "/ˈkæmpəs/",
+      "pos": "n.",
+      "meaning": "校园",
+      "example": "There is a big lake on our campus.",
+      "exampleZh": "我们校园里有个大湖。",
+      "stage": "college",
+      "theme": "study"
+    },
+    {
+      "word": "major",
+      "phonetic": "/ˈmeɪdʒə/",
+      "pos": "n.&v.&adj.",
+      "meaning": "专业;主修;主要的",
+      "example": "My major is computer science.",
+      "exampleZh": "我的专业是计算机科学。",
+      "stage": "college",
+      "theme": "study"
+    },
+    {
+      "word": "scholarship",
+      "phonetic": "/ˈskɒləʃɪp/",
+      "pos": "n.",
+      "meaning": "奖学金",
+      "example": "She won a scholarship this year.",
+      "exampleZh": "她今年获得了奖学金。",
+      "stage": "college",
+      "theme": "study"
+    },
+    {
+      "word": "lecture",
+      "phonetic": "/ˈlektʃə/",
+      "pos": "n.&v.",
+      "meaning": "讲座;讲课",
+      "example": "The lecture starts at two o'clock.",
+      "exampleZh": "讲座两点开始。",
+      "stage": "college",
+      "theme": "study"
+    },
+    {
+      "word": "assignment",
+      "phonetic": "/əˈsaɪnmənt/",
+      "pos": "n.",
+      "meaning": "作业;任务",
+      "example": "I have to finish three assignments this week.",
+      "exampleZh": "这周我要完成三份作业。",
+      "stage": "college",
+      "theme": "study"
+    },
+    {
+      "word": "semester",
+      "phonetic": "/sɪˈmestə/",
+      "pos": "n.",
+      "meaning": "学期",
+      "example": "The new semester starts in September.",
+      "exampleZh": "新学期九月开始。",
+      "stage": "college",
+      "theme": "study"
+    },
+    {
+      "word": "tuition",
+      "phonetic": "/tjuˈɪʃn/",
+      "pos": "n.",
+      "meaning": "学费;教学",
+      "example": "Tuition fees have gone up this year.",
+      "exampleZh": "今年学费涨了。",
+      "stage": "college",
+      "theme": "study"
+    },
+    {
+      "word": "degree",
+      "phonetic": "/dɪˈɡriː/",
+      "pos": "n.",
+      "meaning": "学位;程度;度",
+      "example": "He has a degree in law.",
+      "exampleZh": "他拥有法学学位。",
+      "stage": "college",
+      "theme": "study"
+    },
+    {
+      "word": "curriculum",
+      "phonetic": "/kəˈrɪkjələm/",
+      "pos": "n.",
+      "meaning": "课程(体系)",
+      "example": "English is part of the school curriculum.",
+      "exampleZh": "英语是学校课程的一部分。",
+      "stage": "college",
+      "theme": "study"
+    },
+    {
+      "word": "obesity",
+      "phonetic": "/əʊˈbiːsəti/",
+      "pos": "n.",
+      "meaning": "肥胖",
+      "example": "Fast food can lead to obesity.",
+      "exampleZh": "快餐可能导致肥胖。",
+      "stage": "college",
+      "theme": "health"
+    },
+    {
+      "word": "nutrition",
+      "phonetic": "/njuˈtrɪʃn/",
+      "pos": "n.",
+      "meaning": "营养",
+      "example": "Good nutrition is important for students.",
+      "exampleZh": "良好的营养对学生很重要。",
+      "stage": "college",
+      "theme": "health"
+    },
+    {
+      "word": "symptom",
+      "phonetic": "/ˈsɪmptəm/",
+      "pos": "n.",
+      "meaning": "症状;征兆",
+      "example": "A fever is a common symptom of the flu.",
+      "exampleZh": "发烧是流感的常见症状。",
+      "stage": "college",
+      "theme": "health"
+    },
+    {
+      "word": "anxiety",
+      "phonetic": "/æŋˈzaɪəti/",
+      "pos": "n.",
+      "meaning": "焦虑",
+      "example": "Exercise can reduce anxiety.",
+      "exampleZh": "运动可以减轻焦虑。",
+      "stage": "college",
+      "theme": "feeling"
+    },
+    {
+      "word": "optimistic",
+      "phonetic": "/ˌɒptɪˈmɪstɪk/",
+      "pos": "adj.",
+      "meaning": "乐观的",
+      "example": "She is optimistic about her future.",
+      "exampleZh": "她对未来很乐观。",
+      "stage": "college",
+      "theme": "feeling"
+    },
+    {
+      "word": "pessimistic",
+      "phonetic": "/ˌpesɪˈmɪstɪk/",
+      "pos": "adj.",
+      "meaning": "悲观的",
+      "example": "Don't be so pessimistic.",
+      "exampleZh": "别这么悲观。",
+      "stage": "college",
+      "theme": "feeling"
+    },
+    {
+      "word": "sympathy",
+      "phonetic": "/ˈsɪmpəθi/",
+      "pos": "n.",
+      "meaning": "同情",
+      "example": "She showed sympathy for her sick friend.",
+      "exampleZh": "她对生病的朋友表示同情。",
+      "stage": "college",
+      "theme": "feeling"
+    },
+    {
+      "word": "accommodation",
+      "phonetic": "/əˌkɒməˈdeɪʃn/",
+      "pos": "n.",
+      "meaning": "住处;膳宿",
+      "example": "The price includes accommodation and meals.",
+      "exampleZh": "价格包含住宿和餐饮。",
+      "stage": "college",
+      "theme": "travel"
+    },
+    {
+      "word": "itinerary",
+      "phonetic": "/aɪˈtɪnərəri/",
+      "pos": "n.",
+      "meaning": "行程;旅行计划",
+      "example": "Let's plan our itinerary for the trip.",
+      "exampleZh": "我们来规划一下这次旅行的行程。",
+      "stage": "college",
+      "theme": "travel"
+    },
+    {
+      "word": "comprehensive",
+      "phonetic": "/ˌkɒmprɪˈhensɪv/",
+      "pos": "adj.",
+      "meaning": "全面的;综合的",
+      "example": "The book gives a comprehensive introduction to Chinese art.",
+      "exampleZh": "这本书全面介绍了中国艺术。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "inevitable",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "pos": "adj.",
+      "meaning": "不可避免的",
+      "example": "Change is inevitable.",
+      "exampleZh": "变化是不可避免的。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "fundamental",
+      "phonetic": "/ˌfʌndəˈmentl/",
+      "pos": "adj.",
+      "meaning": "基本的;根本的",
+      "example": "Reading is a fundamental skill.",
+      "exampleZh": "阅读是一项基本技能。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "potential",
+      "phonetic": "/pəˈtenʃl/",
+      "pos": "n.&adj.",
+      "meaning": "潜力;潜在的",
+      "example": "Every student has great potential.",
+      "exampleZh": "每个学生都有很大的潜力。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "crucial",
+      "phonetic": "/ˈkruːʃl/",
+      "pos": "adj.",
+      "meaning": "关键的;至关重要的",
+      "example": "Sleep is crucial for memory.",
+      "exampleZh": "睡眠对记忆至关重要。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "enhance",
+      "phonetic": "/ɪnˈhɑːns/",
+      "pos": "v.",
+      "meaning": "提高;增强",
+      "example": "Reading can enhance your writing skills.",
+      "exampleZh": "阅读能提高写作能力。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "alternative",
+      "phonetic": "/ɔːlˈtɜːnətɪv/",
+      "pos": "n.&adj.",
+      "meaning": "替代选择;可替代的",
+      "example": "Cycling is a green alternative to driving.",
+      "exampleZh": "骑车是开车的环保替代方式。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "priority",
+      "phonetic": "/praɪˈɒrəti/",
+      "pos": "n.",
+      "meaning": "优先;优先考虑的事",
+      "example": "Health should be your top priority.",
+      "exampleZh": "健康应该放在首位。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "perspective",
+      "phonetic": "/pəˈspektɪv/",
+      "pos": "n.",
+      "meaning": "视角;观点",
+      "example": "Try to see the problem from a different perspective.",
+      "exampleZh": "试着从不同角度看这个问题。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "dilemma",
+      "phonetic": "/dɪˈlemə/",
+      "pos": "n.",
+      "meaning": "困境;两难",
+      "example": "I was in a dilemma about which job to take.",
+      "exampleZh": "该选哪份工作让我左右为难。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "phenomenon",
+      "phonetic": "/fəˈnɒmɪnən/",
+      "pos": "n.",
+      "meaning": "现象",
+      "example": "Online shopping has become a common phenomenon.",
+      "exampleZh": "网购已成为普遍现象。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "consequence",
+      "phonetic": "/ˈkɒnsɪkwəns/",
+      "pos": "n.",
+      "meaning": "后果;结果",
+      "example": "Think about the consequences before you act.",
+      "exampleZh": "行动前想想后果。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "approach",
+      "phonetic": "/əˈprəʊtʃ/",
+      "pos": "n.&v.",
+      "meaning": "方法;接近",
+      "example": "We need a new approach to this problem.",
+      "exampleZh": "我们需要一种新方法来解决这个问题。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "adequate",
+      "phonetic": "/ˈædɪkwət/",
+      "pos": "adj.",
+      "meaning": "足够的;适当的",
+      "example": "Make sure you get adequate sleep.",
+      "exampleZh": "确保睡眠充足。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "flexible",
+      "phonetic": "/ˈfleksəbl/",
+      "pos": "adj.",
+      "meaning": "灵活的;可变通的",
+      "example": "The job offers flexible working hours.",
+      "exampleZh": "这份工作工作时间灵活。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "maintain",
+      "phonetic": "/meɪnˈteɪn/",
+      "pos": "v.",
+      "meaning": "保持;维护",
+      "example": "It's important to maintain a healthy lifestyle.",
+      "exampleZh": "保持健康的生活方式很重要。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "cultivate",
+      "phonetic": "/ˈkʌltɪveɪt/",
+      "pos": "v.",
+      "meaning": "培养;耕种",
+      "example": "Parents should cultivate good habits in children.",
+      "exampleZh": "父母应该培养孩子的好习惯。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "emphasize",
+      "phonetic": "/ˈemfəsaɪz/",
+      "pos": "v.",
+      "meaning": "强调",
+      "example": "The teacher emphasized the importance of reading.",
+      "exampleZh": "老师强调了阅读的重要性。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "guarantee",
+      "phonetic": "/ˌɡærənˈtiː/",
+      "pos": "v.&n.",
+      "meaning": "保证;担保",
+      "example": "Hard work doesn't guarantee success.",
+      "exampleZh": "努力不一定保证成功。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "distinguish",
+      "phonetic": "/dɪˈstɪŋɡwɪʃ/",
+      "pos": "v.",
+      "meaning": "区分;辨别",
+      "example": "Can you distinguish true news from fake news?",
+      "exampleZh": "你能分辨真假新闻吗?",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "tendency",
+      "phonetic": "/ˈtendənsi/",
+      "pos": "n.",
+      "meaning": "倾向;趋势",
+      "example": "There is a tendency to spend more time online.",
+      "exampleZh": "人们有在网上花更多时间的趋势。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "motivation",
+      "phonetic": "/ˌməʊtɪˈveɪʃn/",
+      "pos": "n.",
+      "meaning": "动力;积极性",
+      "example": "Clear goals give you motivation.",
+      "exampleZh": "明确的目标给你动力。",
+      "stage": "college",
+      "theme": "abstract"
+    },
+    {
+      "word": "hypothesis",
+      "phonetic": "/haɪˈpɒθəsɪs/",
+      "pos": "n.",
+      "meaning": "假设;假说",
+      "example": "The results support our hypothesis.",
+      "exampleZh": "结果支持我们的假设。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "empirical",
+      "phonetic": "/ɪmˈpɪrɪkl/",
+      "pos": "adj.",
+      "meaning": "实证的;以经验为依据的",
+      "example": "The theory lacks empirical evidence.",
+      "exampleZh": "这一理论缺乏实证依据。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "methodology",
+      "phonetic": "/ˌmeθəˈdɒlədʒi/",
+      "pos": "n.",
+      "meaning": "方法论;研究方法",
+      "example": "The methodology section explains how the data were collected.",
+      "exampleZh": "方法部分说明了数据是如何收集的。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "significant",
+      "phonetic": "/sɪɡˈnɪfɪkənt/",
+      "pos": "adj.",
+      "meaning": "显著的;重要的",
+      "example": "There is a significant difference between the two groups.",
+      "exampleZh": "两组之间存在显著差异。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "variable",
+      "phonetic": "/ˈveəriəbl/",
+      "pos": "n.&adj.",
+      "meaning": "变量;可变的",
+      "example": "Age is an important variable in this study.",
+      "exampleZh": "年龄是本研究中的一个重要变量。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "correlation",
+      "phonetic": "/ˌkɒrəˈleɪʃn/",
+      "pos": "n.",
+      "meaning": "相关性;关联",
+      "example": "Correlation does not mean causation.",
+      "exampleZh": "相关不等于因果。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "framework",
+      "phonetic": "/ˈfreɪmwɜːk/",
+      "pos": "n.",
+      "meaning": "框架",
+      "example": "This study builds a theoretical framework for online learning.",
+      "exampleZh": "本研究为在线学习构建了一个理论框架。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "paradigm",
+      "phonetic": "/ˈpærədaɪm/",
+      "pos": "n.",
+      "meaning": "范式;典范",
+      "example": "The discovery led to a paradigm shift in physics.",
+      "exampleZh": "这一发现带来了物理学的范式转变。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "theoretical",
+      "phonetic": "/ˌθɪəˈretɪkl/",
+      "pos": "adj.",
+      "meaning": "理论的",
+      "example": "The paper has both theoretical and practical value.",
+      "exampleZh": "这篇论文兼具理论和实践价值。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "quantitative",
+      "phonetic": "/ˈkwɒntɪtətɪv/",
+      "pos": "adj.",
+      "meaning": "定量的",
+      "example": "We used quantitative methods to analyze the survey.",
+      "exampleZh": "我们用定量方法分析了问卷。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "qualitative",
+      "phonetic": "/ˈkwɒlɪtətɪv/",
+      "pos": "adj.",
+      "meaning": "定性的",
+      "example": "Qualitative research often uses interviews.",
+      "exampleZh": "定性研究常常采用访谈。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "validity",
+      "phonetic": "/vəˈlɪdəti/",
+      "pos": "n.",
+      "meaning": "有效性;效度",
+      "example": "We tested the validity of the questionnaire.",
+      "exampleZh": "我们检验了问卷的效度。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "criterion",
+      "phonetic": "/kraɪˈtɪəriən/",
+      "pos": "n.",
+      "meaning": "标准;准则",
+      "example": "Price is not the only criterion for choosing a product.",
+      "exampleZh": "价格不是选择产品的唯一标准。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "parameter",
+      "phonetic": "/pəˈræmɪtə/",
+      "pos": "n.",
+      "meaning": "参数;界限",
+      "example": "We adjusted the parameters of the model.",
+      "exampleZh": "我们调整了模型的参数。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "coherent",
+      "phonetic": "/kəʊˈhɪərənt/",
+      "pos": "adj.",
+      "meaning": "连贯的;条理清楚的",
+      "example": "A good essay should be clear and coherent.",
+      "exampleZh": "好文章应该清楚连贯。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "rigorous",
+      "phonetic": "/ˈrɪɡərəs/",
+      "pos": "adj.",
+      "meaning": "严谨的;严格的",
+      "example": "The study follows a rigorous design.",
+      "exampleZh": "这项研究的设计很严谨。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "abstract",
+      "phonetic": "/ˈæbstrækt/",
+      "pos": "n.&adj.",
+      "meaning": "摘要;抽象的",
+      "example": "Read the abstract before reading the whole paper.",
+      "exampleZh": "读全文之前先看摘要。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "literature review",
+      "phonetic": "/ˈlɪtrətʃə rɪˈvjuː/",
+      "pos": "phr.",
+      "meaning": "文献综述",
+      "example": "The literature review covers studies from the past ten years.",
+      "exampleZh": "文献综述涵盖了近十年的研究。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "citation",
+      "phonetic": "/saɪˈteɪʃn/",
+      "pos": "n.",
+      "meaning": "引用;引文",
+      "example": "Every citation must include the source.",
+      "exampleZh": "每处引用都必须注明出处。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "plagiarism",
+      "phonetic": "/ˈpleɪdʒərɪzəm/",
+      "pos": "n.",
+      "meaning": "抄袭;剽窃",
+      "example": "Plagiarism is a serious academic offence.",
+      "exampleZh": "抄袭是严重的学术不端行为。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "synthesize",
+      "phonetic": "/ˈsɪnθəsaɪz/",
+      "pos": "v.",
+      "meaning": "综合;合成",
+      "example": "The review synthesizes findings from many studies.",
+      "exampleZh": "这篇综述综合了多项研究的发现。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "infer",
+      "phonetic": "/ɪnˈfɜː/",
+      "pos": "v.",
+      "meaning": "推断;推论",
+      "example": "What can we infer from these results?",
+      "exampleZh": "从这些结果中我们能推断出什么?",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "derive",
+      "phonetic": "/dɪˈraɪv/",
+      "pos": "v.",
+      "meaning": "得出;源自",
+      "example": "Many English words derive from Latin.",
+      "exampleZh": "许多英语单词源自拉丁语。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "validate",
+      "phonetic": "/ˈvælɪdeɪt/",
+      "pos": "v.",
+      "meaning": "验证;证实",
+      "example": "More data are needed to validate the model.",
+      "exampleZh": "需要更多数据来验证这个模型。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "preliminary",
+      "phonetic": "/prɪˈlɪmɪnəri/",
+      "pos": "adj.",
+      "meaning": "初步的",
+      "example": "The preliminary results look promising.",
+      "exampleZh": "初步结果看起来很有希望。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "implication",
+      "phonetic": "/ˌɪmplɪˈkeɪʃn/",
+      "pos": "n.",
+      "meaning": "含义;影响",
+      "example": "The findings have important implications for teaching.",
+      "exampleZh": "这些发现对教学有重要意义。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "assumption",
+      "phonetic": "/əˈsʌmpʃn/",
+      "pos": "n.",
+      "meaning": "假定;假设",
+      "example": "This model is based on several assumptions.",
+      "exampleZh": "这个模型基于几个假定。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "discrepancy",
+      "phonetic": "/dɪˈskrepənsi/",
+      "pos": "n.",
+      "meaning": "差异;不一致",
+      "example": "There is a discrepancy between the two reports.",
+      "exampleZh": "两份报告之间存在出入。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "anomaly",
+      "phonetic": "/əˈnɒməli/",
+      "pos": "n.",
+      "meaning": "异常;反常现象",
+      "example": "We found an anomaly in the data.",
+      "exampleZh": "我们在数据中发现了一个异常。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "cognitive",
+      "phonetic": "/ˈkɒɡnətɪv/",
+      "pos": "adj.",
+      "meaning": "认知的",
+      "example": "Sleep affects cognitive performance.",
+      "exampleZh": "睡眠影响认知表现。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "rationale",
+      "phonetic": "/ˌræʃəˈnɑːl/",
+      "pos": "n.",
+      "meaning": "基本原理;理由",
+      "example": "Please explain the rationale behind your research design.",
+      "exampleZh": "请说明你研究设计背后的理由。",
+      "stage": "graduate",
+      "theme": "academic"
+    },
+    {
+      "word": "underlying",
+      "phonetic": "/ˌʌndəˈlaɪɪŋ/",
+      "pos": "adj.",
+      "meaning": "潜在的;根本的",
+      "example": "We need to find the underlying cause of the problem.",
+      "exampleZh": "我们需要找出问题的根本原因。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "subsequent",
+      "phonetic": "/ˈsʌbsɪkwənt/",
+      "pos": "adj.",
+      "meaning": "随后的",
+      "example": "Subsequent studies confirmed the result.",
+      "exampleZh": "后来的研究证实了这一结果。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "ambiguous",
+      "phonetic": "/æmˈbɪɡjuəs/",
+      "pos": "adj.",
+      "meaning": "模棱两可的;含糊的",
+      "example": "The question is ambiguous.",
+      "exampleZh": "这个问题有歧义。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "notion",
+      "phonetic": "/ˈnəʊʃn/",
+      "pos": "n.",
+      "meaning": "概念;观念",
+      "example": "The notion of time differs across cultures.",
+      "exampleZh": "不同文化对时间的观念不同。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "inherent",
+      "phonetic": "/ɪnˈhɪərənt/",
+      "pos": "adj.",
+      "meaning": "固有的;内在的",
+      "example": "Every method has its inherent limitations.",
+      "exampleZh": "每种方法都有其固有的局限。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "constitute",
+      "phonetic": "/ˈkɒnstɪtjuːt/",
+      "pos": "v.",
+      "meaning": "构成;组成",
+      "example": "Women constitute half of the sample.",
+      "exampleZh": "女性占样本的一半。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "facilitate",
+      "phonetic": "/fəˈsɪlɪteɪt/",
+      "pos": "v.",
+      "meaning": "促进;使便利",
+      "example": "Technology can facilitate learning.",
+      "exampleZh": "科技可以促进学习。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "undermine",
+      "phonetic": "/ˌʌndəˈmaɪn/",
+      "pos": "v.",
+      "meaning": "削弱;破坏",
+      "example": "Lack of sleep can undermine your health.",
+      "exampleZh": "睡眠不足会损害健康。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "justify",
+      "phonetic": "/ˈdʒʌstɪfaɪ/",
+      "pos": "v.",
+      "meaning": "证明...合理",
+      "example": "You need to justify your choice of method.",
+      "exampleZh": "你需要说明选择该方法的理由。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "compatible",
+      "phonetic": "/kəmˈpætəbl/",
+      "pos": "adj.",
+      "meaning": "兼容的;相容的",
+      "example": "The software is compatible with most phones.",
+      "exampleZh": "这款软件兼容大多数手机。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "prevalent",
+      "phonetic": "/ˈprevələnt/",
+      "pos": "adj.",
+      "meaning": "普遍的;流行的",
+      "example": "Short-video apps are prevalent among young people.",
+      "exampleZh": "短视频应用在年轻人中很普遍。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "substantial",
+      "phonetic": "/səbˈstænʃl/",
+      "pos": "adj.",
+      "meaning": "大量的;实质的",
+      "example": "The project received substantial funding.",
+      "exampleZh": "该项目获得了大量资助。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "marginal",
+      "phonetic": "/ˈmɑːdʒɪnl/",
+      "pos": "adj.",
+      "meaning": "微小的;边缘的",
+      "example": "The change made only a marginal difference.",
+      "exampleZh": "这一改变只带来了很小的差别。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "explicit",
+      "phonetic": "/ɪkˈsplɪsɪt/",
+      "pos": "adj.",
+      "meaning": "明确的;清楚的",
+      "example": "The instructions should be explicit.",
+      "exampleZh": "说明应该明确。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "implicit",
+      "phonetic": "/ɪmˈplɪsɪt/",
+      "pos": "adj.",
+      "meaning": "含蓄的;隐含的",
+      "example": "There is an implicit assumption in his argument.",
+      "exampleZh": "他的论证里有一个隐含的假定。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "paradox",
+      "phonetic": "/ˈpærədɒks/",
+      "pos": "n.",
+      "meaning": "悖论;矛盾的事",
+      "example": "It's a paradox that more choice can make us less happy.",
+      "exampleZh": "选择越多反而越不快乐,这是个悖论。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "dimension",
+      "phonetic": "/daɪˈmenʃn/",
+      "pos": "n.",
+      "meaning": "维度;方面",
+      "example": "The problem has a social dimension.",
+      "exampleZh": "这个问题有社会层面的因素。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "mechanism",
+      "phonetic": "/ˈmekənɪzəm/",
+      "pos": "n.",
+      "meaning": "机制;机理",
+      "example": "Scientists are studying the mechanism of memory.",
+      "exampleZh": "科学家在研究记忆的机制。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "sophisticated",
+      "phonetic": "/səˈfɪstɪkeɪtɪd/",
+      "pos": "adj.",
+      "meaning": "复杂的;精密的",
+      "example": "They used a sophisticated model to predict the weather.",
+      "exampleZh": "他们用一个复杂的模型来预测天气。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "in terms of",
+      "phonetic": "/ɪn tɜːmz əv/",
+      "pos": "phr.",
+      "meaning": "就...而言",
+      "example": "In terms of cost, the second plan is better.",
+      "exampleZh": "就成本而言,第二个方案更好。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "with respect to",
+      "phonetic": "/wɪð rɪˈspekt tə/",
+      "pos": "phr.",
+      "meaning": "关于;就...而言",
+      "example": "With respect to your question, I have no answer yet.",
+      "exampleZh": "关于你的问题,我暂时还没有答案。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "scrutiny",
+      "phonetic": "/ˈskruːtəni/",
+      "pos": "n.",
+      "meaning": "仔细审查",
+      "example": "The data must stand up to scrutiny.",
+      "exampleZh": "这些数据必须经得起仔细审查。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "fluctuate",
+      "phonetic": "/ˈflʌktʃueɪt/",
+      "pos": "v.",
+      "meaning": "波动;起伏",
+      "example": "Prices fluctuate with the seasons.",
+      "exampleZh": "价格随季节波动。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "deteriorate",
+      "phonetic": "/dɪˈtɪəriəreɪt/",
+      "pos": "v.",
+      "meaning": "恶化;变坏",
+      "example": "His health began to deteriorate.",
+      "exampleZh": "他的健康状况开始恶化。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "accelerate",
+      "phonetic": "/əkˈseləreɪt/",
+      "pos": "v.",
+      "meaning": "加速;促进",
+      "example": "Technology has accelerated the pace of change.",
+      "exampleZh": "科技加快了变化的步伐。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "transformation",
+      "phonetic": "/ˌtrænsfəˈmeɪʃn/",
+      "pos": "n.",
+      "meaning": "转变;改造",
+      "example": "The city has gone through a great transformation.",
+      "exampleZh": "这座城市经历了巨大的变化。",
+      "stage": "graduate",
+      "theme": "abstract"
+    },
+    {
+      "word": "consensus",
+      "phonetic": "/kənˈsensəs/",
+      "pos": "n.",
+      "meaning": "共识",
+      "example": "The team finally reached a consensus.",
+      "exampleZh": "团队最终达成了共识。",
+      "stage": "graduate",
+      "theme": "society"
+    },
+    {
+      "word": "controversy",
+      "phonetic": "/ˈkɒntrəvɜːsi/",
+      "pos": "n.",
+      "meaning": "争议;争论",
+      "example": "The new policy caused a lot of controversy.",
+      "exampleZh": "新政策引起了很多争议。",
+      "stage": "graduate",
+      "theme": "society"
+    },
+    {
+      "word": "hierarchy",
+      "phonetic": "/ˈhaɪərɑːki/",
+      "pos": "n.",
+      "meaning": "等级制度;层级",
+      "example": "Maslow's hierarchy of needs has five levels.",
+      "exampleZh": "马斯洛需求层次理论有五个层级。",
+      "stage": "graduate",
+      "theme": "society"
+    },
+    {
+      "word": "intervention",
+      "phonetic": "/ˌɪntəˈvenʃn/",
+      "pos": "n.",
+      "meaning": "干预;介入",
+      "example": "Early intervention can help children with reading problems.",
+      "exampleZh": "早期干预能帮助有阅读困难的孩子。",
+      "stage": "graduate",
+      "theme": "society"
+    },
+    {
+      "word": "allocate",
+      "phonetic": "/ˈæləkeɪt/",
+      "pos": "v.",
+      "meaning": "分配;拨给",
+      "example": "The school allocated more money to the library.",
+      "exampleZh": "学校给图书馆拨了更多经费。",
+      "stage": "graduate",
+      "theme": "society"
+    },
+    {
+      "word": "incentive",
+      "phonetic": "/ɪnˈsentɪv/",
+      "pos": "n.",
+      "meaning": "激励;刺激",
+      "example": "Bonuses give workers an incentive to work harder.",
+      "exampleZh": "奖金激励员工更努力工作。",
+      "stage": "graduate",
+      "theme": "society"
+    }
+  ]
+}

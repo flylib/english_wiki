@@ -349,3 +349,108 @@ func TestReviewSync(t *testing.T) {
 		t.Error("初中地图里没找到现在完成时")
 	}
 }
+
+func TestSearch(t *testing.T) {
+	db := openDB(t, repoCopy(t))
+	if err := Migrate(db); err != nil {
+		t.Fatal(err)
+	}
+	r, err := Search(db, "定语从句", nil, 20)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(r.Entries) == 0 || r.Entries[0].EntryId != 20 {
+		t.Fatalf("搜“定语从句”第一个应该是定语从句那篇: %+v", r.Entries)
+	}
+	r, _ = Search(db, "Present Perfect", nil, 20)
+	if len(r.Entries) == 0 || !strings.Contains(r.Entries[0].Title, "Present Perfect") {
+		t.Fatalf("英文搜索不分大小写,应该命中现在完成时: %+v", r.Entries)
+	}
+	r, _ = Search(db, "already", nil, 20)
+	found := false
+	for _, h := range r.Entries {
+		if strings.Contains(strings.ToLower(h.Snippet), "already") {
+			found = true
+		}
+		if strings.Contains(h.Snippet, "<svg") || strings.Contains(h.Snippet, "**") {
+			t.Errorf("片段里不能带 SVG 或 Markdown 符号: %q", h.Snippet)
+		}
+	}
+	if !found {
+		t.Error("只在正文里出现的词,片段里应该能看到它")
+	}
+	// 标出在当前学段知识地图里的(相关度相近时它排前面,相关度优先)
+	r1, _ := Search(db, "过去完成进行时", map[int]bool{14: true}, 50)
+	if len(r1.Entries) == 0 || r1.Entries[0].EntryId != 14 || !r1.Entries[0].InStage {
+		t.Errorf("过去完成进行时应该排第一并标出在学段里: %+v", r1.Entries)
+	}
+	for _, h := range r1.Entries[1:] {
+		if h.InStage {
+			t.Errorf("不在学段里的不该标: %+v", h)
+		}
+	}
+	if r, _ := Search(db, "  ", nil, 20); len(r.Entries) != 0 {
+		t.Error("空搜索应该没有结果")
+	}
+}
+
+func TestWords(t *testing.T) {
+	db := openDB(t, repoCopy(t))
+	if err := Migrate(db); err != nil {
+		t.Fatal(err)
+	}
+	w, err := UpsertWord(db, models.WikiWord{Word: "apple", Phonetic: "/ˈæpl/", Pos: "n.", Meaning: "苹果", Example: "I eat an apple.", ExampleZh: "我吃一个苹果。", Stage: "primary", Theme: "food"})
+	if err != nil {
+		t.Fatal(err)
+	}
+	w2, _ := UpsertWord(db, models.WikiWord{Word: "apple", Phonetic: "/ˈæpl/", Pos: "n.", Meaning: "苹果;苹果树", Stage: "primary", Theme: "food"})
+	if w2.Id != w.Id || w2.Meaning != "苹果;苹果树" {
+		t.Fatalf("同一个词应该是更新: %+v", w2)
+	}
+	if _, err := UpsertWord(db, models.WikiWord{Word: "x", Meaning: "y", Stage: "nope"}); err == nil {
+		t.Error("学段不对应该报错")
+	}
+	UpsertWord(db, models.WikiWord{Word: "zzachieve", Phonetic: "/əˈtʃiːv/", Pos: "v.", Meaning: "测试用词", Stage: "senior", Theme: "abstract"})
+	has := func(l []AppWord, word string) bool {
+		for _, x := range l {
+			if x.Word == word {
+				return true
+			}
+		}
+		return false
+	}
+	senior, _ := StageWords(db, "senior", false)
+	for _, x := range senior {
+		if x.Stage != "senior" {
+			t.Fatalf("只要高中的,混进了 %+v", x)
+		}
+	}
+	if !has(senior, "zzachieve") || has(senior, "apple") {
+		t.Errorf("高中词表不对")
+	}
+	if lower, _ := StageWords(db, "senior", true); !has(lower, "apple") || !has(lower, "zzachieve") || len(lower) <= len(senior) {
+		t.Errorf("连更低学段应该把小学的 apple 也带上")
+	}
+	if r, _ := Search(db, "测试用词", nil, 20); len(r.Words) != 1 || r.Words[0].Word != "zzachieve" {
+		t.Errorf("按释义搜单词: %+v", r.Words)
+	}
+
+	now := time.Now().Truncate(time.Millisecond)
+	SendCode(db, testCfg(), "13812345678", now)
+	m, _ := VerifyCode(db, "13812345678", "1234", now)
+	it := ReviewItem{Step: 1, Due: now.Add(72 * time.Hour).UnixMilli(), Last: now.UnixMilli()}
+	if err := SaveWordProgress(db, m.Id, w.Id, it); err != nil {
+		t.Fatal(err)
+	}
+	older := ReviewItem{Step: 0, Due: now.UnixMilli(), Last: now.Add(-time.Hour).UnixMilli()}
+	MergeLocal(db, m.Id, LocalState{Words: map[string]ReviewItem{strconv.Itoa(w.Id): older}})
+	s, _ := LoadSnapshot(db, m.Id)
+	if s.Words[strconv.Itoa(w.Id)] != it {
+		t.Errorf("更早的单词记录不能覆盖: %+v", s.Words)
+	}
+	ClearProgress(db, m.Id)
+	s, _ = LoadSnapshot(db, m.Id)
+	if len(s.Words) != 0 {
+		t.Error("清空学习记录时单词进度也要清")
+	}
+}

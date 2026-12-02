@@ -10,14 +10,17 @@ import "time"
 
 // WikiMember 学员。手机号只存哈希和打码后的样子(138****5678),不存明文。
 type WikiMember struct {
-	Id          int        `json:"id" gorm:"primaryKey;autoIncrement"`
-	PhoneHash   *string    `json:"-" gorm:"size:64;uniqueIndex;comment:手机号哈希(没绑手机为空)"`
-	PhoneMask   string     `json:"phoneMask" gorm:"size:16;comment:打码手机号"`
-	WeappOpenId *string    `json:"-" gorm:"size:64;uniqueIndex;comment:小程序 openid(没绑为空)"`
-	Nickname    string     `json:"nickname" gorm:"size:32"`
-	Stage       string     `json:"stage" gorm:"size:16;comment:学段编码"`
-	LastEntryId int        `json:"lastEntryId" gorm:"comment:最近在学的知识点"`
-	LastName    string     `json:"lastName" gorm:"size:64;comment:最近在学的知识点名"`
+	Id          int     `json:"id" gorm:"primaryKey;autoIncrement"`
+	PhoneHash   *string `json:"-" gorm:"size:64;uniqueIndex;comment:手机号哈希(没绑手机为空)"`
+	PhoneMask   string  `json:"phoneMask" gorm:"size:16;comment:打码手机号"`
+	WeappOpenId *string `json:"-" gorm:"size:64;uniqueIndex;comment:小程序 openid(没绑为空)"`
+	Nickname    string  `json:"nickname" gorm:"size:32"`
+	Stage       string  `json:"stage" gorm:"size:16;comment:学段编码"`
+	LastEntryId int     `json:"lastEntryId" gorm:"comment:最近在学的知识点"`
+	LastName    string  `json:"lastName" gorm:"size:64;comment:最近在学的知识点名"`
+	// 学习提醒:App 里的设置同步上来,以后推送任务(小程序订阅消息 / App 推送)按它发
+	RemindOn    bool       `json:"remindOn"`
+	RemindTime  string     `json:"remindTime" gorm:"size:8;comment:提醒时间 HH:MM"`
 	LastLoginAt *time.Time `json:"lastLoginAt"`
 	CreatedAt   time.Time  `json:"createdAt"`
 	UpdatedAt   time.Time  `json:"updatedAt"`

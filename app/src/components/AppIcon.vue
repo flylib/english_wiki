@@ -44,6 +44,10 @@ const ICONS: Record<string, Icon> = {
   trash: { body: '<path d="M5 7 h14 M10 4 h4 M7 7 l1 12.5 a1.5 1.5 0 0 0 1.5 1.5 h5 a1.5 1.5 0 0 0 1.5 -1.5 L17 7"/>' },
   send: { mode: 'fill', body: '<path d="M3.4 20.4 21 12.8a.9.9 0 0 0 0-1.6L3.4 3.6a.9.9 0 0 0-1.2 1.1L4.5 11h8a1 1 0 0 1 0 2h-8l-2.3 6.3a.9.9 0 0 0 1.2 1.1z"/>' },
   logout: { body: '<path d="M14 4 h4 a2 2 0 0 1 2 2 v12 a2 2 0 0 1 -2 2 h-4 M10 16 l-4 -4 4 -4 M6 12 h10"/>' },
+  search: { body: '<circle cx="11" cy="11" r="6.5"/><path d="M16 16 l4.5 4.5"/>' },
+  share: { body: '<path d="M12 3 v12 M7.5 7.5 L12 3 l4.5 4.5 M5 13 v6 a2 2 0 0 0 2 2 h10 a2 2 0 0 0 2 -2 v-6"/>' },
+  bell: { body: '<path d="M6 16 V11 a6 6 0 0 1 12 0 v5 l1.5 2 h-15z M10 20.5 a2 2 0 0 0 4 0"/>' },
+  words: { body: '<path d="M4 6 h7 v12 H4z M13 6 h7 v12 h-7z M6.5 10 h2 M15.5 10 h2 M6.5 13 h2 M15.5 13 h2"/>' },
   doc: { body: '<path d="M7 3 h7 l5 5 v12 a1 1 0 0 1 -1 1 H7 a2 2 0 0 1 -2 -2 V5 a2 2 0 0 1 2 -2z M14 3 v5 h5 M9 13 h6 M9 17 h6"/>' }
 }
 

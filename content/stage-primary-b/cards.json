@@ -1,0 +1,2644 @@
+{
+  "cards": [
+    {
+      "entryId": 36,
+      "entryTitle": "句型① 主谓 (S + V)",
+      "stage": "primary",
+      "title": "小鸟会唱歌",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "sp-sv.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "有的句子只要两块积木:谁 + 做什么。\n就像“小鸟唱歌”,一说就懂啦!"
+            },
+            {
+              "type": "sentence",
+              "en": "**Birds sing**.",
+              "zh": "鸟儿唱歌。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "谁",
+                "**做什么**"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "两块积木就是一句话",
+              "items": [
+                {
+                  "en": "**I run**.",
+                  "zh": "我跑。"
+                },
+                {
+                  "en": "**The dog jumps**.",
+                  "zh": "小狗跳。"
+                },
+                {
+                  "en": "**Tom swims**.",
+                  "zh": "汤姆游泳。"
+                },
+                {
+                  "en": "**We sing** in the morning.",
+                  "zh": "我们早上唱歌。(in the morning 是挂上去的小尾巴)"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "还能给句子挂个小尾巴,说说在哪儿、什么时候:\nI run in the park. 我在公园跑步。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Look me!",
+              "right": "Look at me!",
+              "why": "look 后面不能直接跟人,\n要先搭一座小桥 at。"
+            },
+            {
+              "type": "chips",
+              "title": "自己就能动的词",
+              "items": [
+                {
+                  "en": "run 跑"
+                },
+                {
+                  "en": "jump 跳"
+                },
+                {
+                  "en": "swim 游泳"
+                },
+                {
+                  "en": "fly 飞"
+                },
+                {
+                  "en": "sing 唱歌"
+                },
+                {
+                  "en": "sleep 睡觉"
+                },
+                {
+                  "en": "cry 哭"
+                },
+                {
+                  "en": "laugh 笑"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "“小鱼游泳”怎么说?",
+          "context": "小鱼游呀游。",
+          "options": [
+            "The fish swims.",
+            "Swims the fish."
+          ],
+          "answer": 0,
+          "explanation": "先说谁(The fish),再说做什么(swims)。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "Listen ___ the bird!",
+          "options": [
+            "to",
+            "at"
+          ],
+          "answer": 0,
+          "explanation": "“听”后面要搭小桥 to:listen to。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "我们一起唱歌。",
+          "options": [
+            "sing",
+            "together",
+            "We",
+            "."
+          ],
+          "answer": [
+            "We",
+            "sing",
+            "together",
+            "."
+          ],
+          "explanation": "We sing together. —— 谁(We)+ 做什么(sing),together 是小尾巴。"
+        }
+      ]
+    },
+    {
+      "entryId": 37,
+      "entryTitle": "句型② 主系表 (S + V + P)",
+      "stage": "primary",
+      "title": "小猫是白色的",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "sp-svp.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "想说“谁是什么”“谁怎么样”,\n中间要放一座小桥:am、is、are。"
+            },
+            {
+              "type": "sentence",
+              "en": "My cat **is white**.",
+              "zh": "我的猫是白色的。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "谁",
+                "**am / is / are**",
+                "什么、什么样"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "说说他们",
+              "items": [
+                {
+                  "en": "I **am** nine.",
+                  "zh": "我九岁。"
+                },
+                {
+                  "en": "The apple **is** red.",
+                  "zh": "苹果是红的。"
+                },
+                {
+                  "en": "We **are** happy.",
+                  "zh": "我们很开心。"
+                },
+                {
+                  "en": "My mom **is** a nurse.",
+                  "zh": "我妈妈是护士。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "小桥怎么选:\nI 用 am;he、she、it 用 is;you、we、they 用 are"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "She very tall.",
+              "right": "She is very tall.",
+              "why": "中文说“她很高”,不用“是”;\n英语里这座小桥 is 不能少。"
+            },
+            {
+              "type": "chips",
+              "title": "小桥配对",
+              "items": [
+                {
+                  "en": "I am"
+                },
+                {
+                  "en": "you are"
+                },
+                {
+                  "en": "he is"
+                },
+                {
+                  "en": "she is"
+                },
+                {
+                  "en": "it is"
+                },
+                {
+                  "en": "we are"
+                },
+                {
+                  "en": "they are"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "They ___ my friends.",
+          "options": [
+            "is",
+            "are"
+          ],
+          "answer": 1,
+          "explanation": "they(他们)用 are。"
+        },
+        {
+          "type": "choice",
+          "prompt": "“小狗饿了”怎么说?",
+          "context": "小狗饿了。",
+          "options": [
+            "The dog hungry.",
+            "The dog is hungry."
+          ],
+          "answer": 1,
+          "explanation": "英语里要有小桥 is:The dog is hungry。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "我爸爸是医生。",
+          "options": [
+            "a doctor",
+            "is",
+            ".",
+            "My dad"
+          ],
+          "answer": [
+            "My dad",
+            "is",
+            "a doctor",
+            "."
+          ],
+          "explanation": "My dad is a doctor. —— 谁(My dad)+ 小桥(is)+ 是什么(a doctor)。"
+        }
+      ]
+    },
+    {
+      "entryId": 38,
+      "entryTitle": "句型③ 主谓宾 (S + V + O)",
+      "stage": "primary",
+      "title": "小兔吃萝卜",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "sp-svo.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "有的动作要落到一样东西上:\n谁 + 做什么 + 什么东西,三块积木才完整。"
+            },
+            {
+              "type": "sentence",
+              "en": "The rabbit **eats carrots**.",
+              "zh": "小兔子吃胡萝卜。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "谁",
+                "**做什么**",
+                "**什么东西**"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "三块积木",
+              "items": [
+                {
+                  "en": "I **like pandas**.",
+                  "zh": "我喜欢熊猫。"
+                },
+                {
+                  "en": "Mom **makes dumplings**.",
+                  "zh": "妈妈包饺子。"
+                },
+                {
+                  "en": "We **play football**.",
+                  "zh": "我们踢足球。"
+                },
+                {
+                  "en": "Dad **drives a car**.",
+                  "zh": "爸爸开车。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "中文能说“我喜欢!”,\n英语要把东西说出来:I like it. 我喜欢它。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "I like.",
+              "right": "I like it.",
+              "why": "like 后面一定要有东西,\n不知道说什么,就用 it。"
+            },
+            {
+              "type": "chips",
+              "title": "人站到后面要变身",
+              "items": [
+                {
+                  "en": "I → me"
+                },
+                {
+                  "en": "he → him"
+                },
+                {
+                  "en": "she → her"
+                },
+                {
+                  "en": "we → us"
+                },
+                {
+                  "en": "they → them"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "“我喜欢它!”怎么说?",
+          "context": "我喜欢它!",
+          "options": [
+            "I like!",
+            "I like it!"
+          ],
+          "answer": 1,
+          "explanation": "like 后面要有东西,用 it。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "Please help ___.",
+          "options": [
+            "me",
+            "I"
+          ],
+          "answer": 0,
+          "explanation": "站在动作后面的“我”要变成 me。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "我们吃米饭。",
+          "options": [
+            "rice",
+            "We",
+            ".",
+            "eat"
+          ],
+          "answer": [
+            "We",
+            "eat",
+            "rice",
+            "."
+          ],
+          "explanation": "We eat rice. —— 谁(We)+ 做什么(eat)+ 什么东西(rice)。"
+        }
+      ]
+    },
+    {
+      "entryId": 39,
+      "entryTitle": "句型④ 双宾语 (S + V + IO + DO)",
+      "stage": "primary",
+      "title": "妈妈的礼物",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "sp-svoo.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "“给”的句子里有两样:给谁 + 给什么。\n先说人,再说东西!"
+            },
+            {
+              "type": "sentence",
+              "en": "Mom gives **me an apple**.",
+              "zh": "妈妈给我一个苹果。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "谁",
+                "给",
+                "**人**",
+                "**东西**"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "给你、给我",
+              "items": [
+                {
+                  "en": "Please **give me** a pencil.",
+                  "zh": "请给我一支铅笔。"
+                },
+                {
+                  "en": "I **show him** my picture.",
+                  "zh": "我给他看我的画。"
+                },
+                {
+                  "en": "Miss Li **tells us** a story.",
+                  "zh": "李老师给我们讲故事。"
+                },
+                {
+                  "en": "Grandpa **buys me** a kite.",
+                  "zh": "爷爷给我买风筝。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "东西放前面也行,那就要加个 to(buy 要加 for):\nGive the ball to me. 把球给我。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Give a pencil me.",
+              "right": "Give me a pencil.",
+              "why": "不加 to 的时候,\n先说人(me),再说东西(a pencil)。"
+            },
+            {
+              "type": "chips",
+              "title": "会“给”的词",
+              "items": [
+                {
+                  "en": "give 给"
+                },
+                {
+                  "en": "show 给……看"
+                },
+                {
+                  "en": "tell 告诉"
+                },
+                {
+                  "en": "buy 买给"
+                },
+                {
+                  "en": "pass 递给"
+                },
+                {
+                  "en": "send 寄给"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "“请给我一根香蕉”怎么说?",
+          "context": "请给我一根香蕉。",
+          "options": [
+            "Please give me a banana.",
+            "Please give a banana me."
+          ],
+          "answer": 0,
+          "explanation": "先说人(me),再说东西(a banana)。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "Can you show ___ your new bike?",
+          "options": [
+            "I",
+            "me"
+          ],
+          "answer": 1,
+          "explanation": "站在 show 后面的“我”要用 me。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "爸爸每天给我讲故事。",
+          "options": [
+            "a story",
+            "tells",
+            "every day",
+            "Dad",
+            ".",
+            "me"
+          ],
+          "answer": [
+            "Dad",
+            "tells",
+            "me",
+            "a story",
+            "every day",
+            "."
+          ],
+          "explanation": "Dad tells me a story every day. —— 先说给谁(me),再说给什么(a story)。"
+        }
+      ]
+    },
+    {
+      "entryId": 42,
+      "entryTitle": "陈述句 (Declarative Sentence)",
+      "stage": "primary",
+      "title": "说说我的事",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "st-declarative.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "陈述句就是平平常常地把事情告诉别人,\n先说谁,再说做什么,最后点个句号。"
+            },
+            {
+              "type": "sentence",
+              "en": "I **have a red bag**.",
+              "zh": "我有一个红书包。"
+            },
+            {
+              "type": "chips",
+              "title": "说话小规矩",
+              "items": [
+                {
+                  "en": "先说谁"
+                },
+                {
+                  "en": "再说做什么、是什么"
+                },
+                {
+                  "en": "句尾点句号 ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "说说我的事",
+              "items": [
+                {
+                  "en": "**My name is** Lily.",
+                  "zh": "我叫莉莉。"
+                },
+                {
+                  "en": "**I like** noodles.",
+                  "zh": "我喜欢面条。"
+                },
+                {
+                  "en": "**We go** to school by bus.",
+                  "zh": "我们坐公交车上学。"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "想说“不”",
+              "items": [
+                {
+                  "en": "I am not sad.",
+                  "zh": "我不难过。(am、is、are 后面加 not)"
+                },
+                {
+                  "en": "I can't fly.",
+                  "zh": "我不会飞。(can 后面加 not,合起来是 can't)"
+                },
+                {
+                  "en": "I don't like tea.",
+                  "zh": "我不喜欢茶。(别的动作词前面加 don't)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "I no like fish.",
+              "right": "I don't like fish.",
+              "why": "说“不喜欢”要用 don't,\n不能用 no。"
+            },
+            {
+              "type": "chips",
+              "title": "句子里的“不”",
+              "items": [
+                {
+                  "en": "am not"
+                },
+                {
+                  "en": "isn't"
+                },
+                {
+                  "en": "aren't"
+                },
+                {
+                  "en": "can't"
+                },
+                {
+                  "en": "don't"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "哪一句是把事情说出来的陈述句?",
+          "context": "三句话里挑一句。",
+          "options": [
+            "I like pandas.",
+            "Do you like pandas?",
+            "Look at the panda!"
+          ],
+          "answer": 0,
+          "explanation": "I like pandas. 是在告诉别人一件事,句尾是句号。另外两句一个在问,一个在叫人看。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "I ___ like fish.",
+          "options": [
+            "no",
+            "don't"
+          ],
+          "answer": 1,
+          "explanation": "“不喜欢”是 don't like。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "我的猫不是黑色的。",
+          "options": [
+            "black",
+            "isn't",
+            ".",
+            "My cat"
+          ],
+          "answer": [
+            "My cat",
+            "isn't",
+            "black",
+            "."
+          ],
+          "explanation": "My cat isn't black. —— is 后面加 not,就是“不是”。"
+        }
+      ]
+    },
+    {
+      "entryId": 43,
+      "entryTitle": "疑问句 (Interrogative Sentence)",
+      "stage": "primary",
+      "title": "小问号来啦",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "st-interrogative.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "想问问题时,让 is、are、do、can 这些小词跳到最前面,\n句尾画个问号 ?"
+            },
+            {
+              "type": "sentence",
+              "en": "**Are you** hungry?",
+              "zh": "你饿了吗?"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "**Is / Are / Do / Can**",
+                "谁",
+                "其他 ?"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "问一问,答一答",
+              "items": [
+                {
+                  "en": "**Is** this your pen? — Yes, it is.",
+                  "zh": "这是你的钢笔吗?——是的。"
+                },
+                {
+                  "en": "**Can** you swim? — No, I can't.",
+                  "zh": "你会游泳吗?——不会。"
+                },
+                {
+                  "en": "**Do** you have a dog? — Yes, I do.",
+                  "zh": "你有小狗吗?——有。"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "想问“什么、哪里、谁”,问号词站最前",
+              "items": [
+                {
+                  "en": "What is this?",
+                  "zh": "这是什么?"
+                },
+                {
+                  "en": "Where is my cat?",
+                  "zh": "我的猫在哪儿?"
+                },
+                {
+                  "en": "Who is she?",
+                  "zh": "她是谁?"
+                },
+                {
+                  "en": "How old are you?",
+                  "zh": "你几岁了?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "You can swim?",
+              "right": "Can you swim?",
+              "why": "英语问问题,要让 can 跳到前面,\n光加个问号不行。"
+            },
+            {
+              "type": "chips",
+              "title": "问号词",
+              "items": [
+                {
+                  "en": "what 什么"
+                },
+                {
+                  "en": "where 哪里"
+                },
+                {
+                  "en": "who 谁"
+                },
+                {
+                  "en": "how old 几岁"
+                },
+                {
+                  "en": "how many 多少个"
+                },
+                {
+                  "en": "what color 什么颜色"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "___ you like ice cream?",
+          "options": [
+            "Do",
+            "Are"
+          ],
+          "answer": 0,
+          "explanation": "like 是动作词,问的时候请 Do 来帮忙。"
+        },
+        {
+          "type": "choice",
+          "prompt": "想问“我的书在哪里”,用哪个问号词?",
+          "stem": "___ is my book?",
+          "options": [
+            "What",
+            "Where",
+            "Who"
+          ],
+          "answer": 1,
+          "explanation": "where 问“在哪里”。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "你是学生吗?",
+          "options": [
+            "a student",
+            "you",
+            "?",
+            "Are"
+          ],
+          "answer": [
+            "Are",
+            "you",
+            "a student",
+            "?"
+          ],
+          "explanation": "Are you a student? —— are 跳到最前面,句尾是问号。"
+        }
+      ]
+    },
+    {
+      "entryId": 44,
+      "entryTitle": "祈使句 (Imperative Sentence)",
+      "stage": "primary",
+      "title": "老师的口令",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "st-imperative.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "叫别人做事,不用说“你”,\n直接用动作词开头就行!"
+            },
+            {
+              "type": "sentence",
+              "en": "**Stand up**, please.",
+              "zh": "请起立。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "(Please)",
+                "**动作词**",
+                "其他"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "课堂口令",
+              "items": [
+                {
+                  "en": "**Open** your book.",
+                  "zh": "打开你的书。"
+                },
+                {
+                  "en": "**Listen to** me.",
+                  "zh": "听我说。"
+                },
+                {
+                  "en": "**Wash** your hands.",
+                  "zh": "去洗手。"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "想说“别……”,前面加 Don't",
+              "items": [
+                {
+                  "en": "Don't run!",
+                  "zh": "别跑!"
+                },
+                {
+                  "en": "Don't cry.",
+                  "zh": "别哭。"
+                },
+                {
+                  "en": "Don't eat in class.",
+                  "zh": "上课别吃东西。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "No run!",
+              "right": "Don't run!",
+              "why": "叫别人别做某事,\n用 Don't 开头,不用 No。"
+            },
+            {
+              "type": "examples",
+              "title": "还有这样的口令",
+              "items": [
+                {
+                  "en": "**Let's** play!",
+                  "zh": "我们一起玩吧!(Let's = 咱们一起)"
+                },
+                {
+                  "en": "**Be** careful!",
+                  "zh": "小心!(说“要怎么样”,用 Be 开头)"
+                },
+                {
+                  "en": "**Be** quiet in the library.",
+                  "zh": "在图书馆要安静。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "老师想让大家坐下,会说哪一句?",
+          "context": "上课了,老师请大家坐下。",
+          "options": [
+            "Sit down, please.",
+            "You sitting down.",
+            "Sits down, please."
+          ],
+          "answer": 0,
+          "explanation": "口令用动作词原来的样子开头:Sit down。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "___ talk in the library.",
+          "options": [
+            "Don't",
+            "No"
+          ],
+          "answer": 0,
+          "explanation": "“别……”用 Don't 开头。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "请关上门。",
+          "options": [
+            "the door",
+            ".",
+            "close",
+            "Please"
+          ],
+          "answer": [
+            "Please",
+            "close",
+            "the door",
+            "."
+          ],
+          "explanation": "Please close the door. —— please 放前面更有礼貌,后面紧跟动作词 close。"
+        }
+      ]
+    },
+    {
+      "entryId": 45,
+      "entryTitle": "感叹句 (Exclamatory Sentence)",
+      "stage": "primary",
+      "title": "哇,好大的西瓜!",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "st-exclamatory.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "看到让你“哇!”的东西,\n就用 What 或 How 开头,句尾加感叹号 !"
+            },
+            {
+              "type": "sentence",
+              "en": "**What a big** watermelon!",
+              "zh": "好大的西瓜呀!"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "**What a**",
+                "什么样",
+                "东西"
+              ]
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "**How**",
+                "什么样"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "哇!",
+              "items": [
+                {
+                  "en": "**What a** cute panda!",
+                  "zh": "好可爱的熊猫呀!"
+                },
+                {
+                  "en": "**What a** tall giraffe!",
+                  "zh": "好高的长颈鹿呀!"
+                },
+                {
+                  "en": "**How** beautiful!",
+                  "zh": "真漂亮呀!"
+                },
+                {
+                  "en": "**How** cold it is!",
+                  "zh": "好冷啊!"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "后面有东西(熊猫、长颈鹿),用 What a;\n只说什么样(真冷、真美),用 How"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "How a big cake!",
+              "right": "What a big cake!",
+              "why": "后面有东西(cake),\n要用 What a。"
+            },
+            {
+              "type": "compare",
+              "title": "What 还是 How?",
+              "items": [
+                {
+                  "en": "What a big dog!",
+                  "zh": "好大的狗!(后面有东西 dog)"
+                },
+                {
+                  "en": "How big!",
+                  "zh": "好大!(只有什么样 big)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "___ a cute cat!",
+          "options": [
+            "What",
+            "How"
+          ],
+          "answer": 0,
+          "explanation": "后面有 a cute cat(一只可爱的猫),用 What。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "___ hot it is!",
+          "options": [
+            "What",
+            "How"
+          ],
+          "answer": 1,
+          "explanation": "后面只有 hot(热),没有东西,用 How。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "好漂亮的花呀!",
+          "options": [
+            "flower",
+            "a",
+            "!",
+            "What",
+            "beautiful"
+          ],
+          "answer": [
+            "What",
+            "a",
+            "beautiful",
+            "flower",
+            "!"
+          ],
+          "explanation": "What a beautiful flower! —— What a + 什么样(beautiful)+ 东西(flower)。"
+        }
+      ]
+    },
+    {
+      "entryId": 1,
+      "entryTitle": "一般现在时 (Simple Present)",
+      "stage": "primary",
+      "title": "每天都这样",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-present-simple.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "每天都做、常常做的事,\n用动作词原来的样子说就行。"
+            },
+            {
+              "type": "sentence",
+              "en": "I **drink milk** every morning.",
+              "zh": "我每天早上喝牛奶。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "谁",
+                "**动作词**",
+                "every day"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "我们的每一天",
+              "items": [
+                {
+                  "en": "I **walk** to school every day.",
+                  "zh": "我每天走路上学。"
+                },
+                {
+                  "en": "We **play** games after school.",
+                  "zh": "我们放学后玩游戏。"
+                },
+                {
+                  "en": "They **eat** lunch at twelve.",
+                  "zh": "他们十二点吃午饭。"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "他、她、它,动作词加个 s",
+              "items": [
+                {
+                  "en": "I like bananas.",
+                  "zh": "我喜欢香蕉。"
+                },
+                {
+                  "en": "He likes bananas.",
+                  "zh": "他喜欢香蕉。(he 后面 like 加 s)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "My dog like bones.",
+              "right": "My dog likes bones.",
+              "why": "my dog 就是“它”,\n动作词要加 s。"
+            },
+            {
+              "type": "chips",
+              "title": "常常一起出现的时间词",
+              "items": [
+                {
+                  "en": "every day 每天"
+                },
+                {
+                  "en": "always 总是"
+                },
+                {
+                  "en": "often 常常"
+                },
+                {
+                  "en": "sometimes 有时"
+                },
+                {
+                  "en": "on Sundays 每个星期天"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "She ___ to school every day.",
+          "options": [
+            "walk",
+            "walks"
+          ],
+          "answer": 1,
+          "explanation": "she(她)后面的动作词要加 s:walks。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "We ___ football on Sundays.",
+          "options": [
+            "play",
+            "plays"
+          ],
+          "answer": 0,
+          "explanation": "we(我们)后面用原来的样子 play,不加 s。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "我每天读书。",
+          "options": [
+            "every day",
+            "books",
+            "I",
+            ".",
+            "read"
+          ],
+          "answer": [
+            "I",
+            "read",
+            "books",
+            "every day",
+            "."
+          ],
+          "explanation": "I read books every day. —— 每天都做的事,read 用原来的样子。"
+        }
+      ]
+    },
+    {
+      "entryId": 3,
+      "entryTitle": "一般过去时 (Simple Past)",
+      "stage": "primary",
+      "title": "昨天的故事",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-past-simple.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "已经过去的事(昨天、上星期),\n动作词要换上“过去的衣服”:常常是加 ed。"
+            },
+            {
+              "type": "sentence",
+              "en": "I **played** with my cat yesterday.",
+              "zh": "我昨天和猫咪玩了。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "谁",
+                "**动作词 + ed**",
+                "yesterday"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "昨天发生了什么",
+              "items": [
+                {
+                  "en": "We **watched** a cartoon yesterday.",
+                  "zh": "我们昨天看了动画片。"
+                },
+                {
+                  "en": "She **cleaned** her room.",
+                  "zh": "她打扫了房间。"
+                },
+                {
+                  "en": "I **went** to the zoo last Sunday.",
+                  "zh": "上个星期天我去了动物园。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "有些动作词不加 ed,而是大变身:\ngo 变成 went,eat 变成 ate"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "I go to the park yesterday.",
+              "right": "I went to the park yesterday.",
+              "why": "有 yesterday,说的是过去的事,\ngo 要变成 went。"
+            },
+            {
+              "type": "chips",
+              "title": "会大变身的动作词",
+              "items": [
+                {
+                  "en": "go → went"
+                },
+                {
+                  "en": "eat → ate"
+                },
+                {
+                  "en": "see → saw"
+                },
+                {
+                  "en": "have → had"
+                },
+                {
+                  "en": "is → was"
+                },
+                {
+                  "en": "do → did"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "I ___ TV last night.",
+          "options": [
+            "watch",
+            "watched"
+          ],
+          "answer": 1,
+          "explanation": "last night(昨晚)是过去,watch 加 ed。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "Tom ___ an apple yesterday.",
+          "options": [
+            "ate",
+            "eat"
+          ],
+          "answer": 0,
+          "explanation": "yesterday 是过去,eat 要变成 ate。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "我昨天看见了一只小鸟。",
+          "options": [
+            "yesterday",
+            "a bird",
+            ".",
+            "saw",
+            "I"
+          ],
+          "answer": [
+            "I",
+            "saw",
+            "a bird",
+            "yesterday",
+            "."
+          ],
+          "explanation": "I saw a bird yesterday. —— see 的过去样子是 saw。"
+        }
+      ]
+    },
+    {
+      "entryId": 4,
+      "entryTitle": "一般将来时 (Simple Future)",
+      "stage": "primary",
+      "title": "明天去放风筝",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-future-simple.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "还没发生、明天才做的事,\n在动作词前面放个 will。"
+            },
+            {
+              "type": "sentence",
+              "en": "I **will fly** a kite tomorrow.",
+              "zh": "明天我要去放风筝。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "谁",
+                "**will**",
+                "动作词(原来的样子)"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "明天要做的事",
+              "items": [
+                {
+                  "en": "We **will go** to the park tomorrow.",
+                  "zh": "我们明天去公园。"
+                },
+                {
+                  "en": "Mom **will make** a cake.",
+                  "zh": "妈妈会做一个蛋糕。"
+                },
+                {
+                  "en": "It **will be** sunny tomorrow.",
+                  "zh": "明天会是晴天。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "也可以说 be going to,意思是“打算”:\nI am going to swim. 我打算去游泳。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "He will goes home.",
+              "right": "He will go home.",
+              "why": "will 后面的动作词不变身,\n不加 s。"
+            },
+            {
+              "type": "chips",
+              "title": "说以后的小词",
+              "items": [
+                {
+                  "en": "tomorrow 明天"
+                },
+                {
+                  "en": "next week 下个星期"
+                },
+                {
+                  "en": "this weekend 这个周末"
+                },
+                {
+                  "en": "soon 很快"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "I ___ visit Grandma tomorrow.",
+          "options": [
+            "will",
+            "did"
+          ],
+          "answer": 0,
+          "explanation": "tomorrow(明天)还没到,用 will。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "We will ___ a picnic tomorrow.",
+          "options": [
+            "have",
+            "has",
+            "had"
+          ],
+          "answer": 0,
+          "explanation": "will 后面用动作词原来的样子 have。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "他明天会来。",
+          "options": [
+            "tomorrow",
+            "come",
+            "He",
+            ".",
+            "will"
+          ],
+          "answer": [
+            "He",
+            "will",
+            "come",
+            "tomorrow",
+            "."
+          ],
+          "explanation": "He will come tomorrow. —— will + come,come 不加 s。"
+        }
+      ]
+    },
+    {
+      "entryId": 2,
+      "entryTitle": "现在进行时 (Present Continuous)",
+      "stage": "primary",
+      "title": "快看,正在做!",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "tense-present-progressive.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "现在这一刻正在做的事,\n用 am、is、are + 动作词加 ing。"
+            },
+            {
+              "type": "sentence",
+              "en": "Look! The cat **is running**.",
+              "zh": "快看!小猫正在跑。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "谁",
+                "**am / is / are**",
+                "**动作词 + ing**"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "现在正在做",
+              "items": [
+                {
+                  "en": "I **am drawing** a picture.",
+                  "zh": "我正在画画。"
+                },
+                {
+                  "en": "Dad **is cooking**.",
+                  "zh": "爸爸正在做饭。"
+                },
+                {
+                  "en": "The birds **are singing**.",
+                  "zh": "小鸟们正在唱歌。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "看到 now、Look!、Listen!,\n多半就要用 ing 啦"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "I eating an apple.",
+              "right": "I am eating an apple.",
+              "why": "光有 ing 不行,\n前面的 am 不能丢。"
+            },
+            {
+              "type": "chips",
+              "title": "加 ing 变一变",
+              "items": [
+                {
+                  "en": "play → playing"
+                },
+                {
+                  "en": "read → reading"
+                },
+                {
+                  "en": "make → making"
+                },
+                {
+                  "en": "run → running"
+                },
+                {
+                  "en": "swim → swimming"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "Look! The dog ___ in the water.",
+          "options": [
+            "is swimming",
+            "swimming",
+            "swims"
+          ],
+          "answer": 0,
+          "explanation": "Look! 说明现在正在游,要用 is + swimming,am、is、are 不能丢。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "We are ___ football now.",
+          "options": [
+            "play",
+            "playing"
+          ],
+          "answer": 1,
+          "explanation": "are 后面跟加了 ing 的 playing。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "妈妈正在看电视。",
+          "options": [
+            "TV",
+            "watching",
+            "Mom",
+            ".",
+            "is"
+          ],
+          "answer": [
+            "Mom",
+            "is",
+            "watching",
+            "TV",
+            "."
+          ],
+          "explanation": "Mom is watching TV. —— is + watching,表示正在看。"
+        }
+      ]
+    },
+    {
+      "entryId": 21,
+      "entryTitle": "状语从句 (Adverbial Clause)",
+      "stage": "primary",
+      "title": "两句话手拉手",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "clause-adverbial.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "两句话可以用小钩子连起来:\nwhen = 当……的时候,because = 因为。"
+            },
+            {
+              "type": "sentence",
+              "en": "I am happy **when** I see my friends.",
+              "zh": "看到朋友的时候,我很开心。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "一句话",
+                "**when / because**",
+                "另一句话"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "钩子连句子",
+              "items": [
+                {
+                  "en": "I sing **when** I am happy.",
+                  "zh": "我开心的时候会唱歌。"
+                },
+                {
+                  "en": "**When** it rains, I stay at home.",
+                  "zh": "下雨的时候,我待在家里。"
+                },
+                {
+                  "en": "I drink water **because** I am thirsty.",
+                  "zh": "我喝水,因为我渴了。"
+                },
+                {
+                  "en": "We like Miss Wang **because** she is kind.",
+                  "zh": "我们喜欢王老师,因为她很和蔼。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "when 那半句放在前面时,\n中间加个逗号:When it rains, I stay at home."
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Because I am tired, so I go to bed.",
+              "right": "I go to bed because I am tired.",
+              "why": "中文说“因为……所以……”,\n英语只挑一个:用了 because 就不用 so。"
+            },
+            {
+              "type": "compare",
+              "title": "问 Why,答 Because",
+              "items": [
+                {
+                  "en": "Why are you happy?",
+                  "zh": "你为什么开心?"
+                },
+                {
+                  "en": "Because it is my birthday.",
+                  "zh": "因为今天是我的生日。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "—Why do you like summer? —___ I can swim.",
+          "options": [
+            "Because",
+            "When"
+          ],
+          "answer": 0,
+          "explanation": "问 Why(为什么),就用 Because(因为)来回答。"
+        },
+        {
+          "type": "choice",
+          "prompt": "哪一句的意思对?",
+          "context": "下雪的时候,我们堆雪人。",
+          "options": [
+            "When it snows, we make a snowman.",
+            "Because it snows, we make a snowman."
+          ],
+          "answer": 0,
+          "explanation": "“……的时候”是 when;because 是“因为”。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "我喜欢小狗,因为它们很可爱。",
+          "options": [
+            "cute",
+            "because",
+            "I like dogs",
+            ".",
+            "they are"
+          ],
+          "answer": [
+            "I like dogs",
+            "because",
+            "they are",
+            "cute",
+            "."
+          ],
+          "explanation": "I like dogs because they are cute. —— because 把“为什么”挂在后面。"
+        }
+      ]
+    },
+    {
+      "entryId": 66,
+      "entryTitle": "条件句 (Conditional Sentences)",
+      "stage": "primary",
+      "title": "如果……就……",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "clause-if.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "if 就是“如果”。\n如果天晴,我们就去公园!"
+            },
+            {
+              "type": "sentence",
+              "en": "**If** it is sunny, we **will go** to the park.",
+              "zh": "如果天晴,我们就去公园。"
+            },
+            {
+              "type": "formula",
+              "parts": [
+                "**If** 如果的事",
+                "会怎么样(will)"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "如果……就……",
+              "items": [
+                {
+                  "en": "**If** you are hungry, eat a banana.",
+                  "zh": "如果你饿了,就吃根香蕉。"
+                },
+                {
+                  "en": "**If** I finish my homework, I **will** watch TV.",
+                  "zh": "如果我写完作业,我就看电视。"
+                },
+                {
+                  "en": "**If** you mix red and yellow, you get orange.",
+                  "zh": "红色和黄色混在一起,就变成橙色。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "if 那半句放前面,中间加逗号;\n放后面,就不用逗号。"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "If it will snow, we will make a snowman.",
+              "right": "If it snows, we will make a snowman.",
+              "why": "if 那半句里不放 will,\nwill 放在“就会”那半句。"
+            },
+            {
+              "type": "compare",
+              "title": "两半句各管一件事",
+              "items": [
+                {
+                  "en": "If it snows,",
+                  "zh": "如果下雪(先说条件)"
+                },
+                {
+                  "en": "we will make a snowman.",
+                  "zh": "我们就堆雪人(再说会怎样)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "If it ___ tomorrow, I will take an umbrella.",
+          "options": [
+            "rains",
+            "will rain"
+          ],
+          "answer": 0,
+          "explanation": "if 那半句里不用 will,用 rains。"
+        },
+        {
+          "type": "choice",
+          "prompt": "“如果你冷,就穿上外套。”空里填哪个?",
+          "stem": "___ you are cold, put on your coat.",
+          "options": [
+            "If",
+            "Because"
+          ],
+          "answer": 0,
+          "explanation": "“如果”是 if。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "如果你帮我,我会很开心。",
+          "options": [
+            "be happy",
+            "If",
+            ".",
+            "I will",
+            "you help me,"
+          ],
+          "answer": [
+            "If",
+            "you help me,",
+            "I will",
+            "be happy",
+            "."
+          ],
+          "explanation": "If you help me, I will be happy. —— if 半句在前,用逗号隔开;will 在后半句。"
+        }
+      ]
+    },
+    {
+      "entryId": 68,
+      "entryTitle": "高频小词",
+      "stage": "primary",
+      "title": "小个子,大本领",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "vo-high-frequency.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "有些小词天天都能见到:I、you、is、a、and……\n会用它们,就能说出好多句子!"
+            },
+            {
+              "type": "sentence",
+              "en": "**This is** my bike. **It is** red.",
+              "zh": "这是我的自行车,它是红色的。"
+            },
+            {
+              "type": "chips",
+              "title": "天天见的小词",
+              "items": [
+                {
+                  "en": "I"
+                },
+                {
+                  "en": "you"
+                },
+                {
+                  "en": "he"
+                },
+                {
+                  "en": "she"
+                },
+                {
+                  "en": "it"
+                },
+                {
+                  "en": "is"
+                },
+                {
+                  "en": "am"
+                },
+                {
+                  "en": "are"
+                },
+                {
+                  "en": "a"
+                },
+                {
+                  "en": "the"
+                },
+                {
+                  "en": "and"
+                },
+                {
+                  "en": "but"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "用小词说一说",
+              "items": [
+                {
+                  "en": "**I have** two pens **and** a ruler.",
+                  "zh": "我有两支钢笔和一把尺子。"
+                },
+                {
+                  "en": "**Where is** my cat? **It is** under the bed.",
+                  "zh": "我的猫在哪儿?它在床底下。"
+                },
+                {
+                  "en": "**He likes** red, **but** I like blue.",
+                  "zh": "他喜欢红色,可是我喜欢蓝色。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "he、she、it 后面:\nhave 要变成 has,like 要变成 likes"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "I am have a cat.",
+              "right": "I have a cat.",
+              "why": "am 是“是”,have 是“有”,\n一句话里别把它们叠在一起。"
+            },
+            {
+              "type": "compare",
+              "title": "a 还是 an?",
+              "items": [
+                {
+                  "en": "a bird",
+                  "zh": "一只鸟"
+                },
+                {
+                  "en": "an orange",
+                  "zh": "一个橙子(o 开头的音,用 an)"
+                },
+                {
+                  "en": "an elephant",
+                  "zh": "一头大象(e 开头的音,用 an)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "There is ___ egg in the box.",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": 1,
+          "explanation": "egg 开头是 e 的音,用 an。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "My mom ___ a new phone.",
+          "options": [
+            "have",
+            "has"
+          ],
+          "answer": 1,
+          "explanation": "my mom 就是“她”,have 要变成 has。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "我有一个哥哥和一个妹妹。",
+          "options": [
+            "a sister",
+            "and",
+            "I",
+            ".",
+            "have",
+            "a brother"
+          ],
+          "answer": [
+            "I",
+            "have",
+            "a brother",
+            "and",
+            "a sister",
+            "."
+          ],
+          "explanation": "I have a brother and a sister. —— and 把两个人连在一起。"
+        }
+      ]
+    },
+    {
+      "entryId": 69,
+      "entryTitle": "主题词汇",
+      "stage": "primary",
+      "title": "词语一家人",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "vo-themes.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "把同一类的词放在一起记,\n像一家人手拉手,想起一个就带出一串!"
+            },
+            {
+              "type": "sentence",
+              "en": "I like **red**, **blue** and **green**.",
+              "zh": "我喜欢红色、蓝色和绿色。"
+            },
+            {
+              "type": "chips",
+              "title": "颜色一家",
+              "items": [
+                {
+                  "en": "red 红"
+                },
+                {
+                  "en": "blue 蓝"
+                },
+                {
+                  "en": "green 绿"
+                },
+                {
+                  "en": "yellow 黄"
+                },
+                {
+                  "en": "black 黑"
+                },
+                {
+                  "en": "white 白"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "动物一家",
+              "items": [
+                {
+                  "en": "The **monkey** likes bananas.",
+                  "zh": "猴子喜欢香蕉。"
+                },
+                {
+                  "en": "The **rabbit** has long ears.",
+                  "zh": "兔子有长长的耳朵。"
+                },
+                {
+                  "en": "The **panda** is black and white.",
+                  "zh": "熊猫是黑白色的。"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "两家人还能手拉手:\n颜色 + 动物 = a white rabbit 一只白兔"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "I like apple.",
+              "right": "I like apples.",
+              "why": "说喜欢哪一类水果、动物,\n词尾要加 s。"
+            },
+            {
+              "type": "chips",
+              "title": "食物一家",
+              "items": [
+                {
+                  "en": "rice 米饭"
+                },
+                {
+                  "en": "noodles 面条"
+                },
+                {
+                  "en": "egg 鸡蛋"
+                },
+                {
+                  "en": "milk 牛奶"
+                },
+                {
+                  "en": "bread 面包"
+                },
+                {
+                  "en": "apple 苹果"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "哪个词不是动物?",
+          "context": "找一找,哪个词不在“动物一家”里?",
+          "options": [
+            "tiger",
+            "duck",
+            "pencil"
+          ],
+          "answer": 2,
+          "explanation": "pencil 是铅笔,属于“文具一家”。"
+        },
+        {
+          "type": "choice",
+          "prompt": "哪个词和它们是一家?",
+          "context": "red, yellow, blue",
+          "options": [
+            "green",
+            "bread",
+            "bird"
+          ],
+          "answer": 0,
+          "explanation": "red、yellow、blue 都是颜色,green(绿色)也是颜色。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "我喜欢面条和米饭。",
+          "options": [
+            "rice",
+            "noodles",
+            ".",
+            "I like",
+            "and"
+          ],
+          "answer": [
+            "I like",
+            "noodles",
+            "and",
+            "rice",
+            "."
+          ],
+          "explanation": "I like noodles and rice. —— 面条和米饭都是“食物一家”。"
+        }
+      ]
+    },
+    {
+      "entryId": 71,
+      "entryTitle": "词块与搭配 (Collocations)",
+      "stage": "primary",
+      "title": "好朋友词",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "vo-collocations.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "有些词是好朋友,总是一起出现。\n整块记住,说出来才地道!"
+            },
+            {
+              "type": "sentence",
+              "en": "I **brush my teeth** every morning.",
+              "zh": "我每天早上刷牙。"
+            },
+            {
+              "type": "chips",
+              "title": "整块记",
+              "items": [
+                {
+                  "en": "brush my teeth 刷牙"
+                },
+                {
+                  "en": "wash my face 洗脸"
+                },
+                {
+                  "en": "go to bed 睡觉"
+                },
+                {
+                  "en": "have breakfast 吃早饭"
+                },
+                {
+                  "en": "do my homework 做作业"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "好朋友一起出场",
+              "items": [
+                {
+                  "en": "We **have lunch** at school.",
+                  "zh": "我们在学校吃午饭。"
+                },
+                {
+                  "en": "I **go to bed** at nine.",
+                  "zh": "我九点睡觉。"
+                },
+                {
+                  "en": "**Wash your face**, please.",
+                  "zh": "请去洗脸。"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "中文踢、打、下,英语都用 play",
+              "items": [
+                {
+                  "en": "play football",
+                  "zh": "踢足球"
+                },
+                {
+                  "en": "play ping-pong",
+                  "zh": "打乒乓球"
+                },
+                {
+                  "en": "play chess",
+                  "zh": "下棋"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "I look TV every day.",
+              "right": "I watch TV every day.",
+              "why": "“看电视”是 watch TV,\n不用 look。"
+            },
+            {
+              "type": "compare",
+              "title": "都是“看”",
+              "items": [
+                {
+                  "en": "watch TV",
+                  "zh": "看电视"
+                },
+                {
+                  "en": "read a story",
+                  "zh": "看故事书"
+                },
+                {
+                  "en": "look at the picture",
+                  "zh": "看图"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "I ___ TV after dinner.",
+          "options": [
+            "watch",
+            "look",
+            "see"
+          ],
+          "answer": 0,
+          "explanation": "“看电视”是 watch TV。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "I ___ my teeth every night.",
+          "options": [
+            "brush",
+            "wash"
+          ],
+          "answer": 0,
+          "explanation": "“刷牙”是 brush my teeth,牙齿要“刷”。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "我每天七点吃早饭。",
+          "options": [
+            "at seven every day",
+            "have breakfast",
+            ".",
+            "I"
+          ],
+          "answer": [
+            "I",
+            "have breakfast",
+            "at seven every day",
+            "."
+          ],
+          "explanation": "I have breakfast at seven every day. —— “吃早饭”是 have breakfast,整块记。"
+        }
+      ]
+    },
+    {
+      "entryId": 72,
+      "entryTitle": "短语动词 (Phrasal Verbs)",
+      "stage": "primary",
+      "title": "小熊起床啦",
+      "screens": [
+        {
+          "blocks": [
+            {
+              "type": "media",
+              "media": "vo-phrasal-verbs.gif",
+              "caption": "动图"
+            },
+            {
+              "type": "plain",
+              "text": "动作词后面跟个小尾巴,意思就变啦:\nwake 醒 + up = 醒过来。"
+            },
+            {
+              "type": "sentence",
+              "en": "**Wake up**, Little Bear!",
+              "zh": "小熊,快醒醒!"
+            },
+            {
+              "type": "chips",
+              "title": "小尾巴变魔术",
+              "items": [
+                {
+                  "en": "stand up 站起来"
+                },
+                {
+                  "en": "sit down 坐下"
+                },
+                {
+                  "en": "get up 起床"
+                },
+                {
+                  "en": "wake up 醒来"
+                },
+                {
+                  "en": "come in 进来"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "examples",
+              "title": "小熊的早晨",
+              "items": [
+                {
+                  "en": "Little Bear **wakes up**.",
+                  "zh": "小熊醒了。"
+                },
+                {
+                  "en": "He **gets up** quickly.",
+                  "zh": "他赶快起床。"
+                },
+                {
+                  "en": "He **puts on** his red hat.",
+                  "zh": "他戴上红帽子。"
+                },
+                {
+                  "en": "He **turns on** the light.",
+                  "zh": "他打开灯。"
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "一对一对记",
+              "items": [
+                {
+                  "en": "put on",
+                  "zh": "穿上、戴上"
+                },
+                {
+                  "en": "take off",
+                  "zh": "脱下"
+                },
+                {
+                  "en": "turn on",
+                  "zh": "打开(灯、电视)"
+                },
+                {
+                  "en": "turn off",
+                  "zh": "关上(灯、电视)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "mistake",
+              "title": "容易错",
+              "wrong": "Please open the TV.",
+              "right": "Please turn on the TV.",
+              "why": "打开电视、电灯用 turn on,\n不用 open。"
+            },
+            {
+              "type": "examples",
+              "title": "跟我做",
+              "items": [
+                {
+                  "en": "**Pick up** your toys.",
+                  "zh": "把玩具捡起来。"
+                },
+                {
+                  "en": "**Come in**, please.",
+                  "zh": "请进。"
+                },
+                {
+                  "en": "**Get on** the bus.",
+                  "zh": "上车吧。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "小熊从床上起来了,怎么说?",
+          "context": "早上闹钟响了,小熊从床上起来。",
+          "options": [
+            "Little Bear gets up.",
+            "Little Bear sits down."
+          ],
+          "answer": 0,
+          "explanation": "get up 是起床;sit down 是坐下。"
+        },
+        {
+          "type": "choice",
+          "prompt": "选一选,空里填哪个?",
+          "stem": "It's dark. Please ___ the light.",
+          "options": [
+            "turn on",
+            "turn off"
+          ],
+          "answer": 0,
+          "explanation": "天黑了,要打开灯:turn on。"
+        },
+        {
+          "type": "order",
+          "prompt": "把词排成一句话",
+          "context": "请穿上你的鞋子。",
+          "options": [
+            "your shoes",
+            ".",
+            "put on",
+            "Please"
+          ],
+          "answer": [
+            "Please",
+            "put on",
+            "your shoes",
+            "."
+          ],
+          "explanation": "Please put on your shoes. —— put on 是“穿上”,两个词一起记。"
+        }
+      ]
+    }
+  ]
+}

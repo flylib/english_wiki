@@ -129,6 +129,29 @@ export const fetchMap = (stage: string) => get<{ stage: Stage | null; chapters: 
 export const fetchLesson = (id: number, stage?: string, card?: string) => get<Lesson>(`/api/v1/app/lesson/${id}`, { stage, card })
 export const fetchQuiz = (id: number, stage?: string) => get<{ entryId: number; title: string; questions: Question[] }>(`/api/v1/app/quiz/${id}`, { stage })
 
+export interface Word {
+  id: number
+  word: string
+  phonetic: string
+  pos: string
+  meaning: string
+  example: string
+  exampleZh: string
+  stage: string
+  theme: string
+  audioUrl?: string
+}
+
+/** 某学段的单词(lower 连更低学段的一起) */
+export const fetchWords = (stage: string, lower = false) =>
+  get<{ words: Word[] }>('/api/v1/app/words', { stage, lower: lower ? 1 : undefined })
+
+export interface SearchHit { entryId: number; name: string; title: string; summary: string; snippet: string; inStage: boolean }
+export interface WordHit { id: number; word: string; phonetic: string; pos: string; meaning: string; stage: string }
+
+export const search = (q: string, stage: string) =>
+  get<{ entries: SearchHit[]; words: WordHit[] }>('/api/v1/app/search', { q, stage })
+
 /** 复习用的一包题:entries 这些知识点在该学段的题 + wrong 这些错题 */
 export const fetchReviewPack = (stage: string, entries: number[], wrong: number[]) =>
   get<{ questions: Question[] }>('/api/v1/app/review/pack', { stage, entries: entries.join(','), wrong: wrong.join(',') })
