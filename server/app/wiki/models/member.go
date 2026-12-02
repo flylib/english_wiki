@@ -64,6 +64,20 @@ type WikiQuizAttempt struct {
 
 func (WikiQuizAttempt) TableName() string { return "wiki_quiz_attempt" }
 
+// WikiReview 间隔复习的进度:一个学员在一个知识点上复习到第几档、下次哪天复习。
+// 档位和间隔天数由 App 算(app/src/utils/review.ts),这里只存结果;合并时以最近一次复习为准。
+// 学完但从没复习过的知识点没有这一行(App 按学完时间推出第一次复习日期)。
+type WikiReview struct {
+	Id       int       `json:"id" gorm:"primaryKey;autoIncrement"`
+	MemberId int       `json:"memberId" gorm:"uniqueIndex:idx_review_member_entry"`
+	EntryId  int       `json:"entryId" gorm:"uniqueIndex:idx_review_member_entry"`
+	Step     int       `json:"step" gorm:"comment:复习到第几档(到顶 = 已掌握)"`
+	DueAt    time.Time `json:"dueAt" gorm:"comment:下次复习日期"`
+	LastAt   time.Time `json:"lastAt" gorm:"comment:最近一次复习时间"`
+}
+
+func (WikiReview) TableName() string { return "wiki_review" }
+
 // WikiAsk 问 AI 老师的一问一答。每天的提问次数按这张表数。
 type WikiAsk struct {
 	Id        int       `json:"id" gorm:"primaryKey;autoIncrement"`

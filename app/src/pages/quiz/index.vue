@@ -2,6 +2,8 @@
   <!--
     练习(Visora 设计稿 06 答题、07 反馈、08 小结)。三种题型:选择、填空、连词成句。
     第一版没有账号,答案随题下发、当场判;错题记进本机的错题本(store.wrong),阶段 4 的复习从那里出题。
+    复习模式(?mode=review / ?mode=wrong,从"复习"标签页进来):到期的知识点各抽一道题 + 错题本里的题;
+    答完按对错更新那个知识点的复习进度(utils/review.ts),同一次复习里一个知识点只算一次。
   -->
   <view class="quiz" :class="themeClass">
     <view class="quiz__top" :style="{ paddingTop: store.statusBarHeight + 'px' }">
@@ -25,8 +27,8 @@
       <Skel :h="60" :r="16" />
     </view>
     <view v-else-if="error || !questions.length" class="quiz__body quiz__empty">
-      <text class="quiz__empty-title">{{ error ? '没加载出来' : '这个知识点还没有练习题' }}</text>
-      <text class="quiz__empty-text">{{ error || '先去看看下一个知识点吧' }}</text>
+      <text class="quiz__empty-title">{{ error ? '没加载出来' : mode ? '今天没有要复习的题' : '这个知识点还没有练习题' }}</text>
+      <text class="quiz__empty-text">{{ error || (mode ? '学完的知识点过一天就会回来' : '先去看看下一个知识点吧') }}</text>
       <view class="quiz__empty-btn press" @tap="error ? load() : back()">{{ error ? '重试' : '返回' }}</view>
     </view>
 
@@ -57,6 +59,12 @@
             <text class="stat__k">连续学习</text>
           </view>
         </view>
+        <view v-if="mode && graded.size" class="sum-card">
+          <view class="sum-card__main">
+            <text class="sum-card__title">复习了 {{ graded.size }} 个知识点</text>
+            <text class="sum-card__sub">答对的过几天再来,答错的明天再复习一次</text>
+          </view>
+        </view>
         <view v-if="wrongIds.length" class="sum-card">
           <view class="sum-card__main">
             <text class="sum-card__title">{{ wrongIds.length }} 道题进了错题本</text>
@@ -74,7 +82,8 @@
         <view class="sum__btns">
           <view v-if="wrongIds.length" class="sum__btn sum__btn--ghost press" @tap="retryWrong">再做一遍错题</view>
           <view v-if="next" class="sum__btn cta press" @tap="goNext">学下一个</view>
-          <view class="sum__btn sum__btn--ghost press" @tap="home">回首页</view>
+          <view v-if="mode" class="sum__btn cta press" @tap="back()">回复习页</view>
+          <view v-else class="sum__btn sum__btn--ghost press" @tap="home">回首页</view>
         </view>
       </view>
     </scroll-view>
@@ -83,6 +92,7 @@
     <template v-else>
       <scroll-view class="quiz__scroll" :scroll-y="true">
         <view :key="q.id + '-' + round" class="quiz__body q-in">
+          <text v-if="mode" class="q-from">{{ nameOf(q.entryId) }}</text>
           <text class="type-chip">{{ q.typeName }}</text>
           <text class="q-prompt">{{ q.prompt }}</text>
           <text v-if="q.context" class="q-context">{{ q.context }}</text>
@@ -167,15 +177,22 @@ import { computed, onMounted, ref } from 'vue'
 import Taro, { useRouter } from '@tarojs/taro'
 import AppIcon from '../../components/AppIcon.vue'
 import Skel from '../../components/Skel.vue'
-import { fetchQuiz, type MapItem, type Question } from '../../api/app'
+import { fetchQuiz, fetchReviewPack, type MapItem, type Question } from '../../api/app'
 import { errorText } from '../../api/request'
-import { store, loadMap, orderedItems, markLearned, recordAnswer, setLast, streak } from '../../store'
+import { store, loadMap, orderedItems, markLearned, recordAnswer, setLast, streak, dueReviews, wrongList, wrongDue, gradeReview } from '../../store'
 import { usePageTheme } from '../../theme'
 import { back, tap } from '../../utils/nav'
 import { tileText } from '../../utils/lesson'
 
 const router = useRouter()
 const id = Number(router.params.id)
+/** 复习模式:review = 到期知识点 + 错题;wrong = 只练错题;不传 = 做某个知识点的题 */
+const mode = (router.params.mode === 'review' || router.params.mode === 'wrong') ? router.params.mode : ''
+const MAX_DUE = 10
+const MAX_WRONG = 10
+/** 这次复习要更新进度的知识点,和已经更新过的 */
+const dueIds = ref(new Set<number>())
+const graded = ref(new Set<number>())
 
 const all = ref<Question[]>([])
 const questions = ref<Question[]>([])
@@ -199,6 +216,12 @@ async function load () {
   loading.value = true
   error.value = ''
   try {
+    if (mode) {
+      const list = await buildReview()
+      all.value = list
+      start(list)
+      return
+    }
     const [res] = await Promise.all([fetchQuiz(id, store.stage?.code), loadMap()])
     all.value = res.questions
     start(res.questions)
@@ -209,6 +232,33 @@ async function load () {
   }
 }
 onMounted(load)
+
+/** 复习这一组题:到期的知识点各抽一道(优先不在错题本里的,按复习档位轮换),再接上错题 */
+async function buildReview (): Promise<Question[]> {
+  await loadMap()
+  const due = mode === 'review' ? dueReviews.value.filter(r => (r.item.quizCount || 0) > 0).slice(0, MAX_DUE) : []
+  const wrongs = mode === 'wrong' ? wrongList.value.slice(0, 30) : wrongDue.value.slice(0, MAX_WRONG)
+  if (!due.length && !wrongs.length) return []
+  const res = await fetchReviewPack(store.stage?.code || '', due.map(r => r.item.entryId), wrongs.map(w => w.questionId))
+  const wrongSet = new Set(wrongs.map(w => w.questionId))
+  const list: Question[] = []
+  for (const r of due) {
+    const mine = res.questions.filter(q => q.entryId === r.item.entryId)
+    const fresh = mine.filter(q => !wrongSet.has(q.id))
+    const pool = fresh.length ? fresh : mine
+    if (pool.length) list.push(pool[r.state.step % pool.length])
+  }
+  const byId = new Map(res.questions.map(q => [q.id, q]))
+  for (const w of wrongs) {
+    const q = byId.get(w.questionId)
+    if (q && !list.includes(q)) list.push(q)
+  }
+  dueIds.value = new Set(due.map(r => r.item.entryId))
+  graded.value = new Set()
+  return list
+}
+
+const nameOf = (entryId: number) => orderedItems.value.find(i => i.entryId === entryId)?.name || '错题'
 
 function start (list: Question[]) {
   questions.value = list
@@ -280,7 +330,13 @@ function submit () {
   isRight.value = check()
   judged.value = true
   results.value = { ...results.value, [q.value.id]: isRight.value }
-  recordAnswer(q.value.id, id, isRight.value)
+  const eid = q.value.entryId || id
+  recordAnswer(q.value.id, eid, isRight.value)
+  // 复习:这个知识点这次第一次被考到,按对错更新复习进度
+  if (mode && dueIds.value.has(eid) && !graded.value.has(eid)) {
+    gradeReview(eid, isRight.value)
+    graded.value = new Set([...graded.value, eid])
+  }
 }
 
 function nextQ () {
@@ -292,7 +348,7 @@ function nextQ () {
   }
   elapsed.value = Math.round((Date.now() - started.value) / 1000)
   done.value = true
-  markLearned(id)
+  if (!mode) markLearned(id)
 }
 
 function optClass (i: number) {
@@ -626,5 +682,13 @@ const { themeClass, c } = usePageTheme()
   &__main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
   &__title { font-size: 16px; font-weight: 600; color: $text; }
   &__sub { font-size: 13px; color: $sub; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+}
+
+.q-from {
+  align-self: flex-start;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: $accent-text;
+  margin-bottom: -4px;
 }
 </style>

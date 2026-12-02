@@ -280,3 +280,72 @@ func TestMockTeacher(t *testing.T) {
 	}
 	t.Logf("checked %s entries", strconv.Itoa(len(ids)))
 }
+
+func TestReviewSync(t *testing.T) {
+	db := openDB(t, repoCopy(t))
+	if err := Migrate(db); err != nil {
+		t.Fatal(err)
+	}
+	now := time.Now().Truncate(time.Millisecond)
+	SendCode(db, testCfg(), "13812345678", now)
+	m, err := VerifyCode(db, "13812345678", "1234", now)
+	if err != nil {
+		t.Fatal(err)
+	}
+	day := 24 * time.Hour
+	r1 := ReviewItem{Step: 1, Due: now.Add(3 * day).UnixMilli(), Last: now.UnixMilli()}
+	if err := SaveReview(db, m.Id, 5, r1); err != nil {
+		t.Fatal(err)
+	}
+	// 更早的一次复习不能覆盖
+	old := ReviewItem{Step: 0, Due: now.Add(day).UnixMilli(), Last: now.Add(-day).UnixMilli()}
+	if err := SaveReview(db, m.Id, 5, old); err != nil {
+		t.Fatal(err)
+	}
+	s, _ := LoadSnapshot(db, m.Id)
+	if s.Review["5"] != r1 {
+		t.Fatalf("更早的复习记录覆盖了更新的: %+v", s.Review["5"])
+	}
+	// 合并:本机更新的进来,本机更旧的不动;合并两次结果一样
+	newer := ReviewItem{Step: 2, Due: now.Add(7 * day).UnixMilli(), Last: now.Add(time.Hour).UnixMilli()}
+	local := LocalState{Review: map[string]ReviewItem{"5": old, "6": newer}}
+	for i := 0; i < 2; i++ {
+		if err := MergeLocal(db, m.Id, local); err != nil {
+			t.Fatal(err)
+		}
+	}
+	s, _ = LoadSnapshot(db, m.Id)
+	if s.Review["5"] != r1 || s.Review["6"] != newer {
+		t.Fatalf("合并结果不对: %+v", s.Review)
+	}
+	if err := SaveReview(db, m.Id, 0, r1); err == nil {
+		t.Error("缺知识点 id 应该报错")
+	}
+	ClearProgress(db, m.Id)
+	s, _ = LoadSnapshot(db, m.Id)
+	if len(s.Review) != 0 {
+		t.Errorf("清空学习记录时复习进度也要清掉: %+v", s.Review)
+	}
+
+	// 知识地图带题数:初中"现在完成时"有 3 道题
+	stages, _ := LoadStages(db)
+	st := FindStage(stages, "junior")
+	chapters, err := BuildMap(db, st.Code, st.CefrMin, st.CefrMax)
+	if err != nil {
+		t.Fatal(err)
+	}
+	found := false
+	for _, ch := range chapters {
+		for _, it := range ch.Items {
+			if it.EntryId == 5 {
+				found = true
+				if it.QuizCount != 3 {
+					t.Errorf("现在完成时初中题数应该是 3,实际 %d", it.QuizCount)
+				}
+			}
+		}
+	}
+	if !found {
+		t.Error("初中地图里没找到现在完成时")
+	}
+}

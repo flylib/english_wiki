@@ -21,6 +21,7 @@ func Migrate(db *gorm.DB) error {
 		&models.WikiProgress{},
 		&models.WikiQuizAttempt{},
 		&models.WikiAsk{},
+		&models.WikiReview{},
 	); err != nil {
 		return err
 	}

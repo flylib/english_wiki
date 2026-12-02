@@ -24,6 +24,8 @@ type MapItem struct {
 	CefrMax int      `json:"cefrMax"`
 	Group   string   `json:"group,omitempty"`
 	Tags    []string `json:"tags,omitempty"`
+	// 这个学段能做的练习题数(该学段的题 + 通用题);复习时没有题的知识点改成"自己回想"
+	QuizCount int `json:"quizCount"`
 }
 
 // MapChapter 地图上的一章
@@ -66,6 +68,26 @@ func BuildMap(db *gorm.DB, stage string, min, max int) ([]MapChapter, error) {
 			carded[id] = true
 		}
 	}
+	quiz := map[int]int{}
+	{
+		type cnt struct {
+			EntryId int
+			N       int
+		}
+		var cs []cnt
+		qq := db.Model(&models.WikiQuestion{}).Select("entry_id, count(*) AS n").Where("status = ?", "published")
+		if stage != "" {
+			qq = qq.Where("stage in ?", []string{stage, ""})
+		} else {
+			qq = qq.Where("stage = ?", "")
+		}
+		if err := qq.Group("entry_id").Scan(&cs).Error; err != nil {
+			return nil, err
+		}
+		for _, c := range cs {
+			quiz[c.EntryId] = c.N
+		}
+	}
 	if min > 0 && max > 0 {
 		cond := db.Where("cefr_max >= ? AND cefr_min <= ?", min, max)
 		if len(carded) > 0 {
@@ -96,7 +118,7 @@ func BuildMap(db *gorm.DB, stage string, min, max int) ([]MapChapter, error) {
 	}
 
 	toItem := func(r mapEntryRow, name, group string) MapItem {
-		it := MapItem{EntryId: r.Id, Name: name, Title: r.Title, Summary: r.Summary, CefrMin: r.CefrMin, CefrMax: r.CefrMax, Group: group}
+		it := MapItem{EntryId: r.Id, Name: name, Title: r.Title, Summary: r.Summary, CefrMin: r.CefrMin, CefrMax: r.CefrMax, Group: group, QuizCount: quiz[r.Id]}
 		if carded[r.Id] {
 			it.Tags = append(it.Tags, "讲解卡")
 		}

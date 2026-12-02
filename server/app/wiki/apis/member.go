@@ -234,6 +234,29 @@ func (e Member) ClearProgress(c *gin.Context) {
 	e.OK(nil, "已清空")
 }
 
+// Review 上报一个知识点的复习进度 {entryId, step, due, last}(档位和日期由 App 算)
+func (e Member) Review(c *gin.Context) {
+	e.MakeContext(c)
+	var req struct {
+		EntryId int `json:"entryId"`
+		service.ReviewItem
+	}
+	if err := c.ShouldBindJSON(&req); err != nil {
+		e.Error(422, err, "参数错误")
+		return
+	}
+	db, err := e.GetOrm()
+	if err != nil {
+		e.fail(err, "服务暂时不可用")
+		return
+	}
+	if err := service.SaveReview(db, memberId(c), req.EntryId, req.ReviewItem); err != nil {
+		e.fail(err, "复习记录保存失败")
+		return
+	}
+	e.OK(nil, "")
+}
+
 // Attempt 上报一道题的对错 {questionId, entryId, right}
 func (e Member) Attempt(c *gin.Context) {
 	e.MakeContext(c)

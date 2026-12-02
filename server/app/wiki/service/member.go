@@ -324,6 +324,13 @@ type LastItem struct {
 	Name    string `json:"name"`
 }
 
+// ReviewItem 一个知识点的复习进度:第几档、下次复习、最近一次复习(毫秒)
+type ReviewItem struct {
+	Step int   `json:"step"`
+	Due  int64 `json:"due"`
+	Last int64 `json:"last"`
+}
+
 // Snapshot 一个学员的全部学习记录,App 登录后用它覆盖本机
 type Snapshot struct {
 	Member   *models.WikiMember      `json:"member"`
@@ -331,6 +338,7 @@ type Snapshot struct {
 	Feedback map[string]FeedbackItem `json:"feedback"`
 	Wrong    map[string]WrongItem    `json:"wrong"`
 	Last     *LastItem               `json:"last"`
+	Review   map[string]ReviewItem   `json:"review"`
 }
 
 // LocalState App 本机的学习记录,登录时合并上来
@@ -340,6 +348,7 @@ type LocalState struct {
 	Feedback map[string]FeedbackItem `json:"feedback"`
 	Wrong    map[string]WrongItem    `json:"wrong"`
 	Last     *LastItem               `json:"last"`
+	Review   map[string]ReviewItem   `json:"review"`
 }
 
 func LoadSnapshot(db *gorm.DB, memberId int) (*Snapshot, error) {
@@ -347,7 +356,7 @@ func LoadSnapshot(db *gorm.DB, memberId int) (*Snapshot, error) {
 	if err := db.First(&m, memberId).Error; err != nil {
 		return nil, err
 	}
-	s := &Snapshot{Member: &m, Learned: map[string]int64{}, Feedback: map[string]FeedbackItem{}, Wrong: map[string]WrongItem{}}
+	s := &Snapshot{Member: &m, Learned: map[string]int64{}, Feedback: map[string]FeedbackItem{}, Wrong: map[string]WrongItem{}, Review: map[string]ReviewItem{}}
 	var ps []models.WikiProgress
 	if err := db.Where("member_id = ?", memberId).Find(&ps).Error; err != nil {
 		return nil, err
@@ -378,7 +387,35 @@ func LoadSnapshot(db *gorm.DB, memberId int) (*Snapshot, error) {
 	if m.LastEntryId > 0 {
 		s.Last = &LastItem{EntryId: m.LastEntryId, Name: m.LastName}
 	}
+	var rs []models.WikiReview
+	if err := db.Where("member_id = ?", memberId).Find(&rs).Error; err != nil {
+		return nil, err
+	}
+	for _, r := range rs {
+		s.Review[strconv.Itoa(r.EntryId)] = ReviewItem{Step: r.Step, Due: r.DueAt.UnixMilli(), Last: r.LastAt.UnixMilli()}
+	}
 	return s, nil
+}
+
+// SaveReview 存一个知识点的复习进度;账号里已有更新的(最近一次复习更晚)就不覆盖
+func SaveReview(db *gorm.DB, memberId, entryId int, it ReviewItem) error {
+	if entryId <= 0 || it.Last <= 0 || it.Step < 0 || it.Step > 20 {
+		return userErr(422, "复习记录不完整")
+	}
+	return saveReview(db, memberId, entryId, it)
+}
+
+func saveReview(tx *gorm.DB, memberId, entryId int, it ReviewItem) error {
+	var r models.WikiReview
+	if err := tx.Where("member_id = ? AND entry_id = ?", memberId, entryId).Limit(1).Find(&r).Error; err != nil {
+		return err
+	}
+	last := time.UnixMilli(it.Last)
+	if r.Id > 0 && !last.After(r.LastAt) {
+		return nil
+	}
+	r.MemberId, r.EntryId, r.Step, r.DueAt, r.LastAt = memberId, entryId, it.Step, time.UnixMilli(it.Due), last
+	return tx.Save(&r).Error
 }
 
 // ProgressInput 上报一个知识点的进度:学完了,或者"看懂了吗"选了什么
@@ -438,7 +475,8 @@ func RecordAttempt(db *gorm.DB, memberId, questionId, entryId int, right bool, n
 }
 
 // MergeLocal 把 App 本机的记录合并进账号,可以重复调用(结果一样):
-// 学完时间取更早的;"看懂了吗"取更晚的;本机错题如果比账号里这道题最近一次作答还新,就补一条"答错";
+// 学完时间取更早的;"看懂了吗"取更晚的;复习进度取最近一次复习的那份;
+// 本机错题如果比账号里这道题最近一次作答还新,就补一条"答错";
 // 学段和"最近在学"以本机为准(就是用户现在这台设备上的选择)。
 func MergeLocal(db *gorm.DB, memberId int, in LocalState) error {
 	return db.Transaction(func(tx *gorm.DB) error {
@@ -497,6 +535,15 @@ func MergeLocal(db *gorm.DB, memberId int, in LocalState) error {
 				}
 			}
 		}
+		for k, it := range in.Review {
+			id, err := strconv.Atoi(k)
+			if err != nil || id <= 0 || it.Last <= 0 || it.Step < 0 || it.Step > 20 {
+				continue
+			}
+			if err := saveReview(tx, memberId, id, it); err != nil {
+				return err
+			}
+		}
 		updates := map[string]interface{}{}
 		if in.Stage != "" {
 			updates["stage"] = truncate(in.Stage, 16)
@@ -518,6 +565,9 @@ func ClearProgress(db *gorm.DB, memberId int) error {
 			return err
 		}
 		if err := tx.Where("member_id = ?", memberId).Delete(&models.WikiQuizAttempt{}).Error; err != nil {
+			return err
+		}
+		if err := tx.Where("member_id = ?", memberId).Delete(&models.WikiReview{}).Error; err != nil {
 			return err
 		}
 		return tx.Model(&models.WikiMember{}).Where("id = ?", memberId).

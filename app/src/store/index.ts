@@ -4,8 +4,9 @@ import type { Stage, MapChapter, MapItem } from '../api/app'
 import { fetchMap } from '../api/app'
 import { cacheGet, cacheSet } from '../utils/cache'
 import { setAuth } from '../api/request'
+import { initialReview, gradeReview as nextReview, isDue, isMastered, dayStart, type ReviewState } from '../utils/review'
 import {
-  mergeLocal, postProgress, postAttempt, clearProgress, updateMe,
+  mergeLocal, postProgress, postAttempt, postReview, clearProgress, updateMe,
   type Member, type Snapshot, type LocalState, type LoginResp
 } from '../api/member'
 
@@ -22,6 +23,7 @@ const TOKEN_KEY = 'wiki.token'
 const MEMBER_KEY = 'wiki.member'
 const MOCK_KEY = 'wiki.mockId'
 const AGREE_KEY = 'wiki.agree'
+const REVIEW_KEY = 'wiki.review'
 
 /** 用户协议和隐私政策的版本;改了内容就换版本号,用户要重新同意 */
 export const AGREE_VERSION = '2026-11-28'
@@ -57,6 +59,8 @@ export const store = reactive({
   wrong: read<Record<string, { entryId: number; at: number }>>(WRONG_KEY, {}),
   /** 讲解卡底部"看懂了吗":entryId → got / not,和看的是哪个学段的卡 */
   feedback: read<Record<string, { v: 'got' | 'not'; card: string; at: number }>>(FEEDBACK_KEY, {}),
+  /** 间隔复习:entryId → 第几档、下次哪天、最近一次复习(规则见 utils/review.ts);学完没复习过的没有 */
+  review: read<Record<string, ReviewState>>(REVIEW_KEY, {}),
 
   /** 学员登录令牌和账号信息;没登录是空 */
   token: read<string>(TOKEN_KEY, ''),
@@ -95,10 +99,12 @@ function clearLocal () {
   store.last = null
   store.wrong = {}
   store.feedback = {}
+  store.review = {}
   write(LEARNED_KEY, {})
   write(LAST_KEY, null)
   write(WRONG_KEY, {})
   write(FEEDBACK_KEY, {})
+  write(REVIEW_KEY, {})
 }
 
 /** 清空学习记录;登录了连账号里的一起清 */
@@ -144,7 +150,8 @@ function localState (): LocalState {
     learned: store.learned,
     feedback: store.feedback,
     wrong: store.wrong,
-    last: store.last
+    last: store.last,
+    review: store.review
   }
 }
 
@@ -156,6 +163,8 @@ function applySnapshot (s: Snapshot) {
   store.feedback = s.feedback || {}
   store.wrong = s.wrong || {}
   store.last = s.last
+  store.review = s.review || {}
+  write(REVIEW_KEY, store.review)
   write(LEARNED_KEY, store.learned)
   write(FEEDBACK_KEY, store.feedback)
   write(WRONG_KEY, store.wrong)
@@ -278,3 +287,60 @@ export const streak = computed(() => {
   }
   return n
 })
+
+// ---------- 间隔复习 ----------
+
+/** 一个知识点的复习进度;学完没复习过的按学完时间推出来;没学完的是 null */
+export function reviewOf (entryId: number): ReviewState | null {
+  const r = store.review[entryId]
+  if (r) return r
+  const at = store.learned[entryId]
+  return at ? initialReview(at) : null
+}
+
+/** 复习了一次:记得(答对)往后推一档,忘了(答错)从第 1 天重来 */
+export function gradeReview (entryId: number, ok: boolean) {
+  const cur = reviewOf(entryId) || initialReview(Date.now())
+  const next = nextReview(cur, ok)
+  store.review = { ...store.review, [entryId]: next }
+  write(REVIEW_KEY, store.review)
+  remote(() => postReview(entryId, next))
+}
+
+export interface ReviewEntry { item: MapItem; state: ReviewState }
+
+/** 当前学段学完的知识点(不算各章总览)和它们的复习进度 */
+export const reviewPool = computed<ReviewEntry[]>(() => {
+  const out: ReviewEntry[] = []
+  for (const item of knowledgeItems.value) {
+    const state = reviewOf(item.entryId)
+    if (state) out.push({ item, state })
+  }
+  return out
+})
+
+/** 今天该复习的,早到期的排前面 */
+export const dueReviews = computed(() =>
+  reviewPool.value.filter(r => isDue(r.state)).sort((a, b) => a.state.due - b.state.due))
+
+export const masteredCount = computed(() => reviewPool.value.filter(r => isMastered(r.state)).length)
+
+/** 明天到期的、未来 7 天(不含今天)到期的 */
+export const upcoming = computed(() => {
+  const today = dayStart(Date.now())
+  const day = 24 * 60 * 60 * 1000
+  const later = reviewPool.value.filter(r => !isMastered(r.state) && r.state.due > today)
+  return {
+    tomorrow: later.filter(r => r.state.due <= today + day).length,
+    week: later.filter(r => r.state.due <= today + 7 * day).length
+  }
+})
+
+/** 错题本:最早错的排前面 */
+export const wrongList = computed(() =>
+  Object.entries(store.wrong)
+    .map(([id, w]) => ({ questionId: Number(id), entryId: w.entryId, at: w.at }))
+    .sort((a, b) => a.at - b.at))
+
+/** 进每日复习的错题:今天之前错的(今天刚错的明天再考,和做题反馈里说的一致);"只练错题"不受这个限制 */
+export const wrongDue = computed(() => wrongList.value.filter(w => w.at < dayStart(Date.now())))

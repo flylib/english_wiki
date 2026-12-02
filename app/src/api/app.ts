@@ -22,6 +22,8 @@ export interface MapItem {
   cefrMax: number
   group?: string
   tags?: string[]
+  /** 这个学段能做的练习题数;复习时没有题的知识点改成"自己回想" */
+  quizCount?: number
 }
 
 export interface MapChapter {
@@ -110,6 +112,8 @@ export interface Lesson {
 /** 练习题(server/app/wiki/service/question.go)。第一版答案随题下发,App 里判对错 */
 export interface Question {
   id: number
+  /** 属于哪个知识点(复习时一组题来自不同知识点) */
+  entryId: number
   type: 'choice' | 'fill' | 'order'
   typeName: string
   prompt: string
@@ -124,6 +128,10 @@ export const fetchStages = () => get<Stage[]>('/api/v1/app/stages')
 export const fetchMap = (stage: string) => get<{ stage: Stage | null; chapters: MapChapter[] }>('/api/v1/app/map', { stage })
 export const fetchLesson = (id: number, stage?: string, card?: string) => get<Lesson>(`/api/v1/app/lesson/${id}`, { stage, card })
 export const fetchQuiz = (id: number, stage?: string) => get<{ entryId: number; title: string; questions: Question[] }>(`/api/v1/app/quiz/${id}`, { stage })
+
+/** 复习用的一包题:entries 这些知识点在该学段的题 + wrong 这些错题 */
+export const fetchReviewPack = (stage: string, entries: number[], wrong: number[]) =>
+  get<{ questions: Question[] }>('/api/v1/app/review/pack', { stage, entries: entries.join(','), wrong: wrong.join(',') })
 
 const CEFR = ['', 'Pre-A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2']
 export const cefrText = (min: number, max: number) =>

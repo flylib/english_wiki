@@ -53,7 +53,7 @@ test: ## 后端测试(内容拆块对仓库数据库里全部条目做回归)
 
 # go-admin-db.db 是随仓库提交的内容主库,本地测试登录产生的学员数据不能跟着提交
 db-clean-members: ## 清空数据库里的学员数据(账号、验证码、进度、作答、AI 提问);提交 go-admin-db.db 前跑
-	@cd $(SERVER_DIR) && sqlite3 go-admin-db.db "DELETE FROM wiki_member; DELETE FROM wiki_sms_code; DELETE FROM wiki_progress; DELETE FROM wiki_quiz_attempt; DELETE FROM wiki_ask; DELETE FROM sqlite_sequence WHERE name IN ('wiki_member','wiki_sms_code','wiki_progress','wiki_quiz_attempt','wiki_ask'); VACUUM;" \
+	@cd $(SERVER_DIR) && sqlite3 go-admin-db.db "DELETE FROM wiki_member; DELETE FROM wiki_sms_code; DELETE FROM wiki_progress; DELETE FROM wiki_quiz_attempt; DELETE FROM wiki_ask; DELETE FROM wiki_review; DELETE FROM sqlite_sequence WHERE name IN ('wiki_member','wiki_sms_code','wiki_progress','wiki_quiz_attempt','wiki_ask','wiki_review'); VACUUM;" \
 	  && echo "✔ 学员数据已清空"
 
 # ---------- 构建 / 其他 ----------

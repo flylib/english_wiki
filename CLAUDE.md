@@ -27,7 +27,7 @@ english_wiki/
 - `wiki_card` 讲解卡(models/learn.go):知识点 × 学段唯一一张,`screens` 存"屏 → 内容块"JSON(块类型见 `service/card.go`);没卡的学段 App 回落到 Markdown 正文。"没看懂 → 换个更简单的讲法"= 取更低学段里最近的一张卡,不单独存简单版
 - `wiki_question` 练习题:choice / fill / order 三种,`stage` 为空 = 通用;选项和答案按题型存 JSON(`service/question.go`)
 - `wiki_media` 媒体:文件在 `server/static/uploads/年月/`,DB 存相对路径,对外 `/api/v1/media/<path>`(不用登录)。**uploads 目录随仓库提交**(和 go-admin-db.db 一样是内容的一部分)
-- 学员(阶段 3,models/member.go):`wiki_member`(手机号只存哈希 + 打码,小程序存 openid)、`wiki_sms_code`、`wiki_progress`(学完 / 看懂了吗)、`wiki_quiz_attempt`(错题本 = 每题最近一次答错)、`wiki_ask`(AI 提问,按它数每日次数)。**这些是用户数据,不能跟着 go-admin-db.db 提交**:提交数据库前跑 `make db-clean-members`
+- 学员(阶段 3,models/member.go):`wiki_member`(手机号只存哈希 + 打码,小程序存 openid)、`wiki_sms_code`、`wiki_progress`(学完 / 看懂了吗)、`wiki_quiz_attempt`(错题本 = 每题最近一次答错)、`wiki_ask`(AI 提问,按它数每日次数)、`wiki_review`(间隔复习进度:档位、下次复习日期、最近一次复习)。**这些是用户数据,不能跟着 go-admin-db.db 提交**:提交数据库前跑 `make db-clean-members`
 - seed 数据在 `app/wiki/service/seed_levels.go`、`seed_content.go`(仅空库兜底样例);**内容主库是仓库自带的 go-admin-db.db**(16 时态 + 从句三类等全量内容,经管理后台/API 维护)
 
 ## 启动(根目录 Makefile)
@@ -55,10 +55,11 @@ make deps       # go mod download + Web 的 pnpm install + App 的 npm install(�
 
 ## App / 小程序(app/)
 
-- 页面:`pages/index`(四个标签常驻一页:首页 / 知识地图 / 复习 / 我的,加悬浮底栏和右侧 AI 按钮)、`pages/welcome`(选学段)、`pages/lesson`(讲解页:有讲解卡就分屏 + "看懂了吗",没有就是 Markdown 拆块)、`pages/quiz`(练习 → 反馈 → 小结)、`pages/login`(手机号验证码 / 小程序微信登录)、`pages/ai`(AI 老师对话,从讲解页进来带知识点)、`pages/agreement`(用户协议 / 隐私政策,开发版草稿)。首次打开或协议改版要先同意(`components/Consent.vue`,版本号 `AGREE_VERSION` 在 store)。
+- 页面:`pages/index`(四个标签常驻一页:首页 / 知识地图 / 复习 / 我的,加悬浮底栏和右侧 AI 按钮)、`pages/welcome`(选学段)、`pages/lesson`(讲解页:有讲解卡就分屏 + "看懂了吗",没有就是 Markdown 拆块)、`pages/quiz`(练习 → 反馈 → 小结;`?mode=review` 每日复习、`?mode=wrong` 只练错题)、`pages/login`(手机号验证码 / 小程序微信登录)、`pages/ai`(AI 老师对话,从讲解页进来带知识点)、`pages/agreement`(用户协议 / 隐私政策,开发版草稿)。首次打开或协议改版要先同意(`components/Consent.vue`,版本号 `AGREE_VERSION` 在 store)。
 - 学段决定主题:小学 kids 橙、初中/高中 teen 蓝、大学/研究生 pro 青绿。色板在 `src/app.scss` 的 `.theme-*`,JS 里用的在 `src/theme/index.ts`,两边一起改。
 - 不登录也能学:学段、学完的知识点、最近在学、错题本(`wiki.wrong`)、"看懂了吗"(`wiki.feedback`)先存在本机(`src/store/index.ts`,键 `wiki.*`)。登录后每次记录顺手上报;启动和登录时调 `POST /app/progress/merge` 把本机整体合并进账号再拉回(合并可重复:学完取早、看懂了吗取晚、学段和最近在学以本机为准)。退出登录清本机;令牌过期只丢令牌、跳登录页。
 - 讲解和知识地图有本机缓存(`utils/cache.ts`):先显示缓存再刷新,没网时缓存兜底。
+- 复习(阶段 4,"复习"标签页 `tabs/ReviewTab.vue`):学完的知识点在第 1、3、7、15、30 天回来,答对推一档、答错从第 1 天重来、过完最后一档算掌握(规则只在 `utils/review.ts`,后端只存结果)。进度存本机 `wiki.review`,学完没复习过的没有记录、按学完时间推出第一次复习;登录后上报 `POST /app/review`,合并时取最近一次复习的那份。每日复习 = 到期知识点各抽一道题(知识地图的 `quizCount` > 0 的)+ 今天之前错的错题;没题的知识点在复习页直接点"记得 / 忘了"。题从 `GET /app/review/pack?stage=&entries=&wrong=` 一次取(不用登录)。
 - 数据接口是后端 `/api/v1/app/*`(`server/app/wiki/router/app.go` 挂在 routerNoCheckRole)。读内容不用登录;学员接口(`/me`、`/progress*`、`/quiz/attempt`、`/ask*`)挂 `apis.MemberAuth`,用**学员令牌**(HS256,密钥 `WIKI_MEMBER_SECRET`,和后台管理员的 jwt 分开,互不通用),失败返回 code 401:
   - `GET /app/stages` 五个学段及 CEFR 区间(年级来自 `wiki_level` 的 grade 体系,启动时补了"研究生"档 GRAD)
   - `GET /app/map?stage=` 知识地图:章 → 知识点;直接挂在章上的条目是该章总览(intro)

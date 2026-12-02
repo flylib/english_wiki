@@ -14,6 +14,7 @@ export interface Member {
 export interface FeedbackItem { v: 'got' | 'not'; card: string; at: number }
 export interface WrongItem { entryId: number; at: number }
 export interface LastItem { entryId: number; name: string }
+export interface ReviewItem { step: number; due: number; last: number }
 
 /** 账号里的全部学习记录,结构和本机存储一样(时间都是毫秒) */
 export interface Snapshot {
@@ -22,6 +23,7 @@ export interface Snapshot {
   feedback: Record<string, FeedbackItem>
   wrong: Record<string, WrongItem>
   last: LastItem | null
+  review: Record<string, ReviewItem>
 }
 
 export interface LocalState {
@@ -30,6 +32,7 @@ export interface LocalState {
   feedback: Record<string, FeedbackItem>
   wrong: Record<string, WrongItem>
   last: LastItem | null
+  review: Record<string, ReviewItem>
 }
 
 export interface LoginResp { token: string; expire: number; member: Member }
@@ -53,6 +56,9 @@ export const mergeLocal = (local: LocalState) =>
 
 export const postProgress = (data: { entryId: number; learned?: boolean; feedback?: string; card?: string; name?: string }) =>
   request<null>('POST', '/api/v1/app/progress', { data, auth: true })
+
+export const postReview = (entryId: number, r: ReviewItem) =>
+  request<null>('POST', '/api/v1/app/review', { data: { entryId, ...r }, auth: true })
 
 export const clearProgress = () => request<null>('DELETE', '/api/v1/app/progress', { auth: true })
 

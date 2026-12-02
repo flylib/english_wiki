@@ -28,6 +28,7 @@ var QuestionTypes = map[string]string{
 // Question 给 App 的题目
 type Question struct {
 	Id          int             `json:"id"`
+	EntryId     int             `json:"entryId"`
 	Type        string          `json:"type"`
 	TypeName    string          `json:"typeName"`
 	Prompt      string          `json:"prompt"`
@@ -40,7 +41,7 @@ type Question struct {
 
 // ToQuestion 把表里的一行转成 App 用的结构;数据坏了返回错误(这道题不下发)
 func ToQuestion(m models.WikiQuestion) (Question, error) {
-	q := Question{Id: m.Id, Type: m.Type, TypeName: QuestionTypes[m.Type], Prompt: m.Prompt, Context: m.Context,
+	q := Question{Id: m.Id, EntryId: m.EntryId, Type: m.Type, TypeName: QuestionTypes[m.Type], Prompt: m.Prompt, Context: m.Context,
 		Stem: m.Stem, Explanation: m.Explanation, Answer: json.RawMessage(m.Answer)}
 	if strings.TrimSpace(m.Options) != "" {
 		if err := json.Unmarshal([]byte(m.Options), &q.Options); err != nil {

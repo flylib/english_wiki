@@ -3,6 +3,7 @@ package apis
 import (
 	"fmt"
 	"strconv"
+	"strings"
 
 	"github.com/gin-gonic/gin"
 	"github.com/go-admin-team/go-admin-core/sdk/api"
@@ -154,6 +155,63 @@ func (e App) Quiz(c *gin.Context) {
 		}
 	}
 	e.OK(gin.H{"entryId": m.Id, "title": m.Title, "questions": out}, "")
+}
+
+// ReviewPack 复习用的一包题:entries 这些知识点在该学段的题(App 每个知识点挑一道),加上 wrong 这些错题。
+// 不需要登录:错题 id 来自 App 本机的错题本。
+func (e App) ReviewPack(c *gin.Context) {
+	e.MakeContext(c)
+	db, err := e.GetOrm()
+	if err != nil {
+		e.Error(500, err, "服务暂时不可用")
+		return
+	}
+	entries := idList(c.Query("entries"), 30)
+	wrong := idList(c.Query("wrong"), 50)
+	var list []models.WikiQuestion
+	if len(entries) > 0 {
+		var qs []models.WikiQuestion
+		if err := db.Where("entry_id in ? AND status = ? AND stage in ?", entries, "published", []string{c.Query("stage"), ""}).
+			Order("sort asc, id asc").Find(&qs).Error; err != nil {
+			e.Error(500, err, "读取题目失败")
+			return
+		}
+		list = append(list, qs...)
+	}
+	if len(wrong) > 0 {
+		var qs []models.WikiQuestion
+		if err := db.Where("id in ? AND status = ?", wrong, "published").Find(&qs).Error; err != nil {
+			e.Error(500, err, "读取题目失败")
+			return
+		}
+		list = append(list, qs...)
+	}
+	seen := map[int]bool{}
+	out := make([]service.Question, 0, len(list))
+	for _, q := range list {
+		if seen[q.Id] {
+			continue
+		}
+		seen[q.Id] = true
+		if v, err := service.ToQuestion(q); err == nil {
+			out = append(out, v)
+		}
+	}
+	e.OK(gin.H{"questions": out}, "")
+}
+
+// idList "1,2,3" → [1 2 3],最多 max 个,不认识的跳过
+func idList(s string, max int) []int {
+	var out []int
+	for _, p := range strings.Split(s, ",") {
+		if id, err := strconv.Atoi(strings.TrimSpace(p)); err == nil && id > 0 {
+			out = append(out, id)
+			if len(out) >= max {
+				break
+			}
+		}
+	}
+	return out
 }
 
 // Figure 正文里第 idx 张图,独立 SVG 文件(颜色变量已换成实际色值)
