@@ -13,7 +13,8 @@
     "dev:h5": "taro build --type h5 --watch",
     "dev:weapp": "taro build --type weapp --watch",
     "build:h5": "taro build --type h5",
-    "build:weapp": "taro build --type weapp"
+    "build:weapp": "taro build --type weapp",
+    "android": "bash scripts/android.sh"
   },
   "browserslist": [
     "last 3 versions",

@@ -12,13 +12,16 @@ export default defineConfig<'webpack5'>(async (merge) => {
     designWidth: 375,
     deviceRatio: { 640: 2.34 / 2, 750: 1, 828: 1.81 / 2, 375: 2 / 1 },
     sourceRoot: 'src',
-    outputRoot: 'dist',
+    // 安卓 App(Capacitor)把 H5 打进 APK,输出到 native/www(见 capacitor.config.ts、scripts/android.sh)
+    outputRoot: process.env.WIKI_NATIVE ? 'native/www' : 'dist',
     plugins: [],
     defineConstants: {
       // 小程序请求后端的地址(H5 走下面 devServer 的代理,用相对路径)。
       // 真机调试时改成电脑的局域网地址:WIKI_API_BASE=http://192.168.x.x:739 npm run dev:weapp
       API_BASE: JSON.stringify(process.env.WIKI_API_BASE || 'http://127.0.0.1:739'),
       // 学习提醒用的小程序订阅消息模板 id(在小程序后台申请);没配时提醒只记下设置,不能真的推送
+      // 安卓 App 里的 H5:页面在 APK 里,没有 dev server 代理,接口要带上 API_BASE
+      NATIVE_APP: JSON.stringify(!!process.env.WIKI_NATIVE),
       SUBSCRIBE_TMPL: JSON.stringify(process.env.WIKI_SUBSCRIBE_TMPL || '')
     },
     copy: { patterns: [], options: {} },

@@ -37,6 +37,7 @@ english_wiki/
 make dev        # 一键:后端(:739)+ Web(:1798)+ App H5(:1799),Ctrl+C 一起退出
 make backend    # 仅后端(先构建再运行);make frontend 仅 Web;make app 仅 App 的 H5
 make app-weapp  # 小程序开发版,用微信开发者工具打开 app/ 目录
+make app-android  # 安卓 debug APK(H5 打进包,接口默认电脑局域网 IP:739;模拟器 WIKI_API_BASE=http://10.0.2.2:739)
 make test       # 后端测试(内容拆块、登录/进度合并/AI 假回答,都对仓库数据库的拷贝跑)
 make db-clean-members  # 清空库里的学员数据;提交 go-admin-db.db 前必须跑
 make stop       # 停掉占用 739/1798/1799 的进程
@@ -90,5 +91,5 @@ make deps       # go mod download + Web 的 pnpm install + App 的 npm install(�
 
 ## 下一步(未做)
 
-- 按 docs/02-执行计划.md 推进;阶段 1、2 完成(阶段 2 剩真人试看、量真人制作成本)。阶段 3 的功能部分已做(账号、进度同步、AI 老师假回答、协议、缓存),等外部服务:短信服务商、小程序 AppID、大模型选型;内容批量制作和安卓打包另排。
+- 按 docs/02-执行计划.md 推进;阶段 1、2 完成(阶段 2 剩真人试看、量真人制作成本)。阶段 3 的功能部分已做(账号、进度同步、AI 老师假回答、协议、缓存),等外部服务:短信服务商、小程序 AppID、大模型选型。安卓 debug APK 能打(`app/capacitor.config.ts`、`app/scripts/android.sh`,页面打进包、接口走 `WIKI_API_BASE` 绝对地址),还没在真机上装过。阶段 4、5 完成(复习、单词、搜索、目标、提醒设置、分享;五个学段讲解卡全覆盖)。
 - 在微信开发者工具里跑小程序(GIF、m4a 点读、进度环、登录)还没验证。

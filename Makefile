@@ -13,7 +13,7 @@ APP_PORT      := 1799
 APP_DIR       := app
 
 .DEFAULT_GOAL := help
-.PHONY: help dev backend run-server frontend app app-weapp app-build test db-clean-members build-server deps stop
+.PHONY: help dev backend run-server frontend app app-weapp app-android app-build test db-clean-members build-server deps stop
 
 help: ## 显示可用命令
 	@echo "english_wiki 命令:"
@@ -44,6 +44,9 @@ app: ## 仅启动 App 的 H5 版(:1799,代理 /api/v1 -> :739),手机尺寸看�
 
 app-weapp: ## 小程序开发版(监听改动),用微信开发者工具打开 app/ 目录
 	@cd $(APP_DIR) && npm run dev:weapp
+
+app-android: ## 安卓开发版 APK(H5 打进包里;接口默认电脑局域网 IP:739,模拟器用 WIKI_API_BASE=http://10.0.2.2:739),连着手机就装上
+	@cd $(APP_DIR) && npm run android
 
 app-build: ## 构建 App:H5 和小程序各打一次包(产物在 app/dist)
 	@cd $(APP_DIR) && npm run build:weapp && npm run build:h5

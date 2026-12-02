@@ -20,7 +20,7 @@ const App = createApp({
       store.statusBarHeight = 0
       store.safeBottom = 0
     }
-    // H5 拿不到状态栏高度,用 CSS 的安全区量真实的上下留白
+    // H5 拿不到状态栏高度,用 CSS 的安全区量真实的上下留白(安卓 App 里 Capacitor 还会注入 --safe-area-inset-*)
     if (process.env.TARO_ENV === 'h5') {
       measureSafeArea()
       window.addEventListener('resize', measureSafeArea)
@@ -34,7 +34,8 @@ const TOP_TIGHTEN = 8
 function measureSafeArea () {
   const probe = document.createElement('div')
   probe.style.cssText = 'position:fixed;left:0;top:0;width:0;visibility:hidden;' +
-    'padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)'
+    'padding-top:max(env(safe-area-inset-top,0px),var(--safe-area-inset-top,0px));' +
+    'padding-bottom:max(env(safe-area-inset-bottom,0px),var(--safe-area-inset-bottom,0px))'
   document.body.appendChild(probe)
   const cs = getComputedStyle(probe)
   const top = Math.round(parseFloat(cs.paddingTop) || 0)

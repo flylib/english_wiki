@@ -41,6 +41,19 @@
       ],
       "cwd": "app",
       "port": 1799
+    },
+    {
+      "name": "app-native",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "1810",
+        "-d",
+        "native/www"
+      ],
+      "cwd": "app",
+      "port": 1810
     }
   ]
 }

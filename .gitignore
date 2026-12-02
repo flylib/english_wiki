@@ -12,6 +12,7 @@ app/node_modules/
 app/dist/
 app/.swc/
 app/project.private.config.json
+app/native/www/
 
 # 系统
 .DS_Store

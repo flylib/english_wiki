@@ -5,7 +5,7 @@ import { devSlow } from '../utils/devSlow'
  * 请求后端的入口。
  *
  * - H5:用相对路径,dev server 把 /api/v1 代理到后端(config/index.ts),没有跨域。
- * - 小程序:直接请求 API_BASE。
+ * - 小程序、安卓 App(页面打在 APK 里,NATIVE_APP):直接请求 API_BASE,后端开了 CORS。
  * - 返回格式是 go-admin 的约定:HTTP 永远 200,看返回体 {code, data, msg},code 不是 200 就是出错,
  *   msg 是能直接给用户看的中文。(love 的后端按 HTTP 状态码报错,这里和它不一样。)
  * - 学员接口(auth: true)带上登录令牌;返回 401 说明令牌过期或无效,交给 store 退出登录、回登录页。
@@ -16,7 +16,7 @@ export class ApiError extends Error {
   }
 }
 
-const base = process.env.TARO_ENV === 'h5' ? '' : API_BASE
+const base = process.env.TARO_ENV === 'h5' && !NATIVE_APP ? '' : API_BASE
 
 /** 后端给的相对地址(图片)补成能直接加载的地址:H5 走代理不用改,小程序要带上后端域名 */
 export const assetUrl = (path: string) => (/^https?:\/\//.test(path) ? path : base + path)
